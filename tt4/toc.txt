@@ -1,0 +1,174 @@
+OFFSET | 6
+
+CHAPTER | 1 | Algebra 1 | start=1 | end=48
+SECTION | 1.1 | Polynomial expressions | start=1 | end=5
+SECTION | 1.2 | Polynomial functions, an introduction | start=6 | end=10
+SECTION | 1.3 | Factorising algebraic expressions | start=11 | end=14
+SECTION | 1.4 | Simplifying algebraic fractions | start=15 | end=18
+SECTION | 1.5 | Binomial expansions | start=19 | end=21
+SECTION | 1.6 | Algebraic identities | start=22 | end=27
+SECTION | 1.7 | Manipulating formulae | start=28 | end=30
+SECTION | 1.8 | Algebraic patterns, an introduction | start=31 | end=34
+SECTION | 1.9 | Solving equations | start=35 | end=36
+SECTION | 1.10 | Solving simultaneous linear equations | start=37 | end=44
+SECTION | A | Revision exercises – Core | start=45 | end=45
+SECTION | B | Revision exercises – Advanced | start=46 | end=46
+SECTION | C | Revision exercises – Extended Response | start=47 | end=48
+
+CHAPTER | 2 | Algebra 2 | start=49 | end=95
+SECTION | 2.1 | Quadratic equations | start=49 | end=53
+SECTION | 2.2 | Nature of quadratic roots | start=54 | end=58
+SECTION | 2.3 | Solving quadratic and linear equations | start=59 | end=60
+SECTION | 2.4 | Quadratic and linear equations in context | start=61 | end=63
+SECTION | 2.5 | Forming quadratic equations from their roots | start=64 | end=65
+SECTION | 2.6 | Max and min of quadratic graphs | start=66 | end=70
+SECTION | 2.7 | Surds | start=71 | end=73
+SECTION | 2.8 | Algebraic surd equations | start=74 | end=76
+SECTION | 2.9 | The factor theorem | start=77 | end=80
+SECTION | 2.10 | Graphs of cubic (and higher order) polynomials | start=81 | end=88
+SECTION | A | Revision exercises – Core | start=89 | end=89
+SECTION | B | Revision exercises – Advanced | start=90 | end=91
+SECTION | C | Revision exercises – Extended Response | start=92 | end=95
+
+CHAPTER | 3 | Trigonometry 1 | start=96 | end=145
+SECTION | 3.1 | Radian measure | start=96 | end=98
+SECTION | 3.2 | Trigonometric ratios | start=99 | end=102
+SECTION | 3.3 | Trigonometric functions | start=103 | end=106
+SECTION | 3.4 | Sine rule – area of a triangle | start=107 | end=112
+SECTION | 3.5 | The Cosine rule | start=113 | end=117
+SECTION | 3.6 | Problems in three dimensions | start=118 | end=123
+SECTION | 3.7 | Graphs of trigonometric functions | start=124 | end=127
+SECTION | 3.8 | Related trigonometric graphs | start=128 | end=134
+SECTION | 3.9 | General solutions of trigonometric equations | start=135 | end=138
+SECTION | A | Revision exercises – Core | start=139 | end=139
+SECTION | B | Revision exercises – Advanced | start=140 | end=143
+SECTION | C | Revision exercises – Extended Response | start=144 | end=145
+
+CHAPTER | 4 | Coordinate Geometry: The Line | start=146 | end=174
+SECTION | 4.1 | Revision of formulae | start=146 | end=149
+SECTION | 4.2 | The area of a triangle | start=150 | end=151
+SECTION | 4.3 | The equation of a line | start=152 | end=156
+SECTION | 4.4 | Dividing a line segment in a given ratio | start=157 | end=157
+SECTION | 4.5 | Concurrencies of a triangle | start=158 | end=160
+SECTION | 4.6 | Perpendicular distance from a point to a line | start=161 | end=164
+SECTION | 4.7 | The angle between two lines | start=165 | end=166
+SECTION | 4.8 | Using linear relationships to solve problems | start=167 | end=169
+SECTION | A | Revision exercises – Core | start=170 | end=170
+SECTION | B | Revision exercises – Advanced | start=171 | end=171
+SECTION | C | Revision exercises – Extended Response | start=172 | end=174
+
+CHAPTER | 5 | Probability 1 | start=175 | end=222
+SECTION | 5.1 | Permutations | start=175 | end=181
+SECTION | 5.2 | Combinations | start=182 | end=186
+SECTION | 5.3 | Elementary probability | start=187 | end=192
+SECTION | 5.4 | Experimental probability – relative frequency | start=193 | end=197
+SECTION | 5.5 | Mutually exclusive events – the addition rule | start=198 | end=204
+SECTION | 5.6 | The multiplication law for independent events | start=205 | end=209
+SECTION | 5.7 | Conditional probability | start=210 | end=215
+SECTION | A | Revision exercises – Core | start=216 | end=217
+SECTION | B | Revision exercises – Advanced | start=218 | end=219
+SECTION | C | Revision exercises – Extended Response | start=220 | end=222
+
+CHAPTER | 6 | Geometry 1 | start=223 | end=259
+SECTION | 6.1 | Angles, triangles and parallelograms | start=223 | end=228
+SECTION | 6.2 | Theorems involving triangles and parallelograms | start=229 | end=234
+SECTION | 6.3 | Ratio theorems | start=235 | end=244
+SECTION | 6.4 | Circle theorems | start=245 | end=251
+SECTION | A | Revision exercises – Core | start=252 | end=253
+SECTION | B | Revision exercises – Advanced | start=254 | end=255
+SECTION | C | Revision exercises – Extended Response | start=256 | end=259
+
+CHAPTER | 7 | Differential Calculus | start=260 | end=303
+SECTION | 7.1 | Average rate of change | start=260 | end=263
+SECTION | 7.2 | Limits – continuity | start=264 | end=269
+SECTION | 7.3 | Differentiating from first principles | start=270 | end=273
+SECTION | 7.4 | Differentiation by rule | start=274 | end=278
+SECTION | 7.5 | Product, quotient and chain rules | start=279 | end=284
+SECTION | 7.6 | Second derivatives | start=285 | end=286
+SECTION | 7.7 | The derivatives of trigonometric functions | start=287 | end=290
+SECTION | 7.8 | Differentiation of inverse trigonometric functions | start=291 | end=292
+SECTION | 7.9 | Differentiation of exponential functions | start=293 | end=295
+SECTION | 7.10 | Differentiating logarithmic functions | start=296 | end=298
+SECTION | A | Revision exercises – Core | start=299 | end=299
+SECTION | B | Revision exercises – Advanced | start=300 | end=301
+SECTION | C | Revision exercises – Extended Response | start=302 | end=303
+
+CHAPTER | 8 | Trigonometry 2 | start=304 | end=324
+SECTION | 8.1 | Trigonometric identities | start=304 | end=306
+SECTION | 8.2 | Compound angles | start=307 | end=311
+SECTION | 8.3 | Double-angle formulae | start=312 | end=316
+SECTION | 8.4 | Sum, difference and product formulae | start=317 | end=318
+SECTION | 8.5 | Inverse trigonometric functions | start=319 | end=320
+SECTION | A | Revision exercises – Core | start=321 | end=321
+SECTION | B | Revision exercises – Advanced | start=321 | end=321
+SECTION | C | Revision exercises – Extended Response | start=322 | end=324
+
+CHAPTER | 9 | Sequences, Series, Patterns | start=325 | end=363
+SECTION | 9.1 | Sequences | start=325 | end=328
+SECTION | 9.2 | Arithmetic sequences | start=329 | end=333
+SECTION | 9.3 | Arithmetic series | start=334 | end=339
+SECTION | 9.4 | Geometric sequences | start=340 | end=345
+SECTION | 9.5 | Limits of sequences | start=346 | end=347
+SECTION | 9.6 | Geometric series | start=348 | end=352
+SECTION | 9.7 | Other sequences | start=353 | end=354
+SECTION | 9.8 | Number patterns – revisited | start=355 | end=358
+SECTION | A | Revision exercises – Core | start=359 | end=359
+SECTION | B | Revision exercises – Advanced | start=360 | end=361
+SECTION | C | Revision exercises – Extended Response | start=362 | end=363
+
+CHAPTER | 10 | Statistics 1 | start=364 | end=419
+SECTION |  | Introduction to statistics | start=364 | end=364
+SECTION | 10.1 | Types of data | start=365 | end=368
+SECTION | 10.2 | Collecting data | start=369 | end=373
+SECTION | 10.3 | Populations and sampling | start=374 | end=378
+SECTION | 10.4 | Measures of location | start=379 | end=385
+SECTION | 10.5 | Measures of variability | start=386 | end=394
+SECTION | 10.6 | Stem and leaf diagrams (stemplots) | start=395 | end=402
+SECTION | 10.7 | Histograms | start=403 | end=405
+SECTION | 10.8 | The shape of a distribution | start=406 | end=411
+SECTION | A | Revision exercises – Core | start=412 | end=412
+SECTION | B | Revision exercises – Advanced | start=413 | end=415
+SECTION | C | Revision exercises – Extended Response | start=416 | end=419
+
+CHAPTER | 11 | Coordinate Geometry: the Circle | start=420 | end=455
+SECTION | 11.1 | The equation of a circle with centre (0,0) | start=420 | end=422
+SECTION | 11.2 | Equations of a circle with centres not at (0,0) | start=423 | end=426
+SECTION | 11.3 | Finding the equation of a circle | start=427 | end=435
+SECTION | 11.4 | Tangents to a circle | start=436 | end=441
+SECTION | 11.5 | Lines and circles: common chord | start=442 | end=445
+SECTION | 11.6 | Touching circles: chords and circles | start=446 | end=448
+SECTION | 11.7 | Circles touching the x-axis or y-axis | start=449 | end=451
+SECTION | A | Revision exercises – Core | start=452 | end=452
+SECTION | B | Revision exercises – Advanced | start=453 | end=453
+SECTION | C | Revision exercises – Extended Response | start=454 | end=455
+
+CHAPTER | 12 | Algebra 3 | start=456 | end=511
+SECTION | 12.1 | Revision | start=456 | end=459
+SECTION | 12.2 | Quadratic and rational inequalities | start=460 | end=464
+SECTION | 12.3 | Modulus | start=465 | end=468
+SECTION | 12.4 | Mathematical proof | start=469 | end=470
+SECTION | 12.5 | Proofs of abstract inequalities | start=471 | end=473
+SECTION | 12.6 | Indices | start=474 | end=477
+SECTION | 12.7 | Exponential equations | start=478 | end=479
+SECTION | 12.8 | Exponential functions | start=480 | end=484
+SECTION | 12.9 | Logarithmic function | start=485 | end=490
+SECTION | 12.10 | The graph of y = logₐ(x) | start=491 | end=492
+SECTION | 12.11 | Problem-solving with exponential and log functions | start=493 | end=497
+SECTION | 12.12 | Proofs by induction | start=498 | end=505
+SECTION | A | Revision exercises – Core | start=506 | end=506
+SECTION | B | Revision exercises – Advanced | start=507 | end=508
+SECTION | C | Revision exercises – Extended Response | start=509 | end=511
+
+CHAPTER |  | Answers | start=512 | end=551
+SECTION | 1 | Algebra 1 | start=512 | end=516
+SECTION | 2 | Algebra 2 | start=516 | end=521
+SECTION | 3 | Trigonometry 1 | start=521 | end=526
+SECTION | 4 | Coordinate Geometry: The Line | start=527 | end=529
+SECTION | 5 | Probability 1 | start=529 | end=532
+SECTION | 6 | Geometry 1 | start=532 | end=533
+SECTION | 7 | Differential Calculus | start=533 | end=537
+SECTION | 8 | Trigonometry 2 | start=537 | end=538
+SECTION | 9 | Sequences, Series, Patterns | start=538 | end=541
+SECTION | 10 | Statistics 1 | start=541 | end=545
+SECTION | 11 | Coordinate Geometry: the Circle | start=545 | end=547
+SECTION | 12 | Algebra 3 | start=547 | end=551

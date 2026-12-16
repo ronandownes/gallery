@@ -16,6 +16,16 @@ def list_images(folder):
     files.sort(key=lambda p: natural_sort_key(p.name))
     return files
 
+def local_book_pages(book_dir):
+    """The two Text & Tests readers have a public cover and a private page source."""
+    manifest = book_dir.parent / "text-tests-files.js"
+    if not (book_dir / "cover.webp").is_file() or not manifest.is_file():
+        return []
+    raw = manifest.read_text(encoding="utf-8")
+    files = json.loads(raw.partition("=")[2].strip().rstrip(";"))
+    count = len(files.get(book_dir.name, {}).get("pages", []))
+    return [f"{n:03}.jpg" for n in range(1, count + 1)]
+
 def find_books(gallery, only=None):
     books = []
     skip_names = {"__pycache__", ".git", ".github", "archive", "misc"}
@@ -26,7 +36,7 @@ def find_books(gallery, only=None):
             continue
         if only is not None and entry.name not in only:
             continue
-        if list_images(entry / IMAGE_DIR_NAME):
+        if local_book_pages(entry) or list_images(entry / IMAGE_DIR_NAME):
             books.append(entry)
     return books
 
@@ -98,17 +108,27 @@ def read_page_offset(book_dir):
 
 def build_viewer(book_dir, template_html):
     image_files = list_images(book_dir / IMAGE_DIR_NAME)
-    if not image_files:
+    local_pages = local_book_pages(book_dir)
+    if not image_files and not local_pages:
         print(f"SKIP {book_dir.name}: no images in {IMAGE_DIR_NAME}/")
         return False
-    pages = [p.name for p in image_files]
+    pages = local_pages or [p.name for p in image_files]
     toc = parse_toc(book_dir)
     page_offset = read_page_offset(book_dir)
 
     rendered = template_html
+    if local_pages:
+        # Keep the canonical TOC in printed numbers. Only the reader maps to the image index.
+        name = html.escape(book_dir.name)
+        resources = f'''<link rel="stylesheet" href="../text-tests.css">
+<script src="../text-tests-files.js"></script>
+<script src="../text-tests.js" data-book="{name}"></script>'''
+        rendered = rendered.replace("<!-- book-resources -->", resources)
+        rendered = rendered.replace("<title>__BOOK_NAME__ - Viewer</title>",
+                                    f"<title>{name.upper()} · Text &amp; Tests {name[-1]} · Higher Level Maths</title>")
     rendered = rendered.replace('__BOOK_NAME__', html.escape(book_dir.name))
     rendered = rendered.replace('__PAGES__', json.dumps(pages))
-    rendered = rendered.replace('__IMG_BASE__', json.dumps(IMAGE_DIR_NAME))
+    rendered = rendered.replace('__IMG_BASE__', json.dumps("pages" if local_pages else IMAGE_DIR_NAME))
     rendered = rendered.replace('__TOC__', json.dumps(toc))
     rendered = rendered.replace('__PAGE_OFFSET__', str(page_offset))
 
@@ -123,9 +143,13 @@ def build_viewer(book_dir, template_html):
         'tocChapters': len(toc['chapters']),
         'imageDir': IMAGE_DIR_NAME,
     }
+    if local_pages:
+        index_data.update(imageDir=None, localImages=True, cover="cover.webp",
+                          tocChapters=sum(bool(c['code']) for c in toc['chapters']),
+                          printedPages=len(pages) - page_offset - 1)
     (book_dir / 'index.json').write_text(json.dumps(index_data, indent=2), encoding='utf-8')
     toc_name = find_toc_file(book_dir).name if find_toc_file(book_dir) else 'none'
-    print(f"OK   {book_dir.name}: {len(pages)} pages, {len(toc['chapters'])} chapters ({toc_name})")
+    print(f"OK   {book_dir.name}: {len(pages)} pages, {index_data['tocChapters']} chapters ({toc_name})")
     return True
 
 def build_gallery_index(gallery, books):

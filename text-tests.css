@@ -1,0 +1,72 @@
+/* Text & Tests uses the same workspace and toolbar as the other books. */
+.toc-sidebar { font-family: Arial, Helvetica, sans-serif; }
+.toc-sidebar [hidden], #tt-open[hidden] { display: none !important; }
+.toc-sidebar .toc-header h2 { font-size: 16px; }
+.tt-links { padding: 10px 12px; border-bottom: 1px solid #e2e6eb; }
+.tt-links input { width: 100%; padding: 9px 10px; font-size: 14px; border: 1px solid #cbd5df; border-radius: 6px; }
+.tt-links nav { display: flex; justify-content: space-between; margin: 8px 0 0; gap: 5px; }
+.tt-links button, .tt-remove, .tt-browse {
+  appearance: none; background: none; border: none; cursor: pointer; color: #205da9; font: 600 12px Arial,sans-serif;
+  min-height: 28px;
+}
+.tt-links button:hover, .tt-remove:hover, .tt-browse:hover { text-decoration: underline; }
+.tt-remove { border-top: 1px solid #dae1e8; padding: 11px 6px; color: #505a68; }
+.toc-content { padding: 8px; overscroll-behavior: contain; }
+.toc-chapter { margin-bottom: 5px; }
+.toc-chapter-header { padding: 0; gap: 0; align-items: stretch; }
+.toc-chapter button {
+  border: none; background: none; cursor: pointer; font-family: inherit; text-align: left;
+  min-height: 40px; line-height: 1.35; color: #202124;
+}
+.toc-chapter button:hover, .toc-chapter button.active { background: #e2edf9; }
+.toc-chapter button:focus-visible { outline: 2px solid #205da9; outline-offset: -2px; }
+.toc-chapter-header .chapter-expand { width: 36px; text-align: center; color: #205da9; flex: none; }
+.toc-chapter-title, .toc-section {
+  display: grid; grid-template-columns: 29px minmax(0,1fr) 25px; padding: 7px 10px 7px 0; gap: 4px;
+  align-items: center; font-size: 13px;
+}
+.toc-chapter-title { font-weight: 600; }
+.toc-section { width: 100%; padding-left: 18px; grid-template-columns: 40px minmax(0,1fr) 25px; }
+.toc-chapter b { color: #205da9; }
+.toc-chapter small { font-size: 12px; color: #526170; text-align: right; font-variant-numeric: tabular-nums; }
+#current-page:hover { background: #dfebf7; color: #1b385e; }
+.tt-closed .controls-right, .tt-closed #gallery-record-voice, .tt-closed #gallery-record-silent, .tt-closed .controls-left > :not(#gallery-home,#toc-btn,.page-info),
+.tt-closed .image-container, .tt-closed .page-nav, .tt-closed .viewer > canvas { display: none !important; }
+.tt-closed .controls-left .page-info { margin-left: 10px; }
+#tt-open {
+  position: absolute; inset: 42px 0 0; z-index: 3010; display: flex; overflow: auto;
+  padding: clamp(24px, 4vw, 64px); align-items: flex-start; background: #f1f3f4;
+}
+#tt-open.dragging { outline: 3px dashed #205da9; outline-offset: -14px; }
+.tt-start {
+  margin: auto; display: grid; grid-template-columns: minmax(190px, 38%) 1fr;
+  max-width: 860px; width: 100%; gap: clamp(24px, 4vw, 60px); align-items: center;
+}
+.tt-start img { width: 100%; display: block; border-radius: 7px; box-shadow: 0 3px 15px #1c26321f; }
+.tt-info { font: 16px/1.5 Arial, Helvetica, sans-serif; }
+.tt-info h1 { font-size: clamp(28px, 3.2vw, 42px); line-height: 1.15; letter-spacing: -.025em; margin: 8px 0; }
+.tt-level { font-size: 13px; font-weight: bold; color: #4a586a; }
+#tt-location { color: #455668; }
+.tt-browse { font-size: 14px; margin-top: 6px; }
+.tt-source { border-top: 1px solid #d5dce3; margin-top: 18px; padding-top: 20px; font-size: 15px; }
+#tt-choose {
+  display: block; color: #fff; background: #205da9; border-radius: 7px; padding: 13px 22px;
+  font: 600 15px Arial, sans-serif; border: 0; margin: 18px 0 14px; cursor: pointer;
+}
+#tt-choose:hover { background: #174983; }
+#tt-choose:disabled { opacity: .7; cursor: wait; }
+.tt-source label { display: inline-flex; gap: 7px; align-items: center; font-size: 14px; cursor: pointer; }
+#tt-remember { height: 16px; width: 16px; accent-color: #205da9; }
+.tt-hint { font-size: 13px; color: #526170; margin-top: 5px; }
+#tt-message:not(:empty) { font-size: 14px; margin-top: 10px; color: #883614; }
+@media (min-width:920px) {
+  body:not(.toc-hidden) #tt-open { left: 340px; }
+  body:not(.toc-hidden) .tt-browse { display: none; }
+  body:not(.toc-hidden) #tt-open { padding: clamp(24px, 3vw, 50px); }
+}
+@media (max-width:640px) {
+  .tt-start { grid-template-columns: 1fr; gap: 22px; max-width: 380px; }
+  .tt-start img { width: clamp(100px, 40vw, 160px); }
+  #tt-choose { width: 100%; }
+}
+@media print { #tt-open { display: none; } }

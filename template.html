@@ -5,6 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <meta name="apple-mobile-web-app-capable" content="yes">
 <title>__BOOK_NAME__ - Viewer</title>
+<link rel="icon" type="image/svg+xml" href="../favicon.svg?v=4dots">
 <style>
 * { box-sizing: border-box; margin: 0; padding: 0; }
 html, body { height: 100%; overflow: hidden; }
@@ -256,6 +257,7 @@ body.toc-hidden .toc-sidebar { margin-left: -320px; }
 }
 </style>
 <link rel="stylesheet" href="../whiteboard.css?v=camera-controls-20261106-v1">
+<!-- book-resources -->
 </head>
 <body class="toc-hidden">
 <div class="toc-sidebar">
@@ -345,9 +347,15 @@ body.toc-hidden .toc-sidebar { margin-left: -320px; }
 <script>
 (function(){
 "use strict";
+const preferences = {
+  getItem(key) { try { return window.localStorage.getItem(key); } catch { return null; } },
+  setItem(key, value) { try { window.localStorage.setItem(key, value); } catch {} }
+};
+let expanded = {};
+try { expanded = JSON.parse(preferences.getItem("expandedChapters") || "{}") || {}; } catch {}
 let config;
 try{
-  config={pages:__PAGES__,imgBase:__IMG_BASE__,toc:__TOC__,pageOffset:__PAGE_OFFSET__,currentPage:0,zoom:1,translateX:0,translateY:0,isPanning:false,startX:0,startY:0,panStartX:0,panStartY:0,currentFitMode:localStorage.getItem("fitMode")||"height",expandedChapters:JSON.parse(localStorage.getItem("expandedChapters")||"{}")};
+  config={pages:__PAGES__,imgBase:__IMG_BASE__,toc:__TOC__,pageOffset:__PAGE_OFFSET__,currentPage:0,zoom:1,translateX:0,translateY:0,isPanning:false,startX:0,startY:0,panStartX:0,panStartY:0,currentFitMode:preferences.getItem("fitMode")||"height",expandedChapters:expanded};
 }catch(e){
   config={pages:[],imgBase:"webp",toc:{chapters:[]},pageOffset:0,currentPage:0,zoom:1,translateX:0,translateY:0,isPanning:false,startX:0,startY:0,panStartX:0,panStartY:0,currentFitMode:"height",expandedChapters:{}};
 }
@@ -361,19 +369,50 @@ function clamp(v,a,b){return Math.max(a,Math.min(b,v))}
 function escapeHtml(s){return String(s).replaceAll("&","&amp;").replaceAll("<","&lt;").replaceAll(">","&gt;").replaceAll('"',"&quot;").replaceAll("'","&#39;")}
 function showZoomIndicator(){zoomIndicator.textContent=Math.round(config.zoom*100)+"%";zoomIndicator.style.display="block";clearTimeout(hideZoomTimer);hideZoomTimer=setTimeout(()=>zoomIndicator.style.display="none",900)}
 function updateTransform(){pageImage.style.transform=`translate(${config.translateX}px, ${config.translateY}px) scale(${config.zoom})`;inkCanvas.style.transform=`translate(${config.translateX}px, ${config.translateY}px) scale(${config.zoom})`;showZoomIndicator();ensureSmartNavVisible()}
-function setFitMode(mode){config.currentFitMode=mode;imageContainer.classList.remove("fit-height","fit-width");imageContainer.classList.add(mode==="width"?"fit-width":"fit-height");$("fit-height").classList.toggle("active",mode==="height");$("fit-width").classList.toggle("active",mode==="width");config.zoom=1;config.translateX=0;config.translateY=0;updateTransform();localStorage.setItem("fitMode",mode)}
-function loadPage(index){if(index<0||index>=config.pages.length)return;config.currentPage=index;pageImage.src=`${config.imgBase}/${config.pages[index]}`;$("current-page").textContent=String(index+1-config.pageOffset);imageContainer.scrollTop=0;imageContainer.scrollLeft=0;config.zoom=1;config.translateX=0;config.translateY=0;updateTransform();clearInk();updateActiveTOC();updateUrl()}
-function updateUrl(){const visiblePage=config.currentPage+1-config.pageOffset;const url=new URL(window.location.href);url.hash=`page=${visiblePage}`;history.replaceState(null,"",url.toString())}
+window.gallerySetBookZoom=(zoom)=>{const r=imageContainer.getBoundingClientRect();setZoomAround(zoom,r.left+r.width/2,r.top+r.height/2)};
+window.galleryGetBookZoom=()=>config.zoom;
+window.gallerySetBookPixelWidth=(pixels,preferWidth)=>{
+ if(preferWidth){
+  config.currentFitMode="width";
+  imageContainer.classList.remove("fit-height");imageContainer.classList.add("fit-width");
+  $("fit-height").classList.remove("active");$("fit-width").classList.add("active");
+ }
+ const baseWidth=pageImage.getBoundingClientRect().width/Math.max(.001,config.zoom);
+ config.zoom=clamp(pixels/Math.max(1,baseWidth),.25,8);
+ config.translateX=0;config.translateY=0;updateTransform();
+};
+window.galleryAlignBookPoint=(ax,ay,targetX,targetY)=>{
+ const rect=pageImage.getBoundingClientRect();
+ config.translateX+=targetX-(rect.left+ax*rect.width);
+ config.translateY+=targetY-(rect.top+ay*rect.height);
+ updateTransform();
+};
+function setFitMode(mode){config.currentFitMode=mode;imageContainer.classList.remove("fit-height","fit-width");imageContainer.classList.add(mode==="width"?"fit-width":"fit-height");$("fit-height").classList.toggle("active",mode==="height");$("fit-width").classList.toggle("active",mode==="width");config.zoom=1;config.translateX=0;config.translateY=0;updateTransform();preferences.setItem("fitMode",mode)}
+const reader = window.createLocalReader?.({config, loadPage, toggleTOC, pageImage});
+function imageSource(index) {
+ return reader ? reader.source(index) : `${config.imgBase}/${config.pages[index]}`;
+}
+const printedCount = config.pages.length - config.pageOffset - (reader ? 1 : 0);
+function loadPage(index) {
+ if (!Number.isInteger(index) || index<0 || index>=config.pages.length) return;
+ config.currentPage=index;
+ pageImage.src=imageSource(index);
+ $("current-page").textContent=reader ? reader.label(index) : String(index+1-config.pageOffset);
+ imageContainer.scrollTop=0; imageContainer.scrollLeft=0;
+ config.zoom=1; config.translateX=0; config.translateY=0;
+ updateTransform(); clearInk(); updateActiveTOC(); updateUrl(); updateSmartNav();
+}
+function updateUrl(){if(reader)return reader.update();const visiblePage=config.currentPage+1-config.pageOffset;const url=new URL(window.location.href);url.hash=`page=${visiblePage}`;history.replaceState(null,"",url.toString())}
 function copyLink(){navigator.clipboard.writeText(window.location.href).catch(()=>{})}
-function toggleTOC(force){const show=typeof force==="boolean"?force:body.classList.contains("toc-hidden");body.classList.toggle("toc-hidden",!show);localStorage.setItem("tocVisible",show?"true":"false")}
+function toggleTOC(force){const show=typeof force==="boolean"?force:body.classList.contains("toc-hidden");body.classList.toggle("toc-hidden",!show);if(!reader)preferences.setItem("tocVisible",show?"true":"false");else reader.sidebar(show)}
 function loadPageAndHideTOC(index){loadPage(index);toggleTOC(false)}
-function renderTOC(){const container=$("toc-content");const chapters=config.toc&&config.toc.chapters?config.toc.chapters:[];if(!chapters.length){container.innerHTML='<div class="toc-no-data">No contents</div>';return}
+function renderTOC(){if(reader)return reader.render();const container=$("toc-content");const chapters=config.toc&&config.toc.chapters?config.toc.chapters:[];if(!chapters.length){container.innerHTML='<div class="toc-no-data">No contents</div>';return}
 let html="";chapters.forEach((ch,i)=>{const expanded=config.expandedChapters[i]===true;html+=`<div class="toc-chapter ${expanded?"expanded":""}" data-index="${i}"><div class="toc-chapter-header"><span class="chapter-expand">▶</span><div class="chapter-number">${escapeHtml(ch.code||"")}</div><div class="toc-chapter-title" data-start="${(ch.start||1)-1}">${escapeHtml(ch.title||"")}</div></div><div class="toc-sections">${(ch.sections||[]).map(sec=>`<div class="toc-section" data-start="${(sec.start||1)-1}"><div class="section-number">${escapeHtml(sec.code||"")}</div><div>${escapeHtml(sec.title||"")}</div></div>`).join("")}</div></div>`});container.innerHTML=html;
-container.querySelectorAll(".toc-chapter-header").forEach(el=>el.addEventListener("click",ev=>{const chapter=el.closest(".toc-chapter");const index=Number(chapter.dataset.index);const titleEl=el.querySelector(".toc-chapter-title");const start=Number(titleEl.dataset.start);if(ev.target.classList.contains("chapter-expand")||ev.target.classList.contains("chapter-number")){chapter.classList.toggle("expanded");config.expandedChapters[index]=chapter.classList.contains("expanded");localStorage.setItem("expandedChapters",JSON.stringify(config.expandedChapters));return}if(!Number.isNaN(start))loadPageAndHideTOC(start)}));
+container.querySelectorAll(".toc-chapter-header").forEach(el=>el.addEventListener("click",ev=>{const chapter=el.closest(".toc-chapter");const index=Number(chapter.dataset.index);const titleEl=el.querySelector(".toc-chapter-title");const start=Number(titleEl.dataset.start);if(ev.target.classList.contains("chapter-expand")||ev.target.classList.contains("chapter-number")){chapter.classList.toggle("expanded");config.expandedChapters[index]=chapter.classList.contains("expanded");preferences.setItem("expandedChapters",JSON.stringify(config.expandedChapters));return}if(!Number.isNaN(start))loadPageAndHideTOC(start)}));
 container.querySelectorAll(".toc-section").forEach(el=>el.addEventListener("click",()=>{const start=Number(el.dataset.start);if(!Number.isNaN(start))loadPageAndHideTOC(start)}))}
-function updateActiveTOC(){document.querySelectorAll(".toc-section").forEach(el=>el.classList.remove("active"));let best=null,bestDiff=Infinity;document.querySelectorAll(".toc-section").forEach(el=>{const start=Number(el.dataset.start);if(!Number.isNaN(start)&&config.currentPage>=start&&config.currentPage-start<bestDiff){best=el;bestDiff=config.currentPage-start}});if(best)best.classList.add("active")}
-function showPageInput(){const old=$("current-page");const current=old.textContent;const input=document.createElement("input");input.type="number";input.min="1";input.max=String(Math.max(1,config.pages.length-config.pageOffset));input.value=current;input.className="page-input-inline";
-const commit=()=>{const entered=parseInt(input.value,10);input.replaceWith(old);if(!Number.isNaN(entered)){const internal=entered-1+config.pageOffset;loadPage(internal)}else{$("current-page").textContent=current}};
+function updateActiveTOC(){if(reader)return;document.querySelectorAll(".toc-section").forEach(el=>el.classList.remove("active"));let best=null,bestDiff=Infinity;document.querySelectorAll(".toc-section").forEach(el=>{const start=Number(el.dataset.start);if(!Number.isNaN(start)&&config.currentPage>=start&&config.currentPage-start<bestDiff){best=el;bestDiff=config.currentPage-start}});if(best)best.classList.add("active")}
+function showPageInput(){const old=$("current-page");const current=old.textContent;const input=document.createElement("input");input.type="number";input.min="1";input.max=String(Math.max(1,printedCount));input.value=/^\d+$/.test(current)?current:"";input.className="page-input-inline";
+const commit=()=>{const entered=parseInt(input.value,10);input.replaceWith(old);if(entered>=1&&entered<=printedCount){const internal=entered-1+config.pageOffset;loadPage(internal)}else{$("current-page").textContent=current}};
 input.addEventListener("keydown",e=>{if(e.key==="Enter")commit();else if(e.key==="Escape")input.replaceWith(old)});input.addEventListener("blur",commit);old.replaceWith(input);input.focus();input.select()}
 function panImage(dx,dy){
  const r=pageImage.getBoundingClientRect(),v=imageContainer.getBoundingClientRect();
@@ -382,7 +421,7 @@ function panImage(dx,dy){
  if(dx||dy){config.translateX+=dx;config.translateY+=dy;updateTransform()}
 }
 function setZoomAround(z,x,y){
- z=clamp(z,.25,4);
+ z=clamp(z,.25,8);
  if(z===config.zoom)return;
  const r=pageImage.getBoundingClientRect(),cx=r.left+r.width/2-config.translateX,cy=r.top+r.height/2-config.translateY;
  const ratio=z/config.zoom;
@@ -413,24 +452,25 @@ function redrawInk(){if(!inkCtx)return;inkCtx.clearRect(0,0,inkCanvas.width,inkC
 function localPointFromClient(clientX,clientY,el){const rect=el.getBoundingClientRect();return{x:clientX-rect.left,y:clientY-rect.top}}
 function setPenMode(on){penMode=!!on;inkCanvas.classList.toggle("active",penMode);$("tool-pen").classList.toggle("active",penMode);if(penMode)sizeInkCanvasToImage()}
 function clearInk(){inkHistory=[];if(inkCtx)inkCtx.clearRect(0,0,inkCanvas.width,inkCanvas.height)}
+window.galleryClearNativeInk=clearInk;
 function undoInk(){if(!inkHistory.length)return;inkHistory.pop();redrawInk()}
 
 function ensureSmartNavVisible(){updateSmartNav()}
 function setSmartNavVisible(on){
  smartNavEl.classList.toggle("hidden",!on);
  $("smart-nav-toggle").classList.toggle("active",on);
- localStorage.setItem("smartNavVisible",on?"true":"false");
+ if(!reader)preferences.setItem("smartNavVisible",on?"true":"false");
  updateSmartNav();
 }
 function updateSmartNav(){
  $("nav-left").disabled=config.currentPage<=0;
  $("nav-right").disabled=config.currentPage>=config.pages.length-1;
 }
-function initFromHash(){const m=(window.location.hash||"").match(/page=(\d+)/);if(!m)return;const visiblePage=parseInt(m[1],10);if(Number.isNaN(visiblePage))return;const internalIndex=visiblePage-1+config.pageOffset;if(internalIndex>=0&&internalIndex<config.pages.length)config.currentPage=internalIndex}
-function initPageCount(){$("total-pages").textContent=String(Math.max(0,config.pages.length-config.pageOffset))}
-function restoreUiState(){if(localStorage.getItem("tocVisible")==="true")toggleTOC(true);setFitMode(config.currentFitMode);setSmartNavVisible(localStorage.getItem("smartNavVisible")!=="false")}
+function initFromHash(){if(reader){config.currentPage=reader.fromHash();return}const m=(window.location.hash||"").match(/page=(\d+)/);if(!m)return;const visiblePage=parseInt(m[1],10);if(Number.isNaN(visiblePage))return;const internalIndex=visiblePage-1+config.pageOffset;if(internalIndex>=0&&internalIndex<config.pages.length)config.currentPage=internalIndex}
+function initPageCount(){$("total-pages").textContent=String(Math.max(0,printedCount))}
+function restoreUiState(){if(reader)toggleTOC(innerWidth>=920);else if(preferences.getItem("tocVisible")==="true")toggleTOC(true);setFitMode(config.currentFitMode);setSmartNavVisible(reader || preferences.getItem("smartNavVisible")!=="false")}
 function tryStartPan(clientX,clientY,target){
- if((penMode&&!window.galleryPanEnabled)||!(target===pageImage||target===imageContainer))return false;
+ if(window.galleryPanEnabled===false||(penMode&&!window.galleryPanEnabled)||!(target===pageImage||target===imageContainer))return false;
  if(window.galleryPanEnabled||config.zoom>1.001||imageContainer.scrollHeight>imageContainer.clientHeight+2){
   config.isPanning=true;config.startX=clientX;config.startY=clientY;
   config.lastX=clientX;config.lastY=clientY;
@@ -440,9 +480,9 @@ function tryStartPan(clientX,clientY,target){
  return false;
 }
 function moveLightboxByKey(dx,dy){lightbox.x+=dx;lightbox.y+=dy;positionLightbox()}
-function openPrintDialog(){const max=Math.max(1,config.pages.length-config.pageOffset);$("print-from").value=String(config.currentPage+1-config.pageOffset);$("print-to").value=String(config.currentPage+1-config.pageOffset);$("print-from").max=String(max);$("print-to").max=String(max);$("print-range-dialog").classList.add("open")}
+function openPrintDialog(){if(reader&&!reader.ready())return;const max=Math.max(1,printedCount);$("print-from").value=String(clamp(config.currentPage+1-config.pageOffset,1,max));$("print-to").value=String(clamp(config.currentPage+1-config.pageOffset,1,max));$("print-from").max=String(max);$("print-to").max=String(max);$("print-range-dialog").classList.add("open")}
 function closePrintDialog(){$("print-range-dialog").classList.remove("open")}
-function printRange(){const from=parseInt($("print-from").value,10),to=parseInt($("print-to").value,10),max=Math.max(1,config.pages.length-config.pageOffset);if(Number.isNaN(from)||Number.isNaN(to)||from<1||to<1||from>max||to>max||from>to){alert("Enter a valid page range.");return}const bookName=decodeURIComponent(document.title.replace(" - Viewer",""));const startInternal=from-1+config.pageOffset,endInternal=to-1+config.pageOffset;let htmlPages="";for(let i=startInternal;i<=endInternal;i++){const src=`${config.imgBase}/${config.pages[i]}`;htmlPages+=`<img src="${src}" style="width:100%;page-break-after:always;display:block;">`}const w=window.open("","_blank");w.document.write(`<!DOCTYPE html><html><head><title>${bookName} pages ${from}-${to}</title><style>body{margin:0}img{width:100%;display:block}img:last-child{page-break-after:auto}</style></head><body>${htmlPages}</body></html>`);w.document.close();w.focus();setTimeout(()=>w.print(),300);closePrintDialog()}
+function printRange(){const from=parseInt($("print-from").value,10),to=parseInt($("print-to").value,10),max=Math.max(1,printedCount);if(Number.isNaN(from)||Number.isNaN(to)||from<1||to<1||from>max||to>max||from>to){alert("Enter a valid page range.");return}const bookName=decodeURIComponent(document.title.replace(" - Viewer",""));const startInternal=from-1+config.pageOffset,endInternal=to-1+config.pageOffset;let htmlPages="";for(let i=startInternal;i<=endInternal;i++){const src=imageSource(i);htmlPages+=`<img src="${src}" style="width:100%;page-break-after:always;display:block;">`}const w=window.open("","_blank");if(!w)return;w.document.write(`<!DOCTYPE html><html><head><title>${bookName} pages ${from}-${to}</title><style>body{margin:0}img{width:100%;display:block}img:last-child{page-break-after:auto}</style></head><body>${htmlPages}</body></html>`);w.document.close();w.focus();Promise.all([...w.document.images].map(img=>img.decode())).then(()=>w.print()).catch(()=>alert("Some pages could not be loaded."));closePrintDialog()}
 // Load the user's calculator within a compact panel; do not alter the standalone app.
 function initCalculatorPanel(){
  const panel=$("calculator-panel"),frame=$("calculator-frame"),launch=$("calculator-toggle");
@@ -627,6 +667,8 @@ imageContainer.addEventListener("pointermove",e=>{
  }else if(previous.mode==="ruler"){
   const r=imageContainer.getBoundingClientRect();
   positionRuler(e.clientY-r.top+imageContainer.scrollTop);
+ }else if(window.galleryPanEnabled===false){
+  return;
  }else if(config.zoom>1.001){
   panImage(dx,dy);
  }else{
@@ -646,11 +688,12 @@ inkCanvas.addEventListener("pointerup",()=>{inkDrawing=false});inkCanvas.addEven
 window.addEventListener("resize",()=>{sizeInkCanvasToImage();redrawInk();ensureSmartNavVisible();updateSmartNav();if(lightboxEl.classList.contains("active"))positionLightbox()});
 $("print-range-dialog").addEventListener("click",e=>{if(e.target.id==="print-range-dialog")closePrintDialog()});
 }
-function init(){initCalculatorPanel();buildRulerTicks();initFromHash();initPageCount();renderTOC();restoreUiState();bindEvents();ensureSmartNavVisible();loadPage(config.currentPage);if(config.toc&&config.toc.chapters&&config.toc.chapters.length){setTimeout(()=>toggleTOC(true),80)}updateSmartNav()}
+function init(){initCalculatorPanel();buildRulerTicks();initFromHash();initPageCount();renderTOC();restoreUiState();bindEvents();ensureSmartNavVisible();loadPage(config.currentPage);if(!reader&&config.toc&&config.toc.chapters&&config.toc.chapters.length){setTimeout(()=>toggleTOC(true),80)}updateSmartNav()}
 init();
+reader?.open();
 })();
 </script>
 <script src="../recorder.js?v=mic-meter-silent-20261105"></script>
-<script src="../whiteboard.js?v=mode-toggle-f2-20261106"></script>
+<script src="../whiteboard.js?v=book-pages-20261216"></script>
 </body>
 </html>

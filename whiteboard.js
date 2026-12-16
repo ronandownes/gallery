@@ -807,8 +807,9 @@ const loadImage=url=>new Promise((resolve,reject)=>{
 });
 button.addEventListener("click",async()=>{
  if(button.disabled)return;
+ if(window.galleryPrintedImage && !window.galleryPrintedImage(1))return;
  const totalPages=Number.parseInt(total.textContent||"0",10);
- const currentPage=Number.parseInt(current.textContent||"1",10);
+ const currentPage=Number.parseInt(current.textContent||"1",10)||1;
  if(!Number.isInteger(totalPages)||totalPages<1)return alert("Page count is unavailable.");
  const written=[];
  for(let n=1;n<=totalPages;n++){
@@ -833,13 +834,13 @@ button.addEventListener("click",async()=>{
   const base=new URL(pageImage.currentSrc||pageImage.src,location.href);
   const currentFilename=(base.pathname.split("/").pop()||"001.webp");
   const match=currentFilename.match(/^(\d+)(\.[^.]+)$/);
-  if(!match)throw Error("Unknown Gallery page naming convention.");
-  const widthDigits=match[1].length,extension=match[2];
+  if(!match && !window.galleryPrintedImage)throw Error("Unknown Gallery page naming convention.");
+  const widthDigits=match?.[1].length,extension=match?.[2];
   const displayWidth=pageImage.getBoundingClientRect().width;
   for(const {n,ink} of selected){
    const url=new URL(base.href);
-   url.pathname=url.pathname.replace(/[^/]+$/,String(n).padStart(widthDigits,"0")+extension);
-   const img=await loadImage(url.href);
+   if(!window.galleryPrintedImage)url.pathname=url.pathname.replace(/[^/]+$/,String(n).padStart(widthDigits,"0")+extension);
+   const img=await loadImage(window.galleryPrintedImage?.(n) || url.href);
    const canvas=document.createElement("canvas");canvas.width=img.naturalWidth;canvas.height=img.naturalHeight;
    const ctx=canvas.getContext("2d");ctx.drawImage(img,0,0);
    applyStrokes(ctx,ink.focus,canvas.width,canvas.height,false,displayWidth);
