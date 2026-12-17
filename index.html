@@ -4,7 +4,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Gallery</title>
+<title>Maths Gallery</title>
 <link rel="icon" type="image/svg+xml" href="favicon.svg?v=4dots">
 <style>
 :root{--ink:#202124;--muted:#5f6368;--line:#dadce0;--page:#f1f3f4;--blue:#205da9}
@@ -17,14 +17,14 @@ body{margin:0;font:16px/1.6 Arial,Helvetica,sans-serif;background:var(--page);co
 .sitebar nav a{color:#344256;text-decoration:none;font-size:14px;font-weight:700;padding:9px 14px;border-radius:7px}
 .sitebar nav a:hover{background:#eef3f8}
 .sitebar nav a.active{border-bottom:3px solid var(--blue);border-radius:0}
-main{max-width:1400px;margin:0 auto;padding:34px 24px 75px}
+main{max-width:1400px;margin:0 auto;padding:20px 24px 60px}
 h1{font-size:34px;font-weight:650;letter-spacing:-.02em;margin:0 0 8px}
 .intro{color:#5f6368;margin:0 0 27px}
 .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(205px,1fr));gap:18px}
 .card{background:#fff;border:1px solid #dce2e8;border-radius:10px;overflow:hidden;box-shadow:0 2px 5px #1c26320a;transition:transform .15s,border-color .15s}
 .card:hover{transform:translateY(-3px);border-color:#205da9}
 .card a{color:inherit;text-decoration:none;display:block}
-.card-thumb{width:100%;aspect-ratio:3/4;object-fit:cover;display:block;background:#fff}
+.card-thumb{width:100%;aspect-ratio:3/4;object-fit:contain;display:block;background:#fff}
 .card-info{padding:12px 14px;border-top:1px solid #e8edf2}
 .card-title{font-size:16px;font-weight:700;color:#202124;margin-bottom:3px;text-transform:uppercase}
 .card-meta{font-size:12px;color:#647080}
@@ -40,54 +40,201 @@ h1{font-size:34px;font-weight:650;letter-spacing:-.02em;margin:0 0 8px}
 .sitebar.topbar nav a.active{background:#eef1f4;border-bottom-color:#5f6368;color:#202124}
 @media(max-width:1170px){.sitebar.topbar{flex-wrap:wrap;padding:7px 12px;gap:0}.sitebar.topbar .brand{height:60px}.sitebar.topbar nav{flex-basis:100%;order:3;min-height:49px;overflow-x:auto}.sitebar.topbar nav a{flex:0 0 auto;min-width:115px;padding:10px}}
 .reference-card a{padding:16px;min-height:8.5rem}.reference-kicker{display:block;color:#205da9;font-size:.77rem;font-weight:700;margin-bottom:6px}.reference-card .card-title{text-transform:none}.reference-card .card-meta{font-size:.875rem;line-height:1.45}main section{margin-bottom:2rem}#class-resources + .grid .card-title{text-transform:none}a:focus-visible{outline:3px solid #205da9;outline-offset:-3px}
+.sr-only{position:absolute;width:1px;height:1px;margin:-1px;padding:0;overflow:hidden;clip-path:inset(50%);white-space:nowrap;border:0}
+main section{margin-bottom:20px}
+main section h2{font-size:1.2rem;margin:0 0 .6rem}
+#class-resources + .grid{grid-template-columns:repeat(5,minmax(0,1fr))}
+.card-info{padding:10px 12px}.card-title{line-height:1.25}.card-meta{font-size:13px}
+.card a{height:100%}.card-thumb{background:#fff}
+#booklet{border-top:1px solid var(--line);padding-top:22px;margin-top:30px}
+#booklet + section .intro{margin-bottom:12px}
+#file-mode{color:#485467;font-size:14px;display:inline-block;margin:12px 0}
+#file-mode[hidden]{display:none}
+@media(min-width:1180px){.sitebar.topbar{min-height:64px}}
+@media(max-width:1170px){.sitebar.topbar{flex-wrap:nowrap;padding:0 10px;min-height:54px}.sitebar.topbar .brand{height:auto;flex:0 0 124px}.sitebar.topbar .brand svg{width:120px}.sitebar.topbar nav{flex:1;min-height:54px}.sitebar.topbar nav a{min-width:0;flex:1;padding:8px 4px}}
+@media(max-width:900px){.grid,#class-resources + .grid{grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}}
+@media(max-width:650px){main{padding:12px}.grid,#class-resources + .grid{grid-template-columns:repeat(2,minmax(0,1fr))}.card-info{padding:9px}.card-title{font-size:15px}.card-meta{font-size:12px}.sitebar.topbar .brand{flex-basis:94px}.sitebar.topbar .brand svg{width:90px}#open-pretext ~ .grid,#booklet + .grid{grid-template-columns:1fr}}
+@media(prefers-reduced-motion:reduce){.card,.card:hover{transition:none;transform:none}}
 </style>
 </head>
-<body><header class="sitebar topbar"><a class="brand" href="https://ronandownes.github.io/" aria-label="Well Connected home"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 205 64" role="img" aria-label="Maths, four coloured dots"><g transform="translate(4 8)"><circle cx="10" cy="10" r="9" fill="#E63329"/><circle cx="34" cy="10" r="9" fill="#3FAE49"/><circle cx="10" cy="34" r="9" fill="#2D7DD2"/><circle cx="34" cy="34" r="9" fill="#1A1A1A"/></g><text x="63" y="38" font-family="Arial,Helvetica,sans-serif" font-size="33" font-weight="700" fill="#202124">Maths</text></svg></a><nav aria-label="Gallery navigation"><a href="https://ronandownes.github.io/">Home</a><a href="https://ronandownes.github.io/apps/">Apps</a><a href="index.html" class="active" aria-current="page">Gallery</a></nav></header><main><h1>Maths gallery</h1><p class="intro">Mathematics formulae, tables and textbook collections.</p>
-<section aria-labelledby="class-resources"><h2 id="class-resources">Higher Level Maths and log tables</h2>
+<body><header class="sitebar topbar"><a class="brand" href="https://ronandownes.github.io/" aria-label="Well Connected home"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 205 64" role="img" aria-label="Maths, four coloured dots"><g transform="translate(4 8)"><circle cx="10" cy="10" r="9" fill="#E63329"/><circle cx="34" cy="10" r="9" fill="#3FAE49"/><circle cx="10" cy="34" r="9" fill="#2D7DD2"/><circle cx="34" cy="34" r="9" fill="#1A1A1A"/></g><text x="63" y="38" font-family="Arial,Helvetica,sans-serif" font-size="33" font-weight="700" fill="#202124">Maths</text></svg></a><nav aria-label="Gallery navigation"><a href="https://ronandownes.github.io/">Home</a><a href="https://ronandownes.github.io/apps/">Apps</a><a href="index.html" class="active" aria-current="page">Gallery</a></nav></header><main><h1 class="sr-only">Maths gallery</h1>
+<section aria-labelledby="class-resources"><h2 class="sr-only" id="class-resources">Higher Level Maths and log tables</h2>
 <div class="grid">
 <div class="card">
   <a href="tt4/viewer.html">
-    <img class="card-thumb" src="tt4/cover.webp" alt="Text &amp; Tests 4 Higher Level Maths" loading="lazy">
+    <img class="card-thumb" decoding="async" src="tt4/cover.webp" alt="Text &amp; Tests 4 Higher Level Maths" loading="eager">
     <div class="card-info">
       <div class="card-title">Text &amp; Tests 4</div>
-      <div class="card-meta">Higher Level · 559 pages · 12 ch</div>
+      <div class="card-meta">Higher Level · 12 chapters</div>
     </div>
   </a>
 </div>
 <div class="card">
   <a href="tt5/viewer.html">
-    <img class="card-thumb" src="tt5/cover.webp" alt="Text &amp; Tests 5 Higher Level Maths" loading="lazy">
+    <img class="card-thumb" decoding="async" src="tt5/cover.webp" alt="Text &amp; Tests 5 Higher Level Maths" loading="eager">
     <div class="card-info">
       <div class="card-title">Text &amp; Tests 5</div>
-      <div class="card-meta">Higher Level · 392 pages · 10 ch</div>
+      <div class="card-meta">Higher Level · 10 chapters</div>
     </div>
   </a>
 </div>
 <div class="card">
   <a href="https://ronandownes.github.io/ft/">
-    <img class="card-thumb" src="ft/webp/001.webp" alt="">
+    <img class="card-thumb" decoding="async" src="ft/webp/001.webp" alt="">
     <div class="card-info">
       <div class="card-title">Formulae &amp; Tables</div>
-      <div class="card-meta">Log tables, formulae and statistical tables</div>
+      <div class="card-meta">Log tables</div>
     </div>
   </a>
 </div>
 
 <div class="card">
   <a href="am4/viewer.html">
-    <img class="card-thumb" src="am4/webp/001.webp" alt="">
+    <img class="card-thumb" decoding="async" src="am4/webp/001.webp" alt="">
     <div class="card-info">
       <div class="card-title">AM 4</div>
-      <div class="card-meta">451 pages · 18 ch</div>
+      <div class="card-meta">451 pages · 18 chapters</div>
     </div>
   </a>
 </div>
 <div class="card">
   <a href="am42/viewer.html">
-    <img class="card-thumb" src="am42/webp/001.webp" alt="">
+    <img class="card-thumb" decoding="async" src="am42/webp/001.webp" alt="">
     <div class="card-info">
       <div class="card-title">AM 42</div>
-      <div class="card-meta">401 pages · 19 ch</div>
+      <div class="card-meta">401 pages · 19 chapters</div>
+    </div>
+  </a>
+</div>
+</div></section>
+<section aria-labelledby="more-books"><h2 class="sr-only" id="more-books">More books</h2>
+<div class="grid">
+<div class="card">
+  <a href="tt3/viewer.html">
+    <img class="card-thumb" decoding="async" src="tt3/webp/001.webp" alt="">
+    <div class="card-info">
+      <div class="card-title">Text &amp; Tests 3</div>
+      <div class="card-meta">637 pages · 24 chapters</div>
+    </div>
+  </a>
+</div>
+<div class="card">
+  <a href="am1/viewer.html">
+    <img class="card-thumb" decoding="async" src="am1/webp/001.webp" alt="">
+    <div class="card-info">
+      <div class="card-title">AM 1</div>
+      <div class="card-meta">627 pages · 45 chapters</div>
+    </div>
+  </a>
+</div>
+<div class="card">
+  <a href="am1s/viewer.html">
+    <img class="card-thumb" decoding="async" src="am1s/webp/001.webp" alt="">
+    <div class="card-info">
+      <div class="card-title">am1s</div>
+      <div class="card-meta">290 pages</div>
+    </div>
+  </a>
+</div>
+<div class="card">
+  <a href="am2/viewer.html">
+    <img class="card-thumb" decoding="async" src="am2/webp/001.webp" alt="">
+    <div class="card-info">
+      <div class="card-title">am2</div>
+      <div class="card-meta">468 pages · 30 chapters</div>
+    </div>
+  </a>
+</div>
+<div class="card">
+  <a href="am2s/viewer.html">
+    <img class="card-thumb" decoding="async" src="am2s/webp/001.webp" alt="">
+    <div class="card-info">
+      <div class="card-title">am2s</div>
+      <div class="card-meta">225 pages · 26 chapters</div>
+    </div>
+  </a>
+</div>
+<div class="card">
+  <a href="am3/viewer.html">
+    <img class="card-thumb" decoding="async" src="am3/webp/001.webp" alt="">
+    <div class="card-info">
+      <div class="card-title">am3</div>
+      <div class="card-meta">540 pages · 25 chapters</div>
+    </div>
+  </a>
+</div>
+<div class="card">
+  <a href="am3s/viewer.html">
+    <img class="card-thumb" decoding="async" src="am3s/webp/001.webp" alt="">
+    <div class="card-info">
+      <div class="card-title">am3s</div>
+      <div class="card-meta">256 pages · 20 chapters</div>
+    </div>
+  </a>
+</div>
+
+
+<div class="card">
+  <a href="fam/viewer.html">
+    <img class="card-thumb" decoding="async" src="fam/webp/001.webp" alt="">
+    <div class="card-info">
+      <div class="card-title">fam</div>
+      <div class="card-meta">335 pages · 19 chapters</div>
+    </div>
+  </a>
+</div>
+<div class="card">
+  <a href="fams/viewer.html">
+    <img class="card-thumb" decoding="async" src="fams/webp/001.webp" alt="">
+    <div class="card-info">
+      <div class="card-title">fams</div>
+      <div class="card-meta">426 pages · 12 chapters</div>
+    </div>
+  </a>
+</div>
+
+<div class="card">
+  <a href="lca1/viewer.html">
+    <img class="card-thumb" decoding="async" src="lca1/webp/001.webp" alt="">
+    <div class="card-info">
+      <div class="card-title">lca1</div>
+      <div class="card-meta">126 pages · 4 chapters</div>
+    </div>
+  </a>
+</div>
+<div class="card">
+  <a href="lca2/viewer.html">
+    <img class="card-thumb" decoding="async" src="lca2/webp/001.webp" alt="">
+    <div class="card-info">
+      <div class="card-title">lca2</div>
+      <div class="card-meta">140 pages · 4 chapters</div>
+    </div>
+  </a>
+</div>
+<div class="card">
+  <a href="lca3/viewer.html">
+    <img class="card-thumb" decoding="async" src="lca3/webp/001.webp" alt="">
+    <div class="card-info">
+      <div class="card-title">lca3</div>
+      <div class="card-meta">142 pages · 4 chapters</div>
+    </div>
+  </a>
+</div>
+<div class="card">
+  <a href="lca4/viewer.html">
+    <img class="card-thumb" decoding="async" src="lca4/webp/001.webp" alt="">
+    <div class="card-info">
+      <div class="card-title">lca4</div>
+      <div class="card-meta">144 pages · 5 chapters</div>
+    </div>
+  </a>
+</div>
+<div class="card">
+  <a href="ty/viewer.html">
+    <img class="card-thumb" decoding="async" src="ty/webp/001.webp" alt="">
+    <div class="card-info">
+      <div class="card-title">ty</div>
+      <div class="card-meta">124 pages · 13 chapters</div>
     </div>
   </a>
 </div>
@@ -101,136 +248,35 @@ h1{font-size:34px;font-weight:650;letter-spacing:-.02em;margin:0 0 8px}
 <article class="card reference-card"><a href="https://pretextbooks.github.io/introductory-statistics/frontmatter.html"><span class="reference-kicker">OpenIntro · Statistics</span><div class="card-title">Introductory Statistics</div><div class="card-meta">Data, probability and distributions.</div></a></article>
 <article class="card reference-card"><a href="https://stats.optimabooks.org/"><span class="reference-kicker">OPTIMA · Statistics</span><div class="card-title">OPTIMA Statistics</div><div class="card-meta">Another set of explanations, examples and student solutions.</div></a></article>
 </div></section>
-<h2>Other textbook collections</h2>
-<div class="grid">
-<div class="card">
-  <a href="tt3/viewer.html">
-    <img class="card-thumb" src="tt3/webp/001.webp" alt="">
-    <div class="card-info">
-      <div class="card-title">Text &amp; Tests 3</div>
-      <div class="card-meta">637 pages · 24 ch</div>
-    </div>
-  </a>
-</div>
-<div class="card">
-  <a href="am1/viewer.html">
-    <img class="card-thumb" src="am1/webp/001.webp" alt="">
-    <div class="card-info">
-      <div class="card-title">am1</div>
-      <div class="card-meta">627 pages · 45 ch</div>
-    </div>
-  </a>
-</div>
-<div class="card">
-  <a href="am1s/viewer.html">
-    <img class="card-thumb" src="am1s/webp/001.webp" alt="">
-    <div class="card-info">
-      <div class="card-title">am1s</div>
-      <div class="card-meta">290 pages</div>
-    </div>
-  </a>
-</div>
-<div class="card">
-  <a href="am2/viewer.html">
-    <img class="card-thumb" src="am2/webp/001.webp" alt="">
-    <div class="card-info">
-      <div class="card-title">am2</div>
-      <div class="card-meta">468 pages · 30 ch</div>
-    </div>
-  </a>
-</div>
-<div class="card">
-  <a href="am2s/viewer.html">
-    <img class="card-thumb" src="am2s/webp/001.webp" alt="">
-    <div class="card-info">
-      <div class="card-title">am2s</div>
-      <div class="card-meta">225 pages · 26 ch</div>
-    </div>
-  </a>
-</div>
-<div class="card">
-  <a href="am3/viewer.html">
-    <img class="card-thumb" src="am3/webp/001.webp" alt="">
-    <div class="card-info">
-      <div class="card-title">am3</div>
-      <div class="card-meta">540 pages · 25 ch</div>
-    </div>
-  </a>
-</div>
-<div class="card">
-  <a href="am3s/viewer.html">
-    <img class="card-thumb" src="am3s/webp/001.webp" alt="">
-    <div class="card-info">
-      <div class="card-title">am3s</div>
-      <div class="card-meta">256 pages · 20 ch</div>
-    </div>
-  </a>
-</div>
-
-
-<div class="card">
-  <a href="fam/viewer.html">
-    <img class="card-thumb" src="fam/webp/001.webp" alt="">
-    <div class="card-info">
-      <div class="card-title">fam</div>
-      <div class="card-meta">335 pages · 19 ch</div>
-    </div>
-  </a>
-</div>
-<div class="card">
-  <a href="fams/viewer.html">
-    <img class="card-thumb" src="fams/webp/001.webp" alt="">
-    <div class="card-info">
-      <div class="card-title">fams</div>
-      <div class="card-meta">426 pages · 12 ch</div>
-    </div>
-  </a>
-</div>
-
-<div class="card">
-  <a href="lca1/viewer.html">
-    <img class="card-thumb" src="lca1/webp/001.webp" alt="">
-    <div class="card-info">
-      <div class="card-title">lca1</div>
-      <div class="card-meta">126 pages · 4 ch</div>
-    </div>
-  </a>
-</div>
-<div class="card">
-  <a href="lca2/viewer.html">
-    <img class="card-thumb" src="lca2/webp/001.webp" alt="">
-    <div class="card-info">
-      <div class="card-title">lca2</div>
-      <div class="card-meta">140 pages · 4 ch</div>
-    </div>
-  </a>
-</div>
-<div class="card">
-  <a href="lca3/viewer.html">
-    <img class="card-thumb" src="lca3/webp/001.webp" alt="">
-    <div class="card-info">
-      <div class="card-title">lca3</div>
-      <div class="card-meta">142 pages · 4 ch</div>
-    </div>
-  </a>
-</div>
-<div class="card">
-  <a href="lca4/viewer.html">
-    <img class="card-thumb" src="lca4/webp/001.webp" alt="">
-    <div class="card-info">
-      <div class="card-title">lca4</div>
-      <div class="card-meta">144 pages · 5 ch</div>
-    </div>
-  </a>
-</div>
-<div class="card">
-  <a href="ty/viewer.html">
-    <img class="card-thumb" src="ty/webp/001.webp" alt="">
-    <div class="card-info">
-      <div class="card-title">ty</div>
-      <div class="card-meta">124 pages · 13 ch</div>
-    </div>
-  </a>
-</div>
-</div></main></body>
+<a id="file-mode" hidden href="#local-files">Use local files for Text &amp; Tests 4 and 5</a>
+</main>
+<script>
+/* An opt-in bookmark connects the two covers to the owner-only image reader.
+   Everyone else retains the original device-local route. No credentials in links. */
+(() => {
+  const key = "maths-gallery:my-books";
+  const reset = document.getElementById("file-mode");
+  const links = Array.from(document.querySelectorAll('#class-resources + .grid a'))
+    .filter(a => /^tt[45]\/viewer\.html$/.test(a.getAttribute('href')))
+    .map(a => [a,a.getAttribute("href")]);
+  let enabled = false;
+  function refresh() {
+    try { enabled = localStorage.getItem(key) === 'on'; } catch {}
+    if (location.hash === "#my-books" || location.hash === "#local-files") {
+      enabled = location.hash === "#my-books";
+      try {
+        if (enabled) localStorage.setItem(key, "on");
+        else localStorage.removeItem(key);
+      } catch {}
+    }
+    for (const [a,path] of links) {
+      a.href = enabled ? "https://maths-gallery-tt4-tt5.ronandownes.chatgpt.site/" + path : path;
+    }
+    reset.hidden = !enabled;
+  }
+  refresh();
+  window.addEventListener("hashchange", refresh);
+  window.addEventListener("pageshow", refresh);
+})();
+</script></body>
 </html>

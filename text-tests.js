@@ -1,5 +1,5 @@
-/* Text & Tests — the site contains covers, navigation and byte indexes only.
- * A local PDF or the paired uncompressed image archive supplies the pages.
+/* Text & Tests — the public site uses local PDFs or the paired image archive.
+ * The private edition serves full page images with the same contents and numbering.
  * Never send file bytes or chosen filenames to the server.
  */
 (() => {
@@ -70,7 +70,9 @@
     const offset = config.pageOffset;
     const indexOfPage = page => Number(page) - 1 + offset;
     const printed = index => index + 1 - offset;
-    const label = index => front[index] || (index === last ? "Back" : String(printed(index)));
+    const direct = config.imgBase === "webp";
+    const blank = index => direct && index < last && printed(index) > answers.end;
+    const label = index => front[index] || (index === last ? "Back" : blank(index) ? "Blank" : String(printed(index)));
     const fromHash = () => {
       const page = new URLSearchParams(location.hash.slice(1)).get("page");
       if (page === "back") return last;
@@ -80,9 +82,9 @@
     };
     const urls = new Map();
     let sourceFile, ranges, busy = false;
-    const ready = () => local || !!sourceFile;
+    const ready = () => direct || local || !!sourceFile;
     const source = index => {
-      if (local) return config.imgBase + "/" + config.pages[index];
+      if (direct || local) return config.imgBase + "/" + config.pages[index];
       if (!sourceFile) return "cover.webp";
       if (!urls.has(index)) {
         const [start, size] = ranges[index];
@@ -186,7 +188,7 @@
     function update() {
       const index = config.currentPage;
       const page = printed(index);
-      const key = index === last ? "back" : label(index);
+      const key = index === last ? "back" : blank(index) ? printed(index) : label(index);
       const hash = "#page=" + key;
       if (location.hash !== hash) {
         try { history.replaceState(null, "", hash); }
@@ -199,11 +201,22 @@
         if (active) selected = el;
       }
       const where = index < offset ? ["Front cover", "Publication details", "Contents · 1 of 3", "Contents · 2 of 3", "Contents · 3 of 3", "Preface"][index]
-        : index === last ? "Back cover"
+        : index === last ? "Back cover" : blank(index) ? "Inside back cover"
         : [page >= answers.start ? "Answers" : "", selected?.querySelector("span")?.textContent, "p. " + page].filter(Boolean).join(" · ");
-      get("tt-location").textContent = index === 0 ? chapters.length - 1 + " chapters · " + (last - offset) + " numbered pages" : where;
+      if (direct) document.title = upper + " · " + where;
+      else get("tt-location").textContent = index === 0 ? chapters.length - 1 + " chapters · " + (last - offset) + " numbered pages" : where;
       pageImage.alt = ready() ? upper + " · " + where : upper + " cover";
       get("current-page")?.setAttribute("title", "Go to printed page");
+    }
+
+    // The owner-only build has full, numbered WebP pages, just like AM1.
+    // Nothing to import, store or ask the reader to choose.
+    if (direct) {
+      function open() {
+        if (config.currentPage !== 0 || innerWidth < 920) toggleTOC(false);
+        window.addEventListener("hashchange", () => go(fromHash()));
+      }
+      return {render, update, fromHash, sidebar, source, ready, label, open};
     }
 
     const openPanel = document.createElement("section");

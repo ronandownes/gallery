@@ -106,9 +106,9 @@ def read_page_offset(book_dir):
                 return safe_int(parts[1], 0)
     return 0
 
-def build_viewer(book_dir, template_html):
+def build_viewer(book_dir, template_html, *, private_images=False):
     image_files = list_images(book_dir / IMAGE_DIR_NAME)
-    local_pages = local_book_pages(book_dir)
+    local_pages = [] if private_images else local_book_pages(book_dir)
     if not image_files and not local_pages:
         print(f"SKIP {book_dir.name}: no images in {IMAGE_DIR_NAME}/")
         return False
@@ -117,15 +117,21 @@ def build_viewer(book_dir, template_html):
     page_offset = read_page_offset(book_dir)
 
     rendered = template_html
-    if local_pages:
+    if local_pages or private_images:
         # Keep the canonical TOC in printed numbers. Only the reader maps to the image index.
         name = html.escape(book_dir.name)
         resources = f'''<link rel="stylesheet" href="../text-tests.css">
 <script src="../text-tests-files.js"></script>
 <script src="../text-tests.js" data-book="{name}"></script>'''
+        if private_images:
+            resources = resources.replace('<script src="../text-tests-files.js"></script>\n', '')
         rendered = rendered.replace("<!-- book-resources -->", resources)
         rendered = rendered.replace("<title>__BOOK_NAME__ - Viewer</title>",
                                     f"<title>{name.upper()} · Text &amp; Tests {name[-1]} · Higher Level Maths</title>")
+    if private_images:
+        # TT4 includes a blank leaf between the answers and back cover.
+        rendered = rendered.replace('const printedCount = config.pages.length - config.pageOffset - (reader ? 1 : 0);',
+                                    'const printedCount = config.toc.chapters.at(-1).end;')
     rendered = rendered.replace('__BOOK_NAME__', html.escape(book_dir.name))
     rendered = rendered.replace('__PAGES__', json.dumps(pages))
     rendered = rendered.replace('__IMG_BASE__', json.dumps("pages" if local_pages else IMAGE_DIR_NAME))
@@ -144,9 +150,11 @@ def build_viewer(book_dir, template_html):
         'imageDir': IMAGE_DIR_NAME,
     }
     if local_pages:
-        index_data.update(imageDir=None, localImages=True, cover="cover.webp",
+        index_data.update(imageDir=None, localImages=True)
+    if local_pages or private_images:
+        index_data.update(cover="cover.webp",
                           tocChapters=sum(bool(c['code']) for c in toc['chapters']),
-                          printedPages=len(pages) - page_offset - 1)
+                          printedPages=toc['chapters'][-1]['end'] if private_images else len(pages) - page_offset - 1)
     (book_dir / 'index.json').write_text(json.dumps(index_data, indent=2), encoding='utf-8')
     toc_name = find_toc_file(book_dir).name if find_toc_file(book_dir) else 'none'
     print(f"OK   {book_dir.name}: {len(pages)} pages, {index_data['tocChapters']} chapters ({toc_name})")
