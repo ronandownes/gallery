@@ -74,7 +74,7 @@ main section h2{font-size:1.2rem;margin:0 0 .6rem}
     <img class="card-thumb" decoding="async" src="tt5/cover.webp" alt="Text &amp; Tests 5 Higher Level Maths" loading="eager">
     <div class="card-info">
       <div class="card-title">Text &amp; Tests 5</div>
-      <div class="card-meta">Higher Level · 10 chapters</div>
+      <div class="card-meta">Higher Level · 385 pages · 10 chapters</div>
     </div>
   </a>
 </div>
@@ -248,16 +248,16 @@ main section h2{font-size:1.2rem;margin:0 0 .6rem}
 <article class="card reference-card"><a href="https://pretextbooks.github.io/introductory-statistics/frontmatter.html"><span class="reference-kicker">OpenIntro · Statistics</span><div class="card-title">Introductory Statistics</div><div class="card-meta">Data, probability and distributions.</div></a></article>
 <article class="card reference-card"><a href="https://stats.optimabooks.org/"><span class="reference-kicker">OPTIMA · Statistics</span><div class="card-title">OPTIMA Statistics</div><div class="card-meta">Another set of explanations, examples and student solutions.</div></a></article>
 </div></section>
-<a id="file-mode" hidden href="#local-files">Use local files for Text &amp; Tests 4 and 5</a>
+<a id="file-mode" hidden href="#local-files">Use local files for Text &amp; Tests 4</a>
 </main>
 <script>
-/* An opt-in bookmark connects the two covers to the owner-only image reader.
-   Everyone else retains the original device-local route. No credentials in links. */
+/* An opt-in bookmark connects the TT4 cover to the owner-only image reader. TT5 uses its new WebP pages.
+   TT4 otherwise retains the device-local route. No credentials in links. */
 (() => {
   const key = "maths-gallery:my-books";
   const reset = document.getElementById("file-mode");
   const links = Array.from(document.querySelectorAll('#class-resources + .grid a'))
-    .filter(a => /^tt[45]\/viewer\.html$/.test(a.getAttribute('href')))
+    .filter(a => /^tt4\/viewer\.html$/.test(a.getAttribute('href')))
     .map(a => [a,a.getAttribute("href")]);
   let enabled = false;
   function refresh() {
