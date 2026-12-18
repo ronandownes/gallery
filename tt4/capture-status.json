@@ -1,0 +1,18 @@
+{
+  "capturedImages": 553,
+  "capturedPrintedPages": 547,
+  "missingPrintedPages": [
+    548,
+    549,
+    550,
+    551
+  ],
+  "missingBackMatter": [
+    "Inside back cover",
+    "Back cover"
+  ],
+  "captureWidth": 1569,
+  "captureHeight": 2071,
+  "imageBase": "https://raw.githubusercontent.com/ronandownes/gallery/tt4-captures/tt4/webp",
+  "pageCount": 559
+}

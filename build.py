@@ -36,7 +36,7 @@ def find_books(gallery, only=None):
             continue
         if only is not None and entry.name not in only:
             continue
-        if local_book_pages(entry) or list_images(entry / IMAGE_DIR_NAME):
+        if (entry / 'capture-status.json').is_file() or local_book_pages(entry) or list_images(entry / IMAGE_DIR_NAME):
             books.append(entry)
     return books
 
@@ -108,12 +108,16 @@ def read_page_offset(book_dir):
 
 def build_viewer(book_dir, template_html, *, private_images=False):
     image_files = list_images(book_dir / IMAGE_DIR_NAME)
-    direct_images = book_dir.name == 'tt5' and bool(image_files)
+    status_path = book_dir / 'capture-status.json'
+    capture = json.loads(status_path.read_text(encoding='utf-8')) if status_path.is_file() else {}
+    external_base = capture.get('imageBase')
+    external_pages = [f'{i:03}.webp' for i in range(1, capture.get('pageCount', 0) + 1)] if external_base else []
+    direct_images = bool(external_pages) or (book_dir.name in ('tt4', 'tt5') and bool(image_files))
     local_pages = [] if private_images or direct_images else local_book_pages(book_dir)
-    if not image_files and not local_pages:
+    if not image_files and not local_pages and not external_pages:
         print(f"SKIP {book_dir.name}: no images in {IMAGE_DIR_NAME}/")
         return False
-    pages = local_pages or [p.name for p in image_files]
+    pages = external_pages or local_pages or [p.name for p in image_files]
     toc = parse_toc(book_dir)
     page_offset = read_page_offset(book_dir)
 
@@ -135,9 +139,22 @@ def build_viewer(book_dir, template_html, *, private_images=False):
                                     'const printedCount = config.toc.chapters.at(-1).end;')
     rendered = rendered.replace('__BOOK_NAME__', html.escape(book_dir.name))
     rendered = rendered.replace('__PAGES__', json.dumps(pages))
-    rendered = rendered.replace('__IMG_BASE__', json.dumps("pages" if local_pages else IMAGE_DIR_NAME))
+    rendered = rendered.replace('__IMG_BASE__', json.dumps(external_base or ("pages" if local_pages else IMAGE_DIR_NAME)))
     rendered = rendered.replace('__TOC__', json.dumps(toc))
     rendered = rendered.replace('__PAGE_OFFSET__', str(page_offset))
+
+    # Optional capture status makes incomplete books explicit without shifting page numbers.
+    if external_base:
+        rendered = rendered.replace('const reader = window.createLocalReader?.', 'pageImage.crossOrigin = "anonymous";\nconst reader = window.createLocalReader?.')
+    if direct_images and capture:
+        missing = capture.get("missingPrintedPages", [])
+        if missing:
+            first, last = missing[0], missing[-1]
+            note = (f'<div class="tt-links" style="font-size:12px;padding:8px 10px;line-height:1.45" role="note">'
+                    f'Captured pages 1–{capture["capturedPrintedPages"]}. Pages {first}–{last} and the back cover are not yet captured. '
+                    '<a href="local-viewer.html" style="color:inherit;text-decoration:underline">Open original local-file reader</a>.</div>')
+            rendered = rendered.replace('<div class="toc-content" id="toc-content"></div>',
+                                        note + '\n  <div class="toc-content" id="toc-content"></div>')
 
     (book_dir / 'viewer.html').write_text(rendered, encoding='utf-8')
 
@@ -148,7 +165,7 @@ def build_viewer(book_dir, template_html, *, private_images=False):
         'pageOffset': page_offset,
         'hasTOC': len(toc['chapters']) > 0,
         'tocChapters': len(toc['chapters']),
-        'imageDir': IMAGE_DIR_NAME,
+        'imageDir': external_base or IMAGE_DIR_NAME,
     }
     if local_pages:
         index_data.update(imageDir=None, localImages=True)

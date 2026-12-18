@@ -70,7 +70,7 @@
     const offset = config.pageOffset;
     const indexOfPage = page => Number(page) - 1 + offset;
     const printed = index => index + 1 - offset;
-    const direct = config.imgBase === "webp";
+    const direct = config.imgBase === "webp" || config.imgBase === "https://raw.githubusercontent.com/ronandownes/gallery/tt4-captures/tt4/webp";
     const blank = index => direct && index < last && printed(index) > answers.end;
     const label = index => front[index] || (index === last ? "Back" : blank(index) ? "Blank" : String(printed(index)));
     const fromHash = () => {
