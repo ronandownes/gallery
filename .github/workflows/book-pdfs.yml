@@ -1,0 +1,72 @@
+name: Build captured textbook PDFs
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - '.github/workflows/book-pdfs.yml'
+      - 'tools/book_publish.py'
+permissions:
+  contents: write
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        book: [tt4, tt5]
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout: |
+            tools
+            tt4/toc.txt
+            tt5/toc.txt
+            tt5/webp
+          sparse-checkout-cone-mode: false
+          persist-credentials: false
+      - uses: actions/checkout@v4
+        if: matrix.book == 'tt4'
+        with:
+          ref: tt4-captures
+          path: tt4-source
+          sparse-checkout: tt4/webp
+          sparse-checkout-cone-mode: false
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m pip install Pillow PyMuPDF
+      - name: Assemble full and chapter PDFs
+        shell: bash
+        run: |
+          set -e
+          book="${{ matrix.book }}"
+          if [[ "$book" == tt4 ]]; then
+            python tools/book_publish.py --source tt4-source/tt4/webp --out downloads --title 'Text & Tests 4 (provisional capture)' --id tt4 --toc tt4/toc.txt --notice 'Provisional: printed pages 548–551 and back matter not captured. Labeled placeholders preserve numbering.' --no-zip
+          else
+            python tools/book_publish.py --source tt5/webp --out downloads --title 'Text & Tests 5' --id tt5 --toc tt5/toc.txt --no-zip
+          fi
+          python - <<'PY'
+          import json,fitz
+          from pathlib import Path
+          p=Path('downloads');m=json.loads((p/'index.json').read_text())
+          with fitz.open(p/m['fullPdf']) as d:
+              assert len(d)==m['captureCount']
+              assert len(d.get_toc())==len(m['chapters'])
+          for c in m['chapters']:
+              with fitz.open(p/c['file']) as d:
+                  assert len(d)==c['end']-c['start']+1
+          PY
+      - name: Publish PDF downloads
+        shell: bash
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -e
+          book="${{ matrix.book }}"
+          tag="$book-captured-pdfs-v1"
+          if ! gh release view "$tag" --repo "$GITHUB_REPOSITORY" >/dev/null 2>&1; then
+            gh release create "$tag" --repo "$GITHUB_REPOSITORY" --target "$GITHUB_SHA" --title "Captured textbook PDFs: $book" --notes "Full book and chapter PDFs. TT4 is provisional, with four missing printed pages clearly marked." --draft
+          fi
+          gh release upload "$tag" --repo "$GITHUB_REPOSITORY" downloads/*.pdf downloads/index.json --clobber
+          gh release edit "$tag" --repo "$GITHUB_REPOSITORY" --draft=false
