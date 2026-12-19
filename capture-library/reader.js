@@ -9,8 +9,8 @@ const title=({'ttty':'Text & Tests for Transition Year','effectivemaths-1':'Effe
 document.title=$('title').textContent=title;
 const same=(v,min,max)=>Number.isInteger(v)&&v>=min&&v<=max;
 let nav=await get(id+'/navigation.json').catch(()=>null);
-if(!nav&&m.navigation)nav={...m.navigation,imageBase:m.imageBase};
 if(nav?.imageBase!==m.imageBase)nav=null;
+if(!nav&&m.navigation)nav={...m.navigation,imageBase:m.imageBase};
 const contents=(nav?.contents||[]).filter(p=>same(p,1,n));
 const offset=Number.isInteger(nav?.pageOffset)?nav.pageOffset:(m.chapters?.length?m.pageOffset:null);
 const mapped=(nav?.chapters||[]).filter(c=>same(c.target,1,n)&&contents.includes(c.contentsPage)&&Array.isArray(c.rect)&&c.rect.length===4&&c.rect.every(v=>Number.isFinite(v)&&v>=0&&v<=1)).sort((a,b)=>a.target-b.target);
@@ -28,7 +28,7 @@ $('jump').value=offset!==null&&p>offset?p-offset:p;$('jump').title=offset!==null
 $('prev').disabled=p===1;$('next').disabled=p===n;$('contents').disabled=!contents.length;$('tocPrev').hidden=!isContents||ci===0;$('tocNext').hidden=!isContents||ci===contents.length-1;$('back').hidden=!isContents||!lastReading;
 $('chapters').value='';$('spots').replaceChildren();
 for(const c of mapped.filter(c=>c.contentsPage===p))addspot(c.rect,'Jump to '+c.title+' — page '+c.start,()=>{lastReading=0;go(c.target)},true);
-if(!isContents&&contents.length&&offset!==null&&p>offset&&nav?.footerCorners){const printed=p-offset;addspot([printed%2?.88:0,.90,.12,.10],'Return to contents',toContents)}
+if(!isContents&&contents.length&&offset!==null&&p>offset){const printed=p-offset;if(nav?.footerCorners)addspot([printed%2 ? .88 : 0,.90,.12,.10],'Return to contents',toContents);else if(nav?.footerZone)addspot([0,.92,1,.08],'Return to contents',toContents)}
 $('status').textContent=isContents?'Click a chapter on the original contents page.':contents.length?'':chapters.length?'Use the chapter menu. Original contents mapping is not yet available.':'Original contents mapping pending; use the arrows or page field.';
 $('status').hidden=!$('status').textContent;
 if(hash)history.replaceState(null,'','#page='+p);
