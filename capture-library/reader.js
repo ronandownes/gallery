@@ -5,7 +5,7 @@ const id=new URLSearchParams(location.search).get('book');
 if(!id||!/^[a-z0-9-]+$/.test(id))throw Error('Invalid book');
 const get=async path=>{const r=await fetch(path,{cache:'no-cache'});if(!r.ok)throw Error('Book data unavailable');return r.json()};
 const m=await get(id+'/index.json');const n=m.pages.length;
-const title=({'ttty':'Text & Tests for Transition Year','effectivemaths-1':'Effective Maths 1'})[id]||m.title;
+const title=({'ttty':'Text & Tests for Transition Year','effectivemaths-1':'Effective Maths 1','effectivemaths2':'Effective Maths 2'})[id]||m.title;
 document.title=$('title').textContent=title;
 const same=(v,min,max)=>Number.isInteger(v)&&v>=min&&v<=max;
 let nav=await get(id+'/navigation.json').catch(()=>null);
@@ -20,16 +20,31 @@ function addspot(rect,label,action,isToc=false){const e=document.createElement('
 function relevant(p){return [...mapped].reverse().find(c=>c.target<=p)?.contentsPage||contents[0]}
 function toContents(){if(!contents.length)return;if(!contents.includes(current))lastReading=current;go(relevant(current))}
 function returnOrContents(){if(contents.includes(current)&&lastReading)go(lastReading);else toContents()}
-function label(p){return offset!==null&&p>offset?'Page '+(p-offset):'Capture '+p}
+function label(p){
+  const front=nav?.frontMatter?.[p];
+  if(front) return 'Page '+front.number;
+  return offset!==null&&p>offset?'Page '+(p-offset):'Capture '+p;
+}
+function addPageReturn(p){
+  if(!contents.length||offset===null||contents.includes(p))return;
+  const front=nav?.frontMatter?.[p];
+  if(p<=offset&&!front)return;
+  if(nav?.footerCorners){
+    const right=front ? front.side==='right' : (p-offset)%2===1;
+    addspot([right ? .88 : 0,.90,.12,.10],'Return to contents',toContents);
+  }else if(nav?.footerZone){
+    addspot([0,.92,1,.08],'Return to contents',toContents);
+  }
+}
 function go(p,hash=true){if(!same(p,1,n))return;current=p;const isContents=contents.includes(p);const ci=contents.indexOf(p);
 $('page').src=new URL(m.pages[p-1].file,m.imageBase).href;$('page').alt=title+' — '+label(p);
 $('number').textContent=isContents?'Contents '+(ci+1)+'/'+contents.length:label(p);$('number').disabled=!contents.length;$('number').title=isContents&&lastReading?'Back to reading page':'Return to relevant contents page';
-$('jump').value=offset!==null&&p>offset?p-offset:p;$('jump').title=offset!==null?'Enter printed page number':'Enter capture number';$('jump').max=n-(offset||0);
+$('jump').value=offset===null?p:(p>offset?p-offset:'');$('jump').title=offset!==null?'Enter printed page number':'Enter capture number';$('jump').max=n-(offset||0);
 $('prev').disabled=p===1;$('next').disabled=p===n;$('contents').disabled=!contents.length;$('tocPrev').hidden=!isContents||ci===0;$('tocNext').hidden=!isContents||ci===contents.length-1;$('back').hidden=!isContents||!lastReading;
 $('chapters').value='';$('spots').replaceChildren();
 for(const c of mapped.filter(c=>c.contentsPage===p))addspot(c.rect,'Jump to '+c.title+' — page '+c.start,()=>{lastReading=0;go(c.target)},true);
-if(!isContents&&contents.length&&offset!==null&&p>offset){const printed=p-offset;if(nav?.footerCorners)addspot([printed%2 ? .88 : 0,.90,.12,.10],'Return to contents',toContents);else if(nav?.footerZone)addspot([0,.92,1,.08],'Return to contents',toContents)}
-$('status').textContent=isContents?'Click a chapter on the original contents page.':contents.length?'':chapters.length?'Use the chapter menu. Original contents mapping is not yet available.':'Original contents mapping pending; use the arrows or page field.';
+addPageReturn(p);
+$('status').textContent=isContents?'Click a chapter to open it. Click the printed page number to return here.':contents.length?'':chapters.length?'Use the chapter menu. Original contents mapping is not yet available.':'Original contents mapping pending; use the arrows or page field.';
 $('status').hidden=!$('status').textContent;
 if(hash)history.replaceState(null,'','#page='+p);
 }
@@ -37,7 +52,10 @@ for(const c of chapters){const opt=document.createElement('option');opt.value=c.
 $('chapters').hidden=!chapters.length;$('chapters').onchange=()=>{const p=Number($('chapters').value);if(p)go(p)};
 $('prev').onclick=()=>go(current-1);$('next').onclick=()=>go(current+1);$('number').onclick=returnOrContents;$('contents').onclick=toContents;$('back').onclick=()=>go(lastReading);
 $('tocPrev').onclick=()=>go(contents[contents.indexOf(current)-1]);$('tocNext').onclick=()=>go(contents[contents.indexOf(current)+1]);
-$('jump').onchange=()=>go(Number($('jump').value)+(offset||0));
+$('jump').onchange=()=>{
+  const number=Number($('jump').value);
+  if(same(number,1,n-(offset||0)))go(number+(offset||0));
+};
 document.addEventListener('keydown',e=>{if(['INPUT','SELECT','TEXTAREA'].includes(e.target.tagName)||e.ctrlKey||e.altKey||e.metaKey)return;if(e.key==='ArrowRight'){e.preventDefault();go(current+1)}if(e.key==='ArrowLeft'){e.preventDefault();go(current-1)}});
 let touch=0;$('sheet').addEventListener('touchstart',e=>{touch=e.changedTouches[0].clientX},{passive:true});$('sheet').addEventListener('touchend',e=>{const delta=e.changedTouches[0].clientX-touch;if(Math.abs(delta)>70)go(current+(delta<0?1:-1))},{passive:true});
 $('page').onerror=()=>{$('status').hidden=false;$('status').textContent='Page could not load. Use the arrows to try another page.'};
