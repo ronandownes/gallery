@@ -5,7 +5,7 @@ const id=new URLSearchParams(location.search).get('book');
 if(!id||!/^[a-z0-9-]+$/.test(id))throw Error('Invalid book');
 const get=async path=>{const r=await fetch(path,{cache:'no-cache'});if(!r.ok)throw Error('Book data unavailable');return r.json()};
 const m=await get(id+'/index.json');const n=m.pages.length;
-const title=({'ttty':'Text & Tests for Transition Year','effectivemaths-1':'Effective Maths 1','effectivemaths2':'Effective Maths 2','tt3':'Text & Tests 3'})[id]||m.title;
+const title=({'ttty':'Text & Tests for Transition Year','effectivemaths-1':'Effective Maths 1','effectivemaths2':'Effective Maths 2','tt3':'Text & Tests 3','ttol2':'Text & Tests 2 – Ordinary Level','tthl2':'Text & Tests 2 – Higher Level','physicsbook':'The Physics Book','activescience':'Active Science'})[id]||m.title;
 document.title=$('title').textContent=title;
 const same=(v,min,max)=>Number.isInteger(v)&&v>=min&&v<=max;
 let nav=await get(id+'/navigation.json').catch(()=>null);
@@ -22,7 +22,8 @@ const answerStart=chapters.find(c=>/^answers(?:\s|$)/i.test(c.title))?.target||0
 const answerEnd=answerStart?(chapters.find(c=>c.target>answerStart)?.target||n+1)-1:0;
 const inAnswers=p=>Boolean(answerStart&&p>=answerStart&&p<=answerEnd);
 const answerLinks=(nav?.answers||[]).filter?.(a=>same(a.from,1,n)&&same(a.target,answerStart,answerEnd))||[];
-function answerJump(){if(!answerStart)return;if(inAnswers(current)&&answerReturn){const back=answerReturn;answerReturn=null;go(back.page,true,back.contents);return;}if(inAnswers(current))return;answerReturn={page:current,contents:returnContents};const link=[...answerLinks].sort((a,b)=>b.from-a.from).find(a=>a.from<=current&&(!a.to||current<=a.to));go(link?.target||answerStart);}
+const answerFor=p=>[...answerLinks].sort((a,b)=>b.from-a.from).find(a=>a.from<=p&&(!a.to||p<=a.to));
+function answerJump(){if(!answerStart)return;if(inAnswers(current)&&answerReturn){const back=answerReturn;answerReturn=null;go(back.page,true,back.contents);return;}if(inAnswers(current))return;answerReturn={page:current,contents:returnContents};const link=answerFor(current);go(link?.target||answerStart);}
 function addspot(rect,label,action,isToc=false){const e=document.createElement('button');e.type='button';e.className='spot'+(isToc?' toc':'');e.style.left=rect[0]*100+'%';e.style.top=rect[1]*100+'%';e.style.width=rect[2]*100+'%';e.style.height=rect[3]*100+'%';e.title=label;e.setAttribute('aria-label',label);e.onclick=action;$('spots').append(e)}
 function relevant(p){return [...mapped].reverse().find(c=>c.target<=p)?.contentsPage||contents[0]}
 function toContents(){if(!contents.length){if(chapters.length){$('chapters').focus();try{$('chapters').showPicker?.()}catch{}}return;}if(contents.includes(current))return;lastReading=current;go(returnContents||relevant(current))}
@@ -50,10 +51,10 @@ $('page').src=new URL(m.pages[p-1].file,m.imageBase).href;$('page').alt=title+' 
 $('number').textContent=isContents?'Contents '+(ci+1)+'/'+contents.length:label(p);$('number').disabled=!contents.length&&!chapters.length;$('number').title=isContents&&lastReading?'Back to reading page':'Return to relevant contents page';
 $('jump').value=offset===null?p:(p>offset?p-offset:'');$('jump').title=offset!==null?'Enter printed page number':'Enter capture number';$('jump').max=n-(offset||0);
 $('prev').disabled=$('edge-prev').disabled=p===1;$('next').disabled=$('edge-next').disabled=p===n;$('contents').disabled=!contents.length&&!chapters.length;$('tocPrev').hidden=!isContents||ci===0;$('tocNext').hidden=!isContents||ci===contents.length-1;$('back').hidden=!isContents||!lastReading;
-$('chapters').value='';$('spots').replaceChildren();$('answers').hidden=!answerStart;$('answers').textContent=inAnswers(p)&&answerReturn?'Back to question':'Answers';$('answers').disabled=inAnswers(p)&&!answerReturn;$('answers').title=inAnswers(p)?'Return to the exact question page':answerLinks.length?'Jump to the associated answers':'Open the answers section; use Back to question to return';
+$('chapters').value='';$('spots').replaceChildren();$('answers').hidden=!answerStart;$('answers').textContent=inAnswers(p)&&answerReturn?'Back to question':!inAnswers(p)&&!answerFor(p)?'Answers section':'Answers';$('answers').disabled=inAnswers(p)&&!answerReturn;$('answers').title=inAnswers(p)?'Return to the exact question page':answerFor(p)?'Jump to the associated answers':'Open the answers section; use Back to question to return';
 for(const c of entries.filter(c=>c.contentsPage===p))addspot(c.rect,'Jump to '+c.title+' — page '+c.start,()=>{lastReading=0;go(c.target,true,c.contentsPage)},true);
 addPageReturn(p);
-$('status').textContent=isContents?(entries.some(c=>c.contentsPage===p)?'Click any contents entry to open its page. Click the printed page number to return here.':'Use the chapter and section menu to jump to a topic.'):contents.length?'':chapters.length?'Use the chapter menu. Original contents mapping is not yet available.':'Original contents mapping pending; use the arrows or page field.';
+$('status').textContent=(nav?.captureNote&&isContents&&entries.length===0)?nav.captureNote:isContents?(entries.some(c=>c.contentsPage===p)?'Click any contents entry to open its page. Click the printed page number to return here.':'Use the chapter and section menu to jump to a topic.'):contents.length?'':chapters.length?'Use the chapter menu. Original contents mapping is not yet available.':'Original contents mapping pending; use the arrows or page field.';
 $('status').hidden=!$('status').textContent;
 if(hash){const fragment=new URLSearchParams({page:String(p)});if(!isContents&&contents.includes(returnContents))fragment.set('contents',String(returnContents));history.replaceState(null,'','#'+fragment);$('page-pane').scrollTop=0;$('page-pane').scrollLeft=0;}
 }
