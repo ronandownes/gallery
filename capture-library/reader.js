@@ -49,7 +49,7 @@ if(layout==='blank')setLayout('none');
 $('page').src=new URL(m.pages[p-1].file,m.imageBase).href;$('page').alt=title+' — '+label(p);
 $('number').textContent=isContents?'Contents '+(ci+1)+'/'+contents.length:label(p);$('number').disabled=!contents.length&&!chapters.length;$('number').title=isContents&&lastReading?'Back to reading page':'Return to relevant contents page';
 $('jump').value=offset===null?p:(p>offset?p-offset:'');$('jump').title=offset!==null?'Enter printed page number':'Enter capture number';$('jump').max=n-(offset||0);
-$('prev').disabled=p===1;$('next').disabled=p===n;$('contents').disabled=!contents.length&&!chapters.length;$('tocPrev').hidden=!isContents||ci===0;$('tocNext').hidden=!isContents||ci===contents.length-1;$('back').hidden=!isContents||!lastReading;
+$('prev').disabled=$('edge-prev').disabled=p===1;$('next').disabled=$('edge-next').disabled=p===n;$('contents').disabled=!contents.length&&!chapters.length;$('tocPrev').hidden=!isContents||ci===0;$('tocNext').hidden=!isContents||ci===contents.length-1;$('back').hidden=!isContents||!lastReading;
 $('chapters').value='';$('spots').replaceChildren();$('answers').hidden=!answerStart;$('answers').textContent=inAnswers(p)&&answerReturn?'Back to question':'Answers';$('answers').disabled=inAnswers(p)&&!answerReturn;$('answers').title=inAnswers(p)?'Return to the exact question page':answerLinks.length?'Jump to the associated answers':'Open the answers section; use Back to question to return';
 for(const c of entries.filter(c=>c.contentsPage===p))addspot(c.rect,'Jump to '+c.title+' — page '+c.start,()=>{lastReading=0;go(c.target,true,c.contentsPage)},true);
 addPageReturn(p);
@@ -59,7 +59,7 @@ if(hash){const fragment=new URLSearchParams({page:String(p)});if(!isContents&&co
 }
 for(const c of chapters){const opt=document.createElement('option');opt.value=c.target;opt.textContent=c.title;$('chapters').append(opt);for(const section of c.sections||[]){if(!same(section.target,1,n))continue;const sub=document.createElement('option');sub.value=section.target;sub.textContent='  '+section.title;$('chapters').append(sub)}}
 $('chapters').hidden=!chapters.length;$('chapters').onchange=()=>{const p=Number($('chapters').value);if(p)go(p,true,contents.includes(current)?current:null)};
-$('prev').onclick=()=>go(current-1);$('next').onclick=()=>go(current+1);$('number').onclick=returnOrContents;$('contents').onclick=toContents;$('answers').onclick=answerJump;$('back').onclick=()=>go(lastReading);
+$('prev').onclick=$('edge-prev').onclick=()=>go(current-1);$('next').onclick=$('edge-next').onclick=()=>go(current+1);for(const button of [$('edge-prev'),$('edge-next')])button.addEventListener('keydown',e=>{if(e.code==='Space')e.stopPropagation()});$('number').onclick=returnOrContents;$('contents').onclick=toContents;$('answers').onclick=answerJump;$('back').onclick=()=>go(lastReading);
 $('tocPrev').onclick=()=>go(contents[contents.indexOf(current)-1]);$('tocNext').onclick=()=>go(contents[contents.indexOf(current)+1]);
 $('jump').onchange=()=>{
   const number=Number($('jump').value);
@@ -170,6 +170,7 @@ function sizePage(){
   if(layout==='right'){pw=Math.round(Math.max(1,availW-12)*split.right);ww=Math.max(1,availW-12-pw)}
   if(layout==='below'){ph=Math.round(Math.max(1,availH-12)*split.below);wh=Math.max(1,availH-12-ph)}
   pagePane.style.width=pw+'px';pagePane.style.height=ph+'px';work.style.width=ww+'px';work.style.height=wh+'px';
+  const edgeNav=$('page-edge-nav');edgeNav.hidden=layout==='blank';edgeNav.style.width=pw+'px';edgeNav.style.height=ph+'px';
   divider.setAttribute('aria-valuenow',String(Math.round((split[layout]||.5)*100)));
   if(image.naturalWidth&&image.naturalHeight){
     const usableW=Math.max(1,pagePane.clientWidth-16),usableH=Math.max(1,pagePane.clientHeight-16);
