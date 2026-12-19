@@ -165,7 +165,11 @@ $('ruler').addEventListener('pointermove',e=>{if(rulerDrag?.id!==e.pointerId)ret
 for(const evt of ['pointerup','pointercancel','lostpointercapture'])$('ruler').addEventListener(evt,()=>{rulerDrag=null;});
 $('ruler').addEventListener('keydown',e=>{if(e.key==='ArrowUp'||e.key==='ArrowDown'){e.preventDefault();e.stopPropagation();rulerPos=bounded(rulerPos+(e.key==='ArrowUp'?-.025:.025),0,1);positionRuler();}});
 
-try{const saved=JSON.parse(sessionStorage.getItem('gallery-reader-size')||'null');if(saved&&['width','height'].includes(saved.fit)){fit=saved.fit;magnification=Math.min(4,Math.max(.5,Number(saved.zoom)||1));}}catch{}
+// Keep the fit reference independent of the writing-pane geometry. Only
+// explicit Fit Width / Fit Height commands refresh it.
+let fitReference=null;
+try{const saved=JSON.parse(sessionStorage.getItem('gallery-reader-size')||'null');if(saved&&['width','height'].includes(saved.fit)){fit=saved.fit;magnification=Math.min(4,Math.max(.5,Number(saved.zoom)||1));const r=saved.reference;if(r&&Number.isFinite(r.width)&&Number.isFinite(r.height)&&r.width>0&&r.height>0)fitReference=r;}}catch{}
+function rememberSize(){try{sessionStorage.setItem('gallery-reader-size',JSON.stringify({fit,zoom:magnification,reference:fitReference}))}catch{}}
 function sizePage(){
   const view=$('view'),image=$('page'),sheet=$('sheet'),pagePane=$('page-pane'),work=$('workspace');
   const availW=Math.max(1,view.clientWidth),availH=Math.max(1,view.clientHeight);
@@ -175,9 +179,12 @@ function sizePage(){
   pagePane.style.width=pw+'px';pagePane.style.height=ph+'px';work.style.width=ww+'px';work.style.height=wh+'px';
   const edgeNav=$('page-edge-nav');edgeNav.hidden=layout==='blank';edgeNav.style.width=pw+'px';edgeNav.style.height=ph+'px';edgeNav.style.left=(layout==='left'?ww+12:0)+'px';edgeNav.style.top=(layout==='above'?wh+12:0)+'px';
   divider.setAttribute('aria-valuenow',String(Math.round((reverseLayout(layout)?1-split[layout]:(split[layout]||.5))*100)));
-  if(image.naturalWidth&&image.naturalHeight){
-    const usableW=Math.max(1,pagePane.clientWidth-16),usableH=Math.max(1,pagePane.clientHeight-16);
-    const base=fit==='width'?usableW:Math.min(usableW,usableH*image.naturalWidth/image.naturalHeight);
+  if(layout!=='blank'&&image.naturalWidth&&image.naturalHeight){
+    if(!fitReference){
+      fitReference={width:Math.max(1,pagePane.clientWidth-16),height:Math.max(1,pagePane.clientHeight-16)};
+      rememberSize();
+    }
+    const base=fit==='width'?fitReference.width:Math.min(fitReference.width,fitReference.height*image.naturalWidth/image.naturalHeight);
     sheet.style.width=Math.max(1,Math.floor(base*magnification))+'px';
   }
   redrawInk();positionRuler();
@@ -187,14 +194,14 @@ function sizePage(){
   $('zoom-out').disabled=magnification<=.5;
   $('zoom-in').disabled=magnification>=4;
 }
-function setSize(nextFit,nextZoom){
+function setSize(nextFit,nextZoom,refit=false){
+  if(refit||nextFit!==fit)fitReference=null;
   fit=nextFit;magnification=Math.round(Math.min(4,Math.max(.5,nextZoom))*100)/100;
   gesture=null;
-  try{sessionStorage.setItem('gallery-reader-size',JSON.stringify({fit,zoom:magnification}))}catch{}
-  sizePage();
+  sizePage();rememberSize();
 }
-$('fit-width').onclick=()=>setSize('width',1);
-$('fit-height').onclick=()=>setSize('height',1);
+$('fit-width').onclick=()=>setSize('width',1,true);
+$('fit-height').onclick=()=>setSize('height',1,true);
 $('zoom-out').onclick=()=>setSize(fit,magnification/1.2);
 $('zoom-in').onclick=()=>setSize(fit,magnification*1.2);
 $('zoom-reset').onclick=()=>setSize(fit,1);
