@@ -1,0 +1,39 @@
+{
+  "title": "ActiveScience",
+  "id": "activescience",
+  "captureCount": 7,
+  "pageOffset": 0,
+  "chapters": [],
+  "notice": "Captured image edition. Verify page sequence against the original before relying on completeness.",
+  "fullPdf": "activescience-full.pdf",
+  "pages": [
+    {
+      "file": "000001.webp",
+      "sha256": "ede69dc7f802b5d2314d90805268de1b7875693fe7b92ac82dc880b2042f76f5"
+    },
+    {
+      "file": "000002.webp",
+      "sha256": "cae382c3277a08ae0eb81f01c53a43c0306c9c20548e5a276337de69ab0545fb"
+    },
+    {
+      "file": "000003.webp",
+      "sha256": "ede69dc7f802b5d2314d90805268de1b7875693fe7b92ac82dc880b2042f76f5"
+    },
+    {
+      "file": "000004.webp",
+      "sha256": "3ec9ddf0bd73463cd2174c9a2ebeabe10d632b234f26f97badd3c726d35afc11"
+    },
+    {
+      "file": "000005.webp",
+      "sha256": "309da1b14cf46e07fe4155b26f5567e9832b1615234e3ca7fbab5177677f96bc"
+    },
+    {
+      "file": "000006.webp",
+      "sha256": "9372d5c5c9687e3247c9f448047491100a331097d074dd17f4a9d4808322ad07"
+    },
+    {
+      "file": "000007.webp",
+      "sha256": "f64a7052697c169cc0645260f2954eab43144a56b508e6bf4ab6f85a826f5600"
+    }
+  ]
+}
