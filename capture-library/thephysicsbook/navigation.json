@@ -1,0 +1,30 @@
+{
+  "pageOffset": 8,
+  "imageBase": "https://raw.githubusercontent.com/ronandownes/gallery/capture-thephysicsbook-917ae347f5/webp/",
+  "frontMatter": {
+    "1": {
+      "number": "A"
+    },
+    "2": {
+      "number": "B"
+    },
+    "3": {
+      "number": "C"
+    },
+    "4": {
+      "number": "D"
+    },
+    "5": {
+      "number": "E"
+    },
+    "6": {
+      "number": "F"
+    },
+    "7": {
+      "number": "G"
+    },
+    "8": {
+      "number": "H"
+    }
+  }
+}
