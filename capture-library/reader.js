@@ -58,7 +58,45 @@ $('jump').onchange=()=>{
   const number=Number($('jump').value);
   if(same(number,1,n-(offset||0)))go(number+(offset||0));
 };
-document.addEventListener('keydown',e=>{if(['INPUT','SELECT','TEXTAREA'].includes(e.target.tagName)||e.ctrlKey||e.altKey||e.metaKey)return;if(e.key==='ArrowRight'){e.preventDefault();go(current+1)}if(e.key==='ArrowLeft'){e.preventDefault();go(current-1)}});
+// Full screen is a view-only change: the current page and hotspots stay intact.
+const fullButton=$('fullscreen');
+let fullFallback=false;
+const nativeFull=()=>Boolean(document.fullscreenElement||document.webkitFullscreenElement);
+function updateFullLayout(){
+  const active=nativeFull()||fullFallback;
+  document.body.classList.toggle('reader-fullscreen',active);
+  fullButton.textContent=active?'⛶ Exit full screen':'⛶ Full screen';
+  fullButton.setAttribute('aria-pressed',String(active));
+  fullButton.title=active?'Exit full screen (F or Esc)':'Enter full screen (F)';
+  const header=document.querySelector('header');
+  const status=$('status');
+  const available=Math.max(80,window.innerHeight-header.getBoundingClientRect().height-(status.hidden?0:status.getBoundingClientRect().height));
+  document.body.style.setProperty('--reader-available',available+'px');
+}
+async function toggleFull(){
+  if(nativeFull()){
+    try{if(document.exitFullscreen)await document.exitFullscreen();else if(document.webkitExitFullscreen)document.webkitExitFullscreen()}catch(e){console.warn('Could not exit full screen',e)}
+  }else if(fullFallback){fullFallback=false}
+  else{
+    const root=document.documentElement;
+    try{
+      if(root.requestFullscreen)await root.requestFullscreen();
+      else if(root.webkitRequestFullscreen)await root.webkitRequestFullscreen();
+      else fullFallback=true;
+    }catch(e){fullFallback=true}
+  }
+  updateFullLayout();
+}
+fullButton.onclick=toggleFull;
+document.addEventListener('fullscreenchange',updateFullLayout);
+document.addEventListener('webkitfullscreenchange',updateFullLayout);
+window.addEventListener('resize',updateFullLayout);
+if(typeof ResizeObserver!=='undefined'){
+  const observer=new ResizeObserver(updateFullLayout);
+  observer.observe(document.querySelector('header'));observer.observe($('status'));
+}
+updateFullLayout();
+document.addEventListener('keydown',e=>{if(e.key==='Escape'&&fullFallback){fullFallback=false;updateFullLayout();return}if(['INPUT','SELECT','TEXTAREA'].includes(e.target.tagName)||e.ctrlKey||e.altKey||e.metaKey)return;if(e.key.toLowerCase()==='f'&&!e.repeat){e.preventDefault();toggleFull();return}if(e.key==='ArrowRight'){e.preventDefault();go(current+1)}if(e.key==='ArrowLeft'){e.preventDefault();go(current-1)}});
 let touch=0;$('sheet').addEventListener('touchstart',e=>{touch=e.changedTouches[0].clientX},{passive:true});$('sheet').addEventListener('touchend',e=>{const delta=e.changedTouches[0].clientX-touch;if(Math.abs(delta)>70)go(current+(delta<0?1:-1))},{passive:true});
 $('page').onerror=()=>{$('status').hidden=false;$('status').textContent='Page could not load. Use the arrows to try another page.'};
 function pdf(name,label){if(!name||!/^[a-zA-Z0-9._-]+$/.test(name)||!m.downloadBase)return;const a=document.createElement('a');a.href=new URL(name,m.downloadBase);a.textContent=label;const li=document.createElement('li');li.append(a);$('pdflist').append(li);$('downloads').hidden=false;return a.href}
