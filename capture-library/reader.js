@@ -5,7 +5,7 @@ const id=new URLSearchParams(location.search).get('book');
 if(!id||!/^[a-z0-9-]+$/.test(id))throw Error('Invalid book');
 const get=async path=>{const r=await fetch(path,{cache:'no-cache'});if(!r.ok)throw Error('Book data unavailable');return r.json()};
 const m=await get(id+'/index.json');const n=m.pages.length;
-const title=({'ttty':'Text & Tests for Transition Year','effectivemaths-1':'Effective Maths 1','effectivemaths2':'Effective Maths 2','tt3':'Text & Tests 3','ttol2':'Text & Tests 2 – Ordinary Level','tthl2':'Text & Tests 2 – Higher Level','physicsbook':'The Physics Book','activescience':'Active Science'})[id]||m.title;
+const title=({'tt1':'Text & Tests 1','ttty':'Text & Tests for Transition Year','effectivemaths-1':'Effective Maths 1','effectivemaths2':'Effective Maths 2','tt3':'Text & Tests 3','ttol2':'Text & Tests 2 – Ordinary Level','tthl2':'Text & Tests 2 – Higher Level','physicsbook':'The Physics Book','activescience':'Active Science'})[id]||m.title;
 document.title=$('title').textContent=title;
 const same=(v,min,max)=>Number.isInteger(v)&&v>=min&&v<=max;
 let nav=await get(id+'/navigation.json').catch(()=>null);
@@ -25,7 +25,8 @@ const answerLinks=(nav?.answers||[]).filter?.(a=>same(a.from,1,n)&&same(a.target
 const answerFor=p=>[...answerLinks].sort((a,b)=>b.from-a.from).find(a=>a.from<=p&&(!a.to||p<=a.to));
 function answerJump(){if(!answerStart)return;if(inAnswers(current)&&answerReturn){const back=answerReturn;answerReturn=null;go(back.page,true,back.contents);return;}if(inAnswers(current))return;answerReturn={page:current,contents:returnContents};const link=answerFor(current);go(link?.target||answerStart);}
 function addspot(rect,label,action,isToc=false){const e=document.createElement('button');e.type='button';e.className='spot'+(isToc?' toc':'');e.style.left=rect[0]*100+'%';e.style.top=rect[1]*100+'%';e.style.width=rect[2]*100+'%';e.style.height=rect[3]*100+'%';e.title=label;e.setAttribute('aria-label',label);e.onclick=action;$('spots').append(e)}
-function relevant(p){return [...mapped].reverse().find(c=>c.target<=p)?.contentsPage||contents[0]}
+const returnEntries=nav?.returnByEntry?[...entries].sort((a,b)=>a.target-b.target||a.contentsPage-b.contentsPage):mapped;
+function relevant(p){return [...returnEntries].reverse().find(c=>c.target<=p)?.contentsPage||contents[0]}
 function toContents(){if(!contents.length){if(chapters.length){$('chapters').focus();try{$('chapters').showPicker?.()}catch{}}return;}if(contents.includes(current))return;lastReading=current;go(returnContents||relevant(current))}
 function returnOrContents(){if(contents.includes(current)&&lastReading)go(lastReading);else toContents()}
 function label(p){
@@ -37,7 +38,10 @@ function addPageReturn(p){
   if(!contents.length||offset===null||contents.includes(p))return;
   const front=nav?.frontMatter?.[p];
   if(p<=offset&&!front)return;
-  if(nav?.footerCorners){
+  if(nav?.footerRects&&!front){
+    const rect=nav.footerRects[(p-offset)%2===1?'odd':'even'];
+    if(Array.isArray(rect)&&rect.length===4)addspot(rect,'Return to contents',toContents);
+  }else if(nav?.footerCorners){
     const right=front ? front.side==='right' : (p-offset)%2===1;
     addspot([right ? .88 : 0,.90,.12,.10],'Return to contents',toContents);
   }else if(nav?.footerZone||m.footerZone){
