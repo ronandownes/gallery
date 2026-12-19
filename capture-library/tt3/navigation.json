@@ -2814,5 +2814,1211 @@
       "kind": "chapter",
       "target": 605
     }
+  ],
+  "answers": [
+    {
+      "from": 11,
+      "to": 14,
+      "target": 605,
+      "label": "1.1",
+      "kind": "section"
+    },
+    {
+      "from": 15,
+      "to": 17,
+      "target": 605,
+      "label": "1.2",
+      "kind": "section"
+    },
+    {
+      "from": 18,
+      "to": 22,
+      "target": 605,
+      "label": "1.3",
+      "kind": "section"
+    },
+    {
+      "from": 23,
+      "to": 24,
+      "target": 605,
+      "label": "1.4",
+      "kind": "section"
+    },
+    {
+      "from": 25,
+      "to": 26,
+      "target": 605,
+      "label": "1.5",
+      "kind": "section"
+    },
+    {
+      "from": 27,
+      "to": 31,
+      "target": 606,
+      "label": "1.6",
+      "kind": "section"
+    },
+    {
+      "from": 32,
+      "to": 40,
+      "target": 606,
+      "label": "1.7",
+      "kind": "section"
+    },
+    {
+      "from": 41,
+      "to": 44,
+      "target": 606,
+      "label": "1.8",
+      "kind": "section"
+    },
+    {
+      "from": 45,
+      "to": 47,
+      "target": 606,
+      "label": "test1",
+      "kind": "test"
+    },
+    {
+      "from": 49,
+      "to": 50,
+      "target": 607,
+      "label": "2.1",
+      "kind": "section"
+    },
+    {
+      "from": 51,
+      "to": 52,
+      "target": 607,
+      "label": "2.2",
+      "kind": "section"
+    },
+    {
+      "from": 53,
+      "to": 53,
+      "target": 607,
+      "label": "2.3",
+      "kind": "section"
+    },
+    {
+      "from": 54,
+      "to": 55,
+      "target": 607,
+      "label": "2.4",
+      "kind": "section"
+    },
+    {
+      "from": 56,
+      "to": 57,
+      "target": 607,
+      "label": "2.5",
+      "kind": "section"
+    },
+    {
+      "from": 58,
+      "to": 59,
+      "target": 607,
+      "label": "2.6",
+      "kind": "section"
+    },
+    {
+      "from": 60,
+      "to": 62,
+      "target": 607,
+      "label": "2.7",
+      "kind": "section"
+    },
+    {
+      "from": 63,
+      "to": 65,
+      "target": 608,
+      "label": "2.8",
+      "kind": "section"
+    },
+    {
+      "from": 66,
+      "to": 68,
+      "target": 608,
+      "label": "2.9",
+      "kind": "section"
+    },
+    {
+      "from": 69,
+      "to": 71,
+      "target": 608,
+      "label": "2.10",
+      "kind": "section"
+    },
+    {
+      "from": 72,
+      "to": 73,
+      "target": 608,
+      "label": "test2",
+      "kind": "test"
+    },
+    {
+      "from": 75,
+      "to": 77,
+      "target": 609,
+      "label": "3.1",
+      "kind": "section"
+    },
+    {
+      "from": 78,
+      "to": 80,
+      "target": 609,
+      "label": "3.2",
+      "kind": "section"
+    },
+    {
+      "from": 81,
+      "to": 81,
+      "target": 609,
+      "label": "3.3",
+      "kind": "section"
+    },
+    {
+      "from": 82,
+      "to": 83,
+      "target": 609,
+      "label": "3.4",
+      "kind": "section"
+    },
+    {
+      "from": 84,
+      "to": 85,
+      "target": 610,
+      "label": "3.5",
+      "kind": "section"
+    },
+    {
+      "from": 86,
+      "to": 86,
+      "target": 610,
+      "label": "3.6",
+      "kind": "section"
+    },
+    {
+      "from": 87,
+      "to": 89,
+      "target": 610,
+      "label": "3.7",
+      "kind": "section"
+    },
+    {
+      "from": 90,
+      "to": 91,
+      "target": 610,
+      "label": "3.8",
+      "kind": "section"
+    },
+    {
+      "from": 92,
+      "to": 95,
+      "target": 610,
+      "label": "3.9",
+      "kind": "section"
+    },
+    {
+      "from": 96,
+      "to": 98,
+      "target": 610,
+      "label": "test3",
+      "kind": "test"
+    },
+    {
+      "from": 100,
+      "to": 101,
+      "target": 611,
+      "label": "4.1",
+      "kind": "section"
+    },
+    {
+      "from": 102,
+      "to": 103,
+      "target": 611,
+      "label": "4.2",
+      "kind": "section"
+    },
+    {
+      "from": 104,
+      "to": 104,
+      "target": 611,
+      "label": "4.3",
+      "kind": "section"
+    },
+    {
+      "from": 105,
+      "to": 106,
+      "target": 611,
+      "label": "4.4",
+      "kind": "section"
+    },
+    {
+      "from": 107,
+      "to": 108,
+      "target": 611,
+      "label": "4.5",
+      "kind": "section"
+    },
+    {
+      "from": 109,
+      "to": 109,
+      "target": 611,
+      "label": "4.6",
+      "kind": "section"
+    },
+    {
+      "from": 110,
+      "to": 111,
+      "target": 612,
+      "label": "4.7",
+      "kind": "section"
+    },
+    {
+      "from": 112,
+      "to": 113,
+      "target": 612,
+      "label": "4.8",
+      "kind": "section"
+    },
+    {
+      "from": 114,
+      "to": 114,
+      "target": 612,
+      "label": "4.9",
+      "kind": "section"
+    },
+    {
+      "from": 115,
+      "to": 118,
+      "target": 612,
+      "label": "4.10",
+      "kind": "section"
+    },
+    {
+      "from": 119,
+      "to": 120,
+      "target": 612,
+      "label": "test4",
+      "kind": "test"
+    },
+    {
+      "from": 122,
+      "to": 123,
+      "target": 612,
+      "label": "5.1",
+      "kind": "section"
+    },
+    {
+      "from": 124,
+      "to": 126,
+      "target": 612,
+      "label": "5.2",
+      "kind": "section"
+    },
+    {
+      "from": 127,
+      "to": 130,
+      "target": 613,
+      "label": "5.3",
+      "kind": "section"
+    },
+    {
+      "from": 131,
+      "to": 133,
+      "target": 613,
+      "label": "5.4",
+      "kind": "section"
+    },
+    {
+      "from": 134,
+      "to": 136,
+      "target": 613,
+      "label": "5.5",
+      "kind": "section"
+    },
+    {
+      "from": 137,
+      "to": 141,
+      "target": 613,
+      "label": "5.6",
+      "kind": "section"
+    },
+    {
+      "from": 142,
+      "to": 145,
+      "target": 614,
+      "label": "5.7",
+      "kind": "section"
+    },
+    {
+      "from": 146,
+      "to": 147,
+      "target": 614,
+      "label": "test5",
+      "kind": "test"
+    },
+    {
+      "from": 149,
+      "to": 153,
+      "target": 614,
+      "label": "6.1",
+      "kind": "section"
+    },
+    {
+      "from": 154,
+      "to": 157,
+      "target": 615,
+      "label": "6.2",
+      "kind": "section"
+    },
+    {
+      "from": 158,
+      "to": 162,
+      "target": 615,
+      "label": "6.3",
+      "kind": "section"
+    },
+    {
+      "from": 163,
+      "to": 164,
+      "target": 615,
+      "label": "test6",
+      "kind": "test"
+    },
+    {
+      "from": 166,
+      "to": 171,
+      "target": 615,
+      "label": "7.1",
+      "kind": "section"
+    },
+    {
+      "from": 172,
+      "to": 174,
+      "target": 616,
+      "label": "7.2",
+      "kind": "section"
+    },
+    {
+      "from": 175,
+      "to": 181,
+      "target": 616,
+      "label": "7.3",
+      "kind": "section"
+    },
+    {
+      "from": 182,
+      "to": 189,
+      "target": 616,
+      "label": "7.4",
+      "kind": "section"
+    },
+    {
+      "from": 190,
+      "to": 196,
+      "target": 617,
+      "label": "7.5",
+      "kind": "section"
+    },
+    {
+      "from": 197,
+      "to": 200,
+      "target": 617,
+      "label": "test7",
+      "kind": "test"
+    },
+    {
+      "from": 202,
+      "to": 206,
+      "target": 617,
+      "label": "8.1",
+      "kind": "section"
+    },
+    {
+      "from": 207,
+      "to": 212,
+      "target": 618,
+      "label": "8.2",
+      "kind": "section"
+    },
+    {
+      "from": 213,
+      "to": 217,
+      "target": 618,
+      "label": "test8",
+      "kind": "test"
+    },
+    {
+      "from": 219,
+      "to": 220,
+      "target": 618,
+      "label": "9.1",
+      "kind": "section"
+    },
+    {
+      "from": 221,
+      "to": 223,
+      "target": 619,
+      "label": "9.2",
+      "kind": "section"
+    },
+    {
+      "from": 224,
+      "to": 224,
+      "target": 619,
+      "label": "9.3",
+      "kind": "section"
+    },
+    {
+      "from": 225,
+      "to": 229,
+      "target": 619,
+      "label": "9.4",
+      "kind": "section"
+    },
+    {
+      "from": 230,
+      "to": 232,
+      "target": 619,
+      "label": "9.5",
+      "kind": "section"
+    },
+    {
+      "from": 233,
+      "to": 234,
+      "target": 619,
+      "label": "9.6",
+      "kind": "section"
+    },
+    {
+      "from": 235,
+      "to": 236,
+      "target": 619,
+      "label": "9.7",
+      "kind": "section"
+    },
+    {
+      "from": 237,
+      "to": 239,
+      "target": 620,
+      "label": "9.8",
+      "kind": "section"
+    },
+    {
+      "from": 240,
+      "to": 241,
+      "target": 620,
+      "label": "9.9",
+      "kind": "section"
+    },
+    {
+      "from": 242,
+      "to": 243,
+      "target": 620,
+      "label": "9.10",
+      "kind": "section"
+    },
+    {
+      "from": 244,
+      "to": 247,
+      "target": 620,
+      "label": "test9",
+      "kind": "test"
+    },
+    {
+      "from": 249,
+      "to": 251,
+      "target": 620,
+      "label": "10.1",
+      "kind": "section"
+    },
+    {
+      "from": 252,
+      "to": 254,
+      "target": 620,
+      "label": "10.2",
+      "kind": "section"
+    },
+    {
+      "from": 255,
+      "to": 257,
+      "target": 621,
+      "label": "10.3",
+      "kind": "section"
+    },
+    {
+      "from": 258,
+      "to": 266,
+      "target": 621,
+      "label": "10.4",
+      "kind": "section"
+    },
+    {
+      "from": 267,
+      "to": 271,
+      "target": 621,
+      "label": "10.5",
+      "kind": "section"
+    },
+    {
+      "from": 272,
+      "to": 275,
+      "target": 622,
+      "label": "10.6",
+      "kind": "section"
+    },
+    {
+      "from": 276,
+      "to": 278,
+      "target": 622,
+      "label": "test10",
+      "kind": "test"
+    },
+    {
+      "from": 280,
+      "to": 282,
+      "target": 622,
+      "label": "11.1",
+      "kind": "section"
+    },
+    {
+      "from": 283,
+      "to": 288,
+      "target": 622,
+      "label": "11.2",
+      "kind": "section"
+    },
+    {
+      "from": 289,
+      "to": 291,
+      "target": 623,
+      "label": "11.3",
+      "kind": "section"
+    },
+    {
+      "from": 292,
+      "to": 297,
+      "target": 623,
+      "label": "11.4",
+      "kind": "section"
+    },
+    {
+      "from": 298,
+      "to": 300,
+      "target": 623,
+      "label": "11.5",
+      "kind": "section"
+    },
+    {
+      "from": 301,
+      "to": 303,
+      "target": 623,
+      "label": "11.6",
+      "kind": "section"
+    },
+    {
+      "from": 304,
+      "to": 310,
+      "target": 623,
+      "label": "11.7",
+      "kind": "section"
+    },
+    {
+      "from": 311,
+      "to": 314,
+      "target": 623,
+      "label": "11.8",
+      "kind": "section"
+    },
+    {
+      "from": 315,
+      "to": 318,
+      "target": 624,
+      "label": "11.9",
+      "kind": "section"
+    },
+    {
+      "from": 319,
+      "to": 320,
+      "target": 624,
+      "label": "11.10",
+      "kind": "section"
+    },
+    {
+      "from": 321,
+      "to": 325,
+      "target": 624,
+      "label": "11.11",
+      "kind": "section"
+    },
+    {
+      "from": 326,
+      "to": 329,
+      "target": 624,
+      "label": "test11",
+      "kind": "test"
+    },
+    {
+      "from": 331,
+      "to": 337,
+      "target": 624,
+      "label": "12.1",
+      "kind": "section"
+    },
+    {
+      "from": 338,
+      "to": 341,
+      "target": 625,
+      "label": "12.2",
+      "kind": "section"
+    },
+    {
+      "from": 342,
+      "to": 348,
+      "target": 625,
+      "label": "12.3",
+      "kind": "section"
+    },
+    {
+      "from": 349,
+      "to": 353,
+      "target": 625,
+      "label": "12.4",
+      "kind": "section"
+    },
+    {
+      "from": 354,
+      "to": 360,
+      "target": 625,
+      "label": "12.5",
+      "kind": "section"
+    },
+    {
+      "from": 361,
+      "to": 364,
+      "target": 625,
+      "label": "test12",
+      "kind": "test"
+    },
+    {
+      "from": 366,
+      "to": 368,
+      "target": 625,
+      "label": "13.1",
+      "kind": "section"
+    },
+    {
+      "from": 369,
+      "to": 370,
+      "target": 626,
+      "label": "13.2",
+      "kind": "section"
+    },
+    {
+      "from": 371,
+      "to": 373,
+      "target": 626,
+      "label": "13.3",
+      "kind": "section"
+    },
+    {
+      "from": 374,
+      "to": 376,
+      "target": 626,
+      "label": "13.4",
+      "kind": "section"
+    },
+    {
+      "from": 377,
+      "to": 378,
+      "target": 626,
+      "label": "13.5",
+      "kind": "section"
+    },
+    {
+      "from": 379,
+      "to": 381,
+      "target": 626,
+      "label": "test13",
+      "kind": "test"
+    },
+    {
+      "from": 384,
+      "to": 385,
+      "target": 627,
+      "label": "14.1",
+      "kind": "section"
+    },
+    {
+      "from": 386,
+      "to": 387,
+      "target": 627,
+      "label": "14.2",
+      "kind": "section"
+    },
+    {
+      "from": 388,
+      "to": 391,
+      "target": 627,
+      "label": "14.3",
+      "kind": "section"
+    },
+    {
+      "from": 392,
+      "to": 396,
+      "target": 627,
+      "label": "14.4",
+      "kind": "section"
+    },
+    {
+      "from": 397,
+      "to": 400,
+      "target": 627,
+      "label": "14.5",
+      "kind": "section"
+    },
+    {
+      "from": 401,
+      "to": 403,
+      "target": 628,
+      "label": "test14",
+      "kind": "test"
+    },
+    {
+      "from": 405,
+      "to": 409,
+      "target": 628,
+      "label": "15.1",
+      "kind": "section"
+    },
+    {
+      "from": 410,
+      "to": 413,
+      "target": 628,
+      "label": "15.2",
+      "kind": "section"
+    },
+    {
+      "from": 414,
+      "to": 416,
+      "target": 628,
+      "label": "15.3",
+      "kind": "section"
+    },
+    {
+      "from": 417,
+      "to": 420,
+      "target": 628,
+      "label": "15.4",
+      "kind": "section"
+    },
+    {
+      "from": 421,
+      "to": 422,
+      "target": 628,
+      "label": "15.5",
+      "kind": "section"
+    },
+    {
+      "from": 423,
+      "to": 429,
+      "target": 629,
+      "label": "15.6",
+      "kind": "section"
+    },
+    {
+      "from": 430,
+      "to": 431,
+      "target": 629,
+      "label": "test15",
+      "kind": "test"
+    },
+    {
+      "from": 433,
+      "to": 437,
+      "target": 629,
+      "label": "16.1",
+      "kind": "section"
+    },
+    {
+      "from": 438,
+      "to": 442,
+      "target": 629,
+      "label": "16.2",
+      "kind": "section"
+    },
+    {
+      "from": 443,
+      "to": 447,
+      "target": 630,
+      "label": "16.3",
+      "kind": "section"
+    },
+    {
+      "from": 448,
+      "to": 449,
+      "target": 630,
+      "label": "test16",
+      "kind": "test"
+    },
+    {
+      "from": 451,
+      "to": 457,
+      "target": 630,
+      "label": "17.1",
+      "kind": "section"
+    },
+    {
+      "from": 458,
+      "to": 460,
+      "target": 631,
+      "label": "17.2",
+      "kind": "section"
+    },
+    {
+      "from": 461,
+      "to": 464,
+      "target": 631,
+      "label": "17.3",
+      "kind": "section"
+    },
+    {
+      "from": 465,
+      "to": 472,
+      "target": 631,
+      "label": "17.4",
+      "kind": "section"
+    },
+    {
+      "from": 473,
+      "to": 479,
+      "target": 631,
+      "label": "17.5",
+      "kind": "section"
+    },
+    {
+      "from": 480,
+      "to": 481,
+      "target": 631,
+      "label": "17.6",
+      "kind": "section"
+    },
+    {
+      "from": 482,
+      "to": 485,
+      "target": 631,
+      "label": "17.7",
+      "kind": "section"
+    },
+    {
+      "from": 486,
+      "to": 488,
+      "target": 632,
+      "label": "test17",
+      "kind": "test"
+    },
+    {
+      "from": 490,
+      "to": 494,
+      "target": 632,
+      "label": "18.1",
+      "kind": "section"
+    },
+    {
+      "from": 495,
+      "to": 499,
+      "target": 632,
+      "label": "18.2",
+      "kind": "section"
+    },
+    {
+      "from": 500,
+      "to": 506,
+      "target": 632,
+      "label": "18.3",
+      "kind": "section"
+    },
+    {
+      "from": 507,
+      "to": 511,
+      "target": 633,
+      "label": "18.4",
+      "kind": "section"
+    },
+    {
+      "from": 512,
+      "to": 516,
+      "target": 633,
+      "label": "18.5",
+      "kind": "section"
+    },
+    {
+      "from": 517,
+      "to": 519,
+      "target": 633,
+      "label": "18.6",
+      "kind": "section"
+    },
+    {
+      "from": 520,
+      "to": 523,
+      "target": 633,
+      "label": "18.7",
+      "kind": "section"
+    },
+    {
+      "from": 524,
+      "to": 530,
+      "target": 633,
+      "label": "18.8",
+      "kind": "section"
+    },
+    {
+      "from": 531,
+      "to": 535,
+      "target": 633,
+      "label": "test18",
+      "kind": "test"
+    },
+    {
+      "from": 537,
+      "to": 539,
+      "target": 634,
+      "label": "19.1",
+      "kind": "section"
+    },
+    {
+      "from": 540,
+      "to": 541,
+      "target": 634,
+      "label": "19.2",
+      "kind": "section"
+    },
+    {
+      "from": 542,
+      "to": 542,
+      "target": 634,
+      "label": "19.3",
+      "kind": "section"
+    },
+    {
+      "from": 543,
+      "to": 547,
+      "target": 634,
+      "label": "19.4",
+      "kind": "section"
+    },
+    {
+      "from": 548,
+      "to": 550,
+      "target": 634,
+      "label": "19.5",
+      "kind": "section"
+    },
+    {
+      "from": 551,
+      "to": 554,
+      "target": 634,
+      "label": "19.6",
+      "kind": "section"
+    },
+    {
+      "from": 555,
+      "to": 560,
+      "target": 634,
+      "label": "19.7",
+      "kind": "section"
+    },
+    {
+      "from": 561,
+      "to": 565,
+      "target": 635,
+      "label": "19.8",
+      "kind": "section"
+    },
+    {
+      "from": 566,
+      "to": 569,
+      "target": 635,
+      "label": "test19",
+      "kind": "test"
+    },
+    {
+      "from": 571,
+      "to": 579,
+      "target": 635,
+      "label": "20.1",
+      "kind": "section"
+    },
+    {
+      "from": 580,
+      "to": 584,
+      "target": 635,
+      "label": "20.2",
+      "kind": "section"
+    },
+    {
+      "from": 589,
+      "to": 592,
+      "target": 636,
+      "label": "20.4",
+      "kind": "section"
+    },
+    {
+      "from": 593,
+      "to": 599,
+      "target": 636,
+      "label": "20.5",
+      "kind": "section"
+    },
+    {
+      "from": 600,
+      "to": 603,
+      "target": 636,
+      "label": "test20",
+      "kind": "test"
+    },
+    {
+      "from": 11,
+      "to": 48,
+      "target": 605,
+      "label": "Financial Mathematics",
+      "kind": "chapter"
+    },
+    {
+      "from": 49,
+      "to": 74,
+      "target": 607,
+      "label": "Algebra 1",
+      "kind": "chapter"
+    },
+    {
+      "from": 75,
+      "to": 99,
+      "target": 609,
+      "label": "Algebra 2",
+      "kind": "chapter"
+    },
+    {
+      "from": 100,
+      "to": 121,
+      "target": 611,
+      "label": "Complex Numbers",
+      "kind": "chapter"
+    },
+    {
+      "from": 122,
+      "to": 148,
+      "target": 612,
+      "label": "Patterns and Sequences",
+      "kind": "chapter"
+    },
+    {
+      "from": 149,
+      "to": 165,
+      "target": 614,
+      "label": "Functions",
+      "kind": "chapter"
+    },
+    {
+      "from": 166,
+      "to": 201,
+      "target": 615,
+      "label": "Graphing Functions",
+      "kind": "chapter"
+    },
+    {
+      "from": 202,
+      "to": 218,
+      "target": 617,
+      "label": "Graphs and Real-Life Problems",
+      "kind": "chapter"
+    },
+    {
+      "from": 219,
+      "to": 248,
+      "target": 618,
+      "label": "Coordinate Geometry - the Line",
+      "kind": "chapter"
+    },
+    {
+      "from": 249,
+      "to": 279,
+      "target": 620,
+      "label": "Calculus",
+      "kind": "chapter"
+    },
+    {
+      "from": 280,
+      "to": 330,
+      "target": 622,
+      "label": "Probability",
+      "kind": "chapter"
+    },
+    {
+      "from": 331,
+      "to": 365,
+      "target": 624,
+      "label": "Geometry",
+      "kind": "chapter"
+    },
+    {
+      "from": 366,
+      "to": 382,
+      "target": 625,
+      "label": "Coordinate Geometry - the Circle",
+      "kind": "chapter"
+    },
+    {
+      "from": 383,
+      "to": 404,
+      "target": 627,
+      "label": "Collecting Data",
+      "kind": "chapter"
+    },
+    {
+      "from": 405,
+      "to": 432,
+      "target": 628,
+      "label": "Measures of Location and Spread",
+      "kind": "chapter"
+    },
+    {
+      "from": 433,
+      "to": 450,
+      "target": 629,
+      "label": "Normal Curve - Margin of Error",
+      "kind": "chapter"
+    },
+    {
+      "from": 451,
+      "to": 489,
+      "target": 630,
+      "label": "Representing Data",
+      "kind": "chapter"
+    },
+    {
+      "from": 490,
+      "to": 536,
+      "target": 632,
+      "label": "Area and Volume",
+      "kind": "chapter"
+    },
+    {
+      "from": 537,
+      "to": 570,
+      "target": 634,
+      "label": "Trigonometry",
+      "kind": "chapter"
+    },
+    {
+      "from": 571,
+      "to": 604,
+      "target": 635,
+      "label": "Enlargements, Transformations and Constructions",
+      "kind": "chapter"
+    }
   ]
 }
