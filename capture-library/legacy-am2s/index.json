@@ -1,0 +1,1356 @@
+{
+  "id": "legacy-am2s",
+  "title": "Active Maths 2 Solutions",
+  "imageBase": "https://ronandownes.github.io/gallery/am2s/webp/",
+  "pages": [
+    {
+      "file": "001.webp"
+    },
+    {
+      "file": "002.webp"
+    },
+    {
+      "file": "003.webp"
+    },
+    {
+      "file": "004.webp"
+    },
+    {
+      "file": "005.webp"
+    },
+    {
+      "file": "006.webp"
+    },
+    {
+      "file": "007.webp"
+    },
+    {
+      "file": "008.webp"
+    },
+    {
+      "file": "009.webp"
+    },
+    {
+      "file": "010.webp"
+    },
+    {
+      "file": "011.webp"
+    },
+    {
+      "file": "012.webp"
+    },
+    {
+      "file": "013.webp"
+    },
+    {
+      "file": "014.webp"
+    },
+    {
+      "file": "015.webp"
+    },
+    {
+      "file": "016.webp"
+    },
+    {
+      "file": "017.webp"
+    },
+    {
+      "file": "018.webp"
+    },
+    {
+      "file": "019.webp"
+    },
+    {
+      "file": "020.webp"
+    },
+    {
+      "file": "021.webp"
+    },
+    {
+      "file": "022.webp"
+    },
+    {
+      "file": "023.webp"
+    },
+    {
+      "file": "024.webp"
+    },
+    {
+      "file": "025.webp"
+    },
+    {
+      "file": "026.webp"
+    },
+    {
+      "file": "027.webp"
+    },
+    {
+      "file": "028.webp"
+    },
+    {
+      "file": "029.webp"
+    },
+    {
+      "file": "030.webp"
+    },
+    {
+      "file": "031.webp"
+    },
+    {
+      "file": "032.webp"
+    },
+    {
+      "file": "033.webp"
+    },
+    {
+      "file": "034.webp"
+    },
+    {
+      "file": "035.webp"
+    },
+    {
+      "file": "036.webp"
+    },
+    {
+      "file": "037.webp"
+    },
+    {
+      "file": "038.webp"
+    },
+    {
+      "file": "039.webp"
+    },
+    {
+      "file": "040.webp"
+    },
+    {
+      "file": "041.webp"
+    },
+    {
+      "file": "042.webp"
+    },
+    {
+      "file": "043.webp"
+    },
+    {
+      "file": "044.webp"
+    },
+    {
+      "file": "045.webp"
+    },
+    {
+      "file": "046.webp"
+    },
+    {
+      "file": "047.webp"
+    },
+    {
+      "file": "048.webp"
+    },
+    {
+      "file": "049.webp"
+    },
+    {
+      "file": "050.webp"
+    },
+    {
+      "file": "051.webp"
+    },
+    {
+      "file": "052.webp"
+    },
+    {
+      "file": "053.webp"
+    },
+    {
+      "file": "054.webp"
+    },
+    {
+      "file": "055.webp"
+    },
+    {
+      "file": "056.webp"
+    },
+    {
+      "file": "057.webp"
+    },
+    {
+      "file": "058.webp"
+    },
+    {
+      "file": "059.webp"
+    },
+    {
+      "file": "060.webp"
+    },
+    {
+      "file": "061.webp"
+    },
+    {
+      "file": "062.webp"
+    },
+    {
+      "file": "063.webp"
+    },
+    {
+      "file": "064.webp"
+    },
+    {
+      "file": "065.webp"
+    },
+    {
+      "file": "066.webp"
+    },
+    {
+      "file": "067.webp"
+    },
+    {
+      "file": "068.webp"
+    },
+    {
+      "file": "069.webp"
+    },
+    {
+      "file": "070.webp"
+    },
+    {
+      "file": "071.webp"
+    },
+    {
+      "file": "072.webp"
+    },
+    {
+      "file": "073.webp"
+    },
+    {
+      "file": "074.webp"
+    },
+    {
+      "file": "075.webp"
+    },
+    {
+      "file": "076.webp"
+    },
+    {
+      "file": "077.webp"
+    },
+    {
+      "file": "078.webp"
+    },
+    {
+      "file": "079.webp"
+    },
+    {
+      "file": "080.webp"
+    },
+    {
+      "file": "081.webp"
+    },
+    {
+      "file": "082.webp"
+    },
+    {
+      "file": "083.webp"
+    },
+    {
+      "file": "084.webp"
+    },
+    {
+      "file": "085.webp"
+    },
+    {
+      "file": "086.webp"
+    },
+    {
+      "file": "087.webp"
+    },
+    {
+      "file": "088.webp"
+    },
+    {
+      "file": "089.webp"
+    },
+    {
+      "file": "090.webp"
+    },
+    {
+      "file": "091.webp"
+    },
+    {
+      "file": "092.webp"
+    },
+    {
+      "file": "093.webp"
+    },
+    {
+      "file": "094.webp"
+    },
+    {
+      "file": "095.webp"
+    },
+    {
+      "file": "096.webp"
+    },
+    {
+      "file": "097.webp"
+    },
+    {
+      "file": "098.webp"
+    },
+    {
+      "file": "099.webp"
+    },
+    {
+      "file": "100.webp"
+    },
+    {
+      "file": "101.webp"
+    },
+    {
+      "file": "102.webp"
+    },
+    {
+      "file": "103.webp"
+    },
+    {
+      "file": "104.webp"
+    },
+    {
+      "file": "105.webp"
+    },
+    {
+      "file": "106.webp"
+    },
+    {
+      "file": "107.webp"
+    },
+    {
+      "file": "108.webp"
+    },
+    {
+      "file": "109.webp"
+    },
+    {
+      "file": "110.webp"
+    },
+    {
+      "file": "111.webp"
+    },
+    {
+      "file": "112.webp"
+    },
+    {
+      "file": "113.webp"
+    },
+    {
+      "file": "114.webp"
+    },
+    {
+      "file": "115.webp"
+    },
+    {
+      "file": "116.webp"
+    },
+    {
+      "file": "117.webp"
+    },
+    {
+      "file": "118.webp"
+    },
+    {
+      "file": "119.webp"
+    },
+    {
+      "file": "120.webp"
+    },
+    {
+      "file": "121.webp"
+    },
+    {
+      "file": "122.webp"
+    },
+    {
+      "file": "123.webp"
+    },
+    {
+      "file": "124.webp"
+    },
+    {
+      "file": "125.webp"
+    },
+    {
+      "file": "126.webp"
+    },
+    {
+      "file": "127.webp"
+    },
+    {
+      "file": "128.webp"
+    },
+    {
+      "file": "129.webp"
+    },
+    {
+      "file": "130.webp"
+    },
+    {
+      "file": "131.webp"
+    },
+    {
+      "file": "132.webp"
+    },
+    {
+      "file": "133.webp"
+    },
+    {
+      "file": "134.webp"
+    },
+    {
+      "file": "135.webp"
+    },
+    {
+      "file": "136.webp"
+    },
+    {
+      "file": "137.webp"
+    },
+    {
+      "file": "138.webp"
+    },
+    {
+      "file": "139.webp"
+    },
+    {
+      "file": "140.webp"
+    },
+    {
+      "file": "141.webp"
+    },
+    {
+      "file": "142.webp"
+    },
+    {
+      "file": "143.webp"
+    },
+    {
+      "file": "144.webp"
+    },
+    {
+      "file": "145.webp"
+    },
+    {
+      "file": "146.webp"
+    },
+    {
+      "file": "147.webp"
+    },
+    {
+      "file": "148.webp"
+    },
+    {
+      "file": "149.webp"
+    },
+    {
+      "file": "150.webp"
+    },
+    {
+      "file": "151.webp"
+    },
+    {
+      "file": "152.webp"
+    },
+    {
+      "file": "153.webp"
+    },
+    {
+      "file": "154.webp"
+    },
+    {
+      "file": "155.webp"
+    },
+    {
+      "file": "156.webp"
+    },
+    {
+      "file": "157.webp"
+    },
+    {
+      "file": "158.webp"
+    },
+    {
+      "file": "159.webp"
+    },
+    {
+      "file": "160.webp"
+    },
+    {
+      "file": "161.webp"
+    },
+    {
+      "file": "162.webp"
+    },
+    {
+      "file": "163.webp"
+    },
+    {
+      "file": "164.webp"
+    },
+    {
+      "file": "165.webp"
+    },
+    {
+      "file": "166.webp"
+    },
+    {
+      "file": "167.webp"
+    },
+    {
+      "file": "168.webp"
+    },
+    {
+      "file": "169.webp"
+    },
+    {
+      "file": "170.webp"
+    },
+    {
+      "file": "171.webp"
+    },
+    {
+      "file": "172.webp"
+    },
+    {
+      "file": "173.webp"
+    },
+    {
+      "file": "174.webp"
+    },
+    {
+      "file": "175.webp"
+    },
+    {
+      "file": "176.webp"
+    },
+    {
+      "file": "177.webp"
+    },
+    {
+      "file": "178.webp"
+    },
+    {
+      "file": "179.webp"
+    },
+    {
+      "file": "180.webp"
+    },
+    {
+      "file": "181.webp"
+    },
+    {
+      "file": "182.webp"
+    },
+    {
+      "file": "183.webp"
+    },
+    {
+      "file": "184.webp"
+    },
+    {
+      "file": "185.webp"
+    },
+    {
+      "file": "186.webp"
+    },
+    {
+      "file": "187.webp"
+    },
+    {
+      "file": "188.webp"
+    },
+    {
+      "file": "189.webp"
+    },
+    {
+      "file": "190.webp"
+    },
+    {
+      "file": "191.webp"
+    },
+    {
+      "file": "192.webp"
+    },
+    {
+      "file": "193.webp"
+    },
+    {
+      "file": "194.webp"
+    },
+    {
+      "file": "195.webp"
+    },
+    {
+      "file": "196.webp"
+    },
+    {
+      "file": "197.webp"
+    },
+    {
+      "file": "198.webp"
+    },
+    {
+      "file": "199.webp"
+    },
+    {
+      "file": "200.webp"
+    },
+    {
+      "file": "201.webp"
+    },
+    {
+      "file": "202.webp"
+    },
+    {
+      "file": "203.webp"
+    },
+    {
+      "file": "204.webp"
+    },
+    {
+      "file": "205.webp"
+    },
+    {
+      "file": "206.webp"
+    },
+    {
+      "file": "207.webp"
+    },
+    {
+      "file": "208.webp"
+    },
+    {
+      "file": "209.webp"
+    },
+    {
+      "file": "210.webp"
+    },
+    {
+      "file": "211.webp"
+    },
+    {
+      "file": "212.webp"
+    },
+    {
+      "file": "213.webp"
+    },
+    {
+      "file": "214.webp"
+    },
+    {
+      "file": "215.webp"
+    },
+    {
+      "file": "216.webp"
+    },
+    {
+      "file": "217.webp"
+    },
+    {
+      "file": "218.webp"
+    },
+    {
+      "file": "219.webp"
+    },
+    {
+      "file": "220.webp"
+    },
+    {
+      "file": "221.webp"
+    },
+    {
+      "file": "222.webp"
+    },
+    {
+      "file": "223.webp"
+    },
+    {
+      "file": "224.webp"
+    },
+    {
+      "file": "225.webp"
+    }
+  ],
+  "captureCount": 225,
+  "pageOffset": 0,
+  "legacy": true,
+  "contents": [],
+  "legacyToc": [
+    {
+      "title": "S01 · Sets - Solutions",
+      "target": 1,
+      "start": 1,
+      "sections": [
+        {
+          "title": "1.1 Exercise 1.1",
+          "target": 1,
+          "start": 1
+        },
+        {
+          "title": "1.2 Exercise 1.2",
+          "target": 2,
+          "start": 2
+        },
+        {
+          "title": "1.3 Exercise 1.3",
+          "target": 3,
+          "start": 3
+        }
+      ]
+    },
+    {
+      "title": "S02 · Counting and Probability - Solutions",
+      "target": 6,
+      "start": 6,
+      "sections": [
+        {
+          "title": "2.1 Exercise 2.1",
+          "target": 6,
+          "start": 6
+        }
+      ]
+    },
+    {
+      "title": "S03 · Statistics - Solutions",
+      "target": 12,
+      "start": 12,
+      "sections": [
+        {
+          "title": "3.1 Exercise 3.1",
+          "target": 12,
+          "start": 12
+        },
+        {
+          "title": "3.2 Exercise 3.2",
+          "target": 14,
+          "start": 14
+        },
+        {
+          "title": "3.3 Exercise 3.3",
+          "target": 17,
+          "start": 17
+        },
+        {
+          "title": "3.4 Exercise 3.4",
+          "target": 19,
+          "start": 19
+        },
+        {
+          "title": "3.5 Exercise 3.5",
+          "target": 21,
+          "start": 21
+        },
+        {
+          "title": "3.6 Exercise 3.6",
+          "target": 22,
+          "start": 22
+        }
+      ]
+    },
+    {
+      "title": "S04 · Algebra I: Expressions - Solutions",
+      "target": 26,
+      "start": 26,
+      "sections": [
+        {
+          "title": "4.1 Exercise 4.1",
+          "target": 26,
+          "start": 26
+        },
+        {
+          "title": "4.2 Exercise 4.2",
+          "target": 28,
+          "start": 28
+        },
+        {
+          "title": "4.3 Exercise 4.3",
+          "target": 30,
+          "start": 30
+        }
+      ]
+    },
+    {
+      "title": "S05 · Algebra II: Factorising - Solutions",
+      "target": 33,
+      "start": 33,
+      "sections": [
+        {
+          "title": "5.1 Exercise 5.1",
+          "target": 33,
+          "start": 33
+        },
+        {
+          "title": "5.2 Exercise 5.2",
+          "target": 33,
+          "start": 33
+        },
+        {
+          "title": "5.3 Exercise 5.3",
+          "target": 35,
+          "start": 35
+        },
+        {
+          "title": "5.4 Exercise 5.4",
+          "target": 38,
+          "start": 38
+        },
+        {
+          "title": "5.5 Exercise 5.5",
+          "target": 40,
+          "start": 40
+        }
+      ]
+    },
+    {
+      "title": "S06 · Co-ordinate Geometry I - Solutions",
+      "target": 1,
+      "start": 1,
+      "sections": []
+    },
+    {
+      "title": "S07 · Applied Arithmetic - Solutions",
+      "target": 45,
+      "start": 45,
+      "sections": [
+        {
+          "title": "7.1 Exercise 7.1",
+          "target": 45,
+          "start": 45
+        },
+        {
+          "title": "7.2 Exercise 7.2",
+          "target": 46,
+          "start": 46
+        },
+        {
+          "title": "7.3 Exercise 7.3",
+          "target": 46,
+          "start": 46
+        },
+        {
+          "title": "7.4 Exercise 7.4",
+          "target": 47,
+          "start": 47
+        }
+      ]
+    },
+    {
+      "title": "S08 · Geometry I - Solutions",
+      "target": 51,
+      "start": 51,
+      "sections": [
+        {
+          "title": "8.1 Exercise 8.1",
+          "target": 51,
+          "start": 51
+        },
+        {
+          "title": "8.2 Exercise 8.2",
+          "target": 54,
+          "start": 54
+        }
+      ]
+    },
+    {
+      "title": "S09 · Indices - Solutions",
+      "target": 58,
+      "start": 58,
+      "sections": [
+        {
+          "title": "9.1 Exercise 9.1",
+          "target": 58,
+          "start": 58
+        },
+        {
+          "title": "9.2 Exercise 9.2",
+          "target": 59,
+          "start": 59
+        },
+        {
+          "title": "9.3 Exercise 9.3",
+          "target": 60,
+          "start": 60
+        },
+        {
+          "title": "9.4 Exercise 9.4",
+          "target": 62,
+          "start": 62
+        },
+        {
+          "title": "9.5 Exercise 9.5",
+          "target": 63,
+          "start": 63
+        }
+      ]
+    },
+    {
+      "title": "S10 · Algebra III: Algebraic Fractions - Solutions",
+      "target": 65,
+      "start": 65,
+      "sections": [
+        {
+          "title": "10.1 Exercise 10.1",
+          "target": 65,
+          "start": 65
+        },
+        {
+          "title": "10.2 Exercise 10.2",
+          "target": 66,
+          "start": 66
+        },
+        {
+          "title": "10.3 Exercise 10.3",
+          "target": 68,
+          "start": 68
+        },
+        {
+          "title": "10.4 Exercise 10.4",
+          "target": 69,
+          "start": 69
+        },
+        {
+          "title": "10.5 Exercise 10.5",
+          "target": 71,
+          "start": 71
+        }
+      ]
+    },
+    {
+      "title": "S11 · Applied Measure I - Solutions",
+      "target": 76,
+      "start": 76,
+      "sections": [
+        {
+          "title": "11.1 Exercise 11.1",
+          "target": 76,
+          "start": 76
+        },
+        {
+          "title": "11.2 Exercise 11.2",
+          "target": 79,
+          "start": 79
+        },
+        {
+          "title": "11.3 Exercise 11.3",
+          "target": 80,
+          "start": 80
+        }
+      ]
+    },
+    {
+      "title": "S12 · Distance, Speed, Time - Solutions",
+      "target": 84,
+      "start": 84,
+      "sections": [
+        {
+          "title": "12.1 Exercise 12.1",
+          "target": 84,
+          "start": 84
+        },
+        {
+          "title": "12.2 Exercise 12.2",
+          "target": 85,
+          "start": 85
+        },
+        {
+          "title": "12.3 Exercise 12.3",
+          "target": 87,
+          "start": 87
+        }
+      ]
+    },
+    {
+      "title": "S13 · Algebra IV: Linear Equations - Solutions",
+      "target": 93,
+      "start": 93,
+      "sections": [
+        {
+          "title": "13.1 Exercise 13.1",
+          "target": 93,
+          "start": 93
+        },
+        {
+          "title": "13.2 Exercise 13.2",
+          "target": 96,
+          "start": 96
+        },
+        {
+          "title": "13.3 Exercise 13.3",
+          "target": 102,
+          "start": 102
+        }
+      ]
+    },
+    {
+      "title": "S14 · Algebra V: Linear Inequalities - Solutions",
+      "target": 107,
+      "start": 107,
+      "sections": [
+        {
+          "title": "14.2 Exercise 14.2",
+          "target": 108,
+          "start": 108
+        },
+        {
+          "title": "14.3 Exercise 14.3",
+          "target": 109,
+          "start": 109
+        }
+      ]
+    },
+    {
+      "title": "S15 · Number Systems - Solutions",
+      "target": 113,
+      "start": 113,
+      "sections": [
+        {
+          "title": "15.1 Exercise 15.1",
+          "target": 113,
+          "start": 113
+        },
+        {
+          "title": "15.2 Exercise 15.2",
+          "target": 114,
+          "start": 114
+        },
+        {
+          "title": "15.3 Exercise 15.3",
+          "target": 115,
+          "start": 115
+        },
+        {
+          "title": "15.4 Exercise 15.4",
+          "target": 117,
+          "start": 117
+        }
+      ]
+    },
+    {
+      "title": "S16 · Algebra VI: Quadratic Equations - Solutions",
+      "target": 120,
+      "start": 120,
+      "sections": [
+        {
+          "title": "16.1 Exercise 16.1",
+          "target": 120,
+          "start": 120
+        },
+        {
+          "title": "16.2 Exercise 16.2",
+          "target": 121,
+          "start": 121
+        },
+        {
+          "title": "16.3 Exercise 16.3",
+          "target": 124,
+          "start": 124
+        },
+        {
+          "title": "16.4 Exercise 16.4",
+          "target": 126,
+          "start": 126
+        },
+        {
+          "title": "16.5 Exercise 16.5",
+          "target": 127,
+          "start": 127
+        }
+      ]
+    },
+    {
+      "title": "S17 · Co-ordinate Geometry II - Solutions",
+      "target": 133,
+      "start": 133,
+      "sections": [
+        {
+          "title": "17.1 Exercise 17.1",
+          "target": 133,
+          "start": 133
+        }
+      ]
+    },
+    {
+      "title": "S18 · Number Patterns - Solutions",
+      "target": 148,
+      "start": 148,
+      "sections": [
+        {
+          "title": "18.1 Exercise 18.1",
+          "target": 148,
+          "start": 148
+        },
+        {
+          "title": "18.2 Exercise 18.2",
+          "target": 149,
+          "start": 149
+        },
+        {
+          "title": "18.3 Exercise 18.3",
+          "target": 151,
+          "start": 151
+        },
+        {
+          "title": "18.4 Exercise 18.4",
+          "target": 155,
+          "start": 155
+        }
+      ]
+    },
+    {
+      "title": "S19 · Graphing Functions - Solutions",
+      "target": 163,
+      "start": 163,
+      "sections": [
+        {
+          "title": "19.1 Exercise 19.1",
+          "target": 163,
+          "start": 163
+        },
+        {
+          "title": "19.2 Exercise 19.2",
+          "target": 164,
+          "start": 164
+        },
+        {
+          "title": "19.3 Exercise 19.3",
+          "target": 167,
+          "start": 167
+        },
+        {
+          "title": "19.4 Exercise 19.4",
+          "target": 168,
+          "start": 168
+        }
+      ]
+    },
+    {
+      "title": "S20 · Geometry II - Solutions",
+      "target": 173,
+      "start": 173,
+      "sections": [
+        {
+          "title": "20.1 Exercise 20.1",
+          "target": 173,
+          "start": 173
+        },
+        {
+          "title": "20.2 Exercise 20.2",
+          "target": 174,
+          "start": 174
+        },
+        {
+          "title": "20.3 Exercise 20.3",
+          "target": 177,
+          "start": 177
+        },
+        {
+          "title": "20.4 Exercise 20.4",
+          "target": 180,
+          "start": 180
+        }
+      ]
+    },
+    {
+      "title": "S21 · Constructions - Solutions",
+      "target": 187,
+      "start": 187,
+      "sections": [
+        {
+          "title": "21.1 Exercise 21.1",
+          "target": 187,
+          "start": 187
+        },
+        {
+          "title": "21.2 Exercise 21.2",
+          "target": 187,
+          "start": 187
+        },
+        {
+          "title": "21.3 Exercise 21.3",
+          "target": 187,
+          "start": 187
+        },
+        {
+          "title": "21.4 Exercise 21.4",
+          "target": 188,
+          "start": 188
+        },
+        {
+          "title": "21.5 Exercise 21.5",
+          "target": 188,
+          "start": 188
+        },
+        {
+          "title": "21.6 Exercise 21.6",
+          "target": 189,
+          "start": 189
+        },
+        {
+          "title": "21.7 Exercise 21.7",
+          "target": 190,
+          "start": 190
+        }
+      ]
+    },
+    {
+      "title": "S22 · Applied Measure II - Solutions",
+      "target": 192,
+      "start": 192,
+      "sections": [
+        {
+          "title": "22.1 Exercise 22.1",
+          "target": 192,
+          "start": 192
+        },
+        {
+          "title": "22.2 Exercise 22.2",
+          "target": 195,
+          "start": 195
+        }
+      ]
+    },
+    {
+      "title": "S23 · Trigonometry - Solutions",
+      "target": 201,
+      "start": 201,
+      "sections": [
+        {
+          "title": "23.1 Exercise 23.1",
+          "target": 201,
+          "start": 201
+        },
+        {
+          "title": "23.2 Exercise 23.2",
+          "target": 204,
+          "start": 204
+        },
+        {
+          "title": "23.3 Exercise 23.3",
+          "target": 205,
+          "start": 205
+        },
+        {
+          "title": "23.4 Exercise 23.4",
+          "target": 207,
+          "start": 207
+        }
+      ]
+    },
+    {
+      "title": "S24 · Geometry III: Proofs - Solutions",
+      "target": 212,
+      "start": 212,
+      "sections": [
+        {
+          "title": "24.1 Exercise 24.1",
+          "target": 212,
+          "start": 212
+        },
+        {
+          "title": "24.2 Exercise 24.2",
+          "target": 214,
+          "start": 214
+        },
+        {
+          "title": "24.3 Exercise 24.3",
+          "target": 214,
+          "start": 214
+        },
+        {
+          "title": "24.4 Exercise 24.4",
+          "target": 215,
+          "start": 215
+        },
+        {
+          "title": "24.5 Exercise 24.5",
+          "target": 216,
+          "start": 216
+        }
+      ]
+    },
+    {
+      "title": "LL1–12 · Linking Learning: Chapters 1–12 - Solutions",
+      "target": 89,
+      "start": 89,
+      "sections": [
+        {
+          "title": "LL1–12.Q1 Question 1",
+          "target": 89,
+          "start": 89
+        },
+        {
+          "title": "LL1–12.Q2 Question 2",
+          "target": 89,
+          "start": 89
+        },
+        {
+          "title": "LL1–12.Q3 Question 3",
+          "target": 89,
+          "start": 89
+        },
+        {
+          "title": "LL1–12.Q4 Question 4",
+          "target": 90,
+          "start": 90
+        },
+        {
+          "title": "LL1–12.Q5 Question 5",
+          "target": 91,
+          "start": 91
+        },
+        {
+          "title": "LL1–12.Q6 Question 6",
+          "target": 92,
+          "start": 92
+        }
+      ]
+    },
+    {
+      "title": "LL13–24 · Linking Learning: Chapters 13–24 - Solutions",
+      "target": 219,
+      "start": 219,
+      "sections": [
+        {
+          "title": "LL13–24.Q1 Question 1",
+          "target": 219,
+          "start": 219
+        },
+        {
+          "title": "LL13–24.Q2 Question 2",
+          "target": 220,
+          "start": 220
+        },
+        {
+          "title": "LL13–24.Q3 Question 3",
+          "target": 221,
+          "start": 221
+        },
+        {
+          "title": "LL13–24.Q4 Question 4",
+          "target": 222,
+          "start": 222
+        },
+        {
+          "title": "LL13–24.Q5 Question 5",
+          "target": 223,
+          "start": 223
+        },
+        {
+          "title": "LL13–24.Q6 Question 6",
+          "target": 224,
+          "start": 224
+        }
+      ]
+    }
+  ],
+  "footerZone": true,
+  "classicUrl": "../am2s/classic.html"
+}

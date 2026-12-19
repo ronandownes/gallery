@@ -1,0 +1,1782 @@
+{
+  "id": "legacy-fams",
+  "title": "Fundamental Applied Maths Solutions",
+  "imageBase": "https://ronandownes.github.io/gallery/fams/webp/",
+  "pages": [
+    {
+      "file": "001.webp"
+    },
+    {
+      "file": "002.webp"
+    },
+    {
+      "file": "003.webp"
+    },
+    {
+      "file": "004.webp"
+    },
+    {
+      "file": "005.webp"
+    },
+    {
+      "file": "006.webp"
+    },
+    {
+      "file": "007.webp"
+    },
+    {
+      "file": "008.webp"
+    },
+    {
+      "file": "009.webp"
+    },
+    {
+      "file": "010.webp"
+    },
+    {
+      "file": "011.webp"
+    },
+    {
+      "file": "012.webp"
+    },
+    {
+      "file": "013.webp"
+    },
+    {
+      "file": "014.webp"
+    },
+    {
+      "file": "015.webp"
+    },
+    {
+      "file": "016.webp"
+    },
+    {
+      "file": "017.webp"
+    },
+    {
+      "file": "018.webp"
+    },
+    {
+      "file": "019.webp"
+    },
+    {
+      "file": "020.webp"
+    },
+    {
+      "file": "021.webp"
+    },
+    {
+      "file": "022.webp"
+    },
+    {
+      "file": "023.webp"
+    },
+    {
+      "file": "024.webp"
+    },
+    {
+      "file": "025.webp"
+    },
+    {
+      "file": "026.webp"
+    },
+    {
+      "file": "027.webp"
+    },
+    {
+      "file": "028.webp"
+    },
+    {
+      "file": "029.webp"
+    },
+    {
+      "file": "030.webp"
+    },
+    {
+      "file": "031.webp"
+    },
+    {
+      "file": "032.webp"
+    },
+    {
+      "file": "033.webp"
+    },
+    {
+      "file": "034.webp"
+    },
+    {
+      "file": "035.webp"
+    },
+    {
+      "file": "036.webp"
+    },
+    {
+      "file": "037.webp"
+    },
+    {
+      "file": "038.webp"
+    },
+    {
+      "file": "039.webp"
+    },
+    {
+      "file": "040.webp"
+    },
+    {
+      "file": "041.webp"
+    },
+    {
+      "file": "042.webp"
+    },
+    {
+      "file": "043.webp"
+    },
+    {
+      "file": "044.webp"
+    },
+    {
+      "file": "045.webp"
+    },
+    {
+      "file": "046.webp"
+    },
+    {
+      "file": "047.webp"
+    },
+    {
+      "file": "048.webp"
+    },
+    {
+      "file": "049.webp"
+    },
+    {
+      "file": "050.webp"
+    },
+    {
+      "file": "051.webp"
+    },
+    {
+      "file": "052.webp"
+    },
+    {
+      "file": "053.webp"
+    },
+    {
+      "file": "054.webp"
+    },
+    {
+      "file": "055.webp"
+    },
+    {
+      "file": "056.webp"
+    },
+    {
+      "file": "057.webp"
+    },
+    {
+      "file": "058.webp"
+    },
+    {
+      "file": "059.webp"
+    },
+    {
+      "file": "060.webp"
+    },
+    {
+      "file": "061.webp"
+    },
+    {
+      "file": "062.webp"
+    },
+    {
+      "file": "063.webp"
+    },
+    {
+      "file": "064.webp"
+    },
+    {
+      "file": "065.webp"
+    },
+    {
+      "file": "066.webp"
+    },
+    {
+      "file": "067.webp"
+    },
+    {
+      "file": "068.webp"
+    },
+    {
+      "file": "069.webp"
+    },
+    {
+      "file": "070.webp"
+    },
+    {
+      "file": "071.webp"
+    },
+    {
+      "file": "072.webp"
+    },
+    {
+      "file": "073.webp"
+    },
+    {
+      "file": "074.webp"
+    },
+    {
+      "file": "075.webp"
+    },
+    {
+      "file": "076.webp"
+    },
+    {
+      "file": "077.webp"
+    },
+    {
+      "file": "078.webp"
+    },
+    {
+      "file": "079.webp"
+    },
+    {
+      "file": "080.webp"
+    },
+    {
+      "file": "081.webp"
+    },
+    {
+      "file": "082.webp"
+    },
+    {
+      "file": "083.webp"
+    },
+    {
+      "file": "084.webp"
+    },
+    {
+      "file": "085.webp"
+    },
+    {
+      "file": "086.webp"
+    },
+    {
+      "file": "087.webp"
+    },
+    {
+      "file": "088.webp"
+    },
+    {
+      "file": "089.webp"
+    },
+    {
+      "file": "090.webp"
+    },
+    {
+      "file": "091.webp"
+    },
+    {
+      "file": "092.webp"
+    },
+    {
+      "file": "093.webp"
+    },
+    {
+      "file": "094.webp"
+    },
+    {
+      "file": "095.webp"
+    },
+    {
+      "file": "096.webp"
+    },
+    {
+      "file": "097.webp"
+    },
+    {
+      "file": "098.webp"
+    },
+    {
+      "file": "099.webp"
+    },
+    {
+      "file": "100.webp"
+    },
+    {
+      "file": "101.webp"
+    },
+    {
+      "file": "102.webp"
+    },
+    {
+      "file": "103.webp"
+    },
+    {
+      "file": "104.webp"
+    },
+    {
+      "file": "105.webp"
+    },
+    {
+      "file": "106.webp"
+    },
+    {
+      "file": "107.webp"
+    },
+    {
+      "file": "108.webp"
+    },
+    {
+      "file": "109.webp"
+    },
+    {
+      "file": "110.webp"
+    },
+    {
+      "file": "111.webp"
+    },
+    {
+      "file": "112.webp"
+    },
+    {
+      "file": "113.webp"
+    },
+    {
+      "file": "114.webp"
+    },
+    {
+      "file": "115.webp"
+    },
+    {
+      "file": "116.webp"
+    },
+    {
+      "file": "117.webp"
+    },
+    {
+      "file": "118.webp"
+    },
+    {
+      "file": "119.webp"
+    },
+    {
+      "file": "120.webp"
+    },
+    {
+      "file": "121.webp"
+    },
+    {
+      "file": "122.webp"
+    },
+    {
+      "file": "123.webp"
+    },
+    {
+      "file": "124.webp"
+    },
+    {
+      "file": "125.webp"
+    },
+    {
+      "file": "126.webp"
+    },
+    {
+      "file": "127.webp"
+    },
+    {
+      "file": "128.webp"
+    },
+    {
+      "file": "129.webp"
+    },
+    {
+      "file": "130.webp"
+    },
+    {
+      "file": "131.webp"
+    },
+    {
+      "file": "132.webp"
+    },
+    {
+      "file": "133.webp"
+    },
+    {
+      "file": "134.webp"
+    },
+    {
+      "file": "135.webp"
+    },
+    {
+      "file": "136.webp"
+    },
+    {
+      "file": "137.webp"
+    },
+    {
+      "file": "138.webp"
+    },
+    {
+      "file": "139.webp"
+    },
+    {
+      "file": "140.webp"
+    },
+    {
+      "file": "141.webp"
+    },
+    {
+      "file": "142.webp"
+    },
+    {
+      "file": "143.webp"
+    },
+    {
+      "file": "144.webp"
+    },
+    {
+      "file": "145.webp"
+    },
+    {
+      "file": "146.webp"
+    },
+    {
+      "file": "147.webp"
+    },
+    {
+      "file": "148.webp"
+    },
+    {
+      "file": "149.webp"
+    },
+    {
+      "file": "150.webp"
+    },
+    {
+      "file": "151.webp"
+    },
+    {
+      "file": "152.webp"
+    },
+    {
+      "file": "153.webp"
+    },
+    {
+      "file": "154.webp"
+    },
+    {
+      "file": "155.webp"
+    },
+    {
+      "file": "156.webp"
+    },
+    {
+      "file": "157.webp"
+    },
+    {
+      "file": "158.webp"
+    },
+    {
+      "file": "159.webp"
+    },
+    {
+      "file": "160.webp"
+    },
+    {
+      "file": "161.webp"
+    },
+    {
+      "file": "162.webp"
+    },
+    {
+      "file": "163.webp"
+    },
+    {
+      "file": "164.webp"
+    },
+    {
+      "file": "165.webp"
+    },
+    {
+      "file": "166.webp"
+    },
+    {
+      "file": "167.webp"
+    },
+    {
+      "file": "168.webp"
+    },
+    {
+      "file": "169.webp"
+    },
+    {
+      "file": "170.webp"
+    },
+    {
+      "file": "171.webp"
+    },
+    {
+      "file": "172.webp"
+    },
+    {
+      "file": "173.webp"
+    },
+    {
+      "file": "174.webp"
+    },
+    {
+      "file": "175.webp"
+    },
+    {
+      "file": "176.webp"
+    },
+    {
+      "file": "177.webp"
+    },
+    {
+      "file": "178.webp"
+    },
+    {
+      "file": "179.webp"
+    },
+    {
+      "file": "180.webp"
+    },
+    {
+      "file": "181.webp"
+    },
+    {
+      "file": "182.webp"
+    },
+    {
+      "file": "183.webp"
+    },
+    {
+      "file": "184.webp"
+    },
+    {
+      "file": "185.webp"
+    },
+    {
+      "file": "186.webp"
+    },
+    {
+      "file": "187.webp"
+    },
+    {
+      "file": "188.webp"
+    },
+    {
+      "file": "189.webp"
+    },
+    {
+      "file": "190.webp"
+    },
+    {
+      "file": "191.webp"
+    },
+    {
+      "file": "192.webp"
+    },
+    {
+      "file": "193.webp"
+    },
+    {
+      "file": "194.webp"
+    },
+    {
+      "file": "195.webp"
+    },
+    {
+      "file": "196.webp"
+    },
+    {
+      "file": "197.webp"
+    },
+    {
+      "file": "198.webp"
+    },
+    {
+      "file": "199.webp"
+    },
+    {
+      "file": "200.webp"
+    },
+    {
+      "file": "201.webp"
+    },
+    {
+      "file": "202.webp"
+    },
+    {
+      "file": "203.webp"
+    },
+    {
+      "file": "204.webp"
+    },
+    {
+      "file": "205.webp"
+    },
+    {
+      "file": "206.webp"
+    },
+    {
+      "file": "207.webp"
+    },
+    {
+      "file": "208.webp"
+    },
+    {
+      "file": "209.webp"
+    },
+    {
+      "file": "210.webp"
+    },
+    {
+      "file": "211.webp"
+    },
+    {
+      "file": "212.webp"
+    },
+    {
+      "file": "213.webp"
+    },
+    {
+      "file": "214.webp"
+    },
+    {
+      "file": "215.webp"
+    },
+    {
+      "file": "216.webp"
+    },
+    {
+      "file": "217.webp"
+    },
+    {
+      "file": "218.webp"
+    },
+    {
+      "file": "219.webp"
+    },
+    {
+      "file": "220.webp"
+    },
+    {
+      "file": "221.webp"
+    },
+    {
+      "file": "222.webp"
+    },
+    {
+      "file": "223.webp"
+    },
+    {
+      "file": "224.webp"
+    },
+    {
+      "file": "225.webp"
+    },
+    {
+      "file": "226.webp"
+    },
+    {
+      "file": "227.webp"
+    },
+    {
+      "file": "228.webp"
+    },
+    {
+      "file": "229.webp"
+    },
+    {
+      "file": "230.webp"
+    },
+    {
+      "file": "231.webp"
+    },
+    {
+      "file": "232.webp"
+    },
+    {
+      "file": "233.webp"
+    },
+    {
+      "file": "234.webp"
+    },
+    {
+      "file": "235.webp"
+    },
+    {
+      "file": "236.webp"
+    },
+    {
+      "file": "237.webp"
+    },
+    {
+      "file": "238.webp"
+    },
+    {
+      "file": "239.webp"
+    },
+    {
+      "file": "240.webp"
+    },
+    {
+      "file": "241.webp"
+    },
+    {
+      "file": "242.webp"
+    },
+    {
+      "file": "243.webp"
+    },
+    {
+      "file": "244.webp"
+    },
+    {
+      "file": "245.webp"
+    },
+    {
+      "file": "246.webp"
+    },
+    {
+      "file": "247.webp"
+    },
+    {
+      "file": "248.webp"
+    },
+    {
+      "file": "249.webp"
+    },
+    {
+      "file": "250.webp"
+    },
+    {
+      "file": "251.webp"
+    },
+    {
+      "file": "252.webp"
+    },
+    {
+      "file": "253.webp"
+    },
+    {
+      "file": "254.webp"
+    },
+    {
+      "file": "255.webp"
+    },
+    {
+      "file": "256.webp"
+    },
+    {
+      "file": "257.webp"
+    },
+    {
+      "file": "258.webp"
+    },
+    {
+      "file": "259.webp"
+    },
+    {
+      "file": "260.webp"
+    },
+    {
+      "file": "261.webp"
+    },
+    {
+      "file": "262.webp"
+    },
+    {
+      "file": "263.webp"
+    },
+    {
+      "file": "264.webp"
+    },
+    {
+      "file": "265.webp"
+    },
+    {
+      "file": "266.webp"
+    },
+    {
+      "file": "267.webp"
+    },
+    {
+      "file": "268.webp"
+    },
+    {
+      "file": "269.webp"
+    },
+    {
+      "file": "270.webp"
+    },
+    {
+      "file": "271.webp"
+    },
+    {
+      "file": "272.webp"
+    },
+    {
+      "file": "273.webp"
+    },
+    {
+      "file": "274.webp"
+    },
+    {
+      "file": "275.webp"
+    },
+    {
+      "file": "276.webp"
+    },
+    {
+      "file": "277.webp"
+    },
+    {
+      "file": "278.webp"
+    },
+    {
+      "file": "279.webp"
+    },
+    {
+      "file": "280.webp"
+    },
+    {
+      "file": "281.webp"
+    },
+    {
+      "file": "282.webp"
+    },
+    {
+      "file": "283.webp"
+    },
+    {
+      "file": "284.webp"
+    },
+    {
+      "file": "285.webp"
+    },
+    {
+      "file": "286.webp"
+    },
+    {
+      "file": "287.webp"
+    },
+    {
+      "file": "288.webp"
+    },
+    {
+      "file": "289.webp"
+    },
+    {
+      "file": "290.webp"
+    },
+    {
+      "file": "291.webp"
+    },
+    {
+      "file": "292.webp"
+    },
+    {
+      "file": "293.webp"
+    },
+    {
+      "file": "294.webp"
+    },
+    {
+      "file": "295.webp"
+    },
+    {
+      "file": "296.webp"
+    },
+    {
+      "file": "297.webp"
+    },
+    {
+      "file": "298.webp"
+    },
+    {
+      "file": "299.webp"
+    },
+    {
+      "file": "300.webp"
+    },
+    {
+      "file": "301.webp"
+    },
+    {
+      "file": "302.webp"
+    },
+    {
+      "file": "303.webp"
+    },
+    {
+      "file": "304.webp"
+    },
+    {
+      "file": "305.webp"
+    },
+    {
+      "file": "306.webp"
+    },
+    {
+      "file": "307.webp"
+    },
+    {
+      "file": "308.webp"
+    },
+    {
+      "file": "309.webp"
+    },
+    {
+      "file": "310.webp"
+    },
+    {
+      "file": "311.webp"
+    },
+    {
+      "file": "312.webp"
+    },
+    {
+      "file": "313.webp"
+    },
+    {
+      "file": "314.webp"
+    },
+    {
+      "file": "315.webp"
+    },
+    {
+      "file": "316.webp"
+    },
+    {
+      "file": "317.webp"
+    },
+    {
+      "file": "318.webp"
+    },
+    {
+      "file": "319.webp"
+    },
+    {
+      "file": "320.webp"
+    },
+    {
+      "file": "321.webp"
+    },
+    {
+      "file": "322.webp"
+    },
+    {
+      "file": "323.webp"
+    },
+    {
+      "file": "324.webp"
+    },
+    {
+      "file": "325.webp"
+    },
+    {
+      "file": "326.webp"
+    },
+    {
+      "file": "327.webp"
+    },
+    {
+      "file": "328.webp"
+    },
+    {
+      "file": "329.webp"
+    },
+    {
+      "file": "330.webp"
+    },
+    {
+      "file": "331.webp"
+    },
+    {
+      "file": "332.webp"
+    },
+    {
+      "file": "333.webp"
+    },
+    {
+      "file": "334.webp"
+    },
+    {
+      "file": "335.webp"
+    },
+    {
+      "file": "336.webp"
+    },
+    {
+      "file": "337.webp"
+    },
+    {
+      "file": "338.webp"
+    },
+    {
+      "file": "339.webp"
+    },
+    {
+      "file": "340.webp"
+    },
+    {
+      "file": "341.webp"
+    },
+    {
+      "file": "342.webp"
+    },
+    {
+      "file": "343.webp"
+    },
+    {
+      "file": "344.webp"
+    },
+    {
+      "file": "345.webp"
+    },
+    {
+      "file": "346.webp"
+    },
+    {
+      "file": "347.webp"
+    },
+    {
+      "file": "348.webp"
+    },
+    {
+      "file": "349.webp"
+    },
+    {
+      "file": "350.webp"
+    },
+    {
+      "file": "351.webp"
+    },
+    {
+      "file": "352.webp"
+    },
+    {
+      "file": "353.webp"
+    },
+    {
+      "file": "354.webp"
+    },
+    {
+      "file": "355.webp"
+    },
+    {
+      "file": "356.webp"
+    },
+    {
+      "file": "357.webp"
+    },
+    {
+      "file": "358.webp"
+    },
+    {
+      "file": "359.webp"
+    },
+    {
+      "file": "360.webp"
+    },
+    {
+      "file": "361.webp"
+    },
+    {
+      "file": "362.webp"
+    },
+    {
+      "file": "363.webp"
+    },
+    {
+      "file": "364.webp"
+    },
+    {
+      "file": "365.webp"
+    },
+    {
+      "file": "366.webp"
+    },
+    {
+      "file": "367.webp"
+    },
+    {
+      "file": "368.webp"
+    },
+    {
+      "file": "369.webp"
+    },
+    {
+      "file": "370.webp"
+    },
+    {
+      "file": "371.webp"
+    },
+    {
+      "file": "372.webp"
+    },
+    {
+      "file": "373.webp"
+    },
+    {
+      "file": "374.webp"
+    },
+    {
+      "file": "375.webp"
+    },
+    {
+      "file": "376.webp"
+    },
+    {
+      "file": "377.webp"
+    },
+    {
+      "file": "378.webp"
+    },
+    {
+      "file": "379.webp"
+    },
+    {
+      "file": "380.webp"
+    },
+    {
+      "file": "381.webp"
+    },
+    {
+      "file": "382.webp"
+    },
+    {
+      "file": "383.webp"
+    },
+    {
+      "file": "384.webp"
+    },
+    {
+      "file": "385.webp"
+    },
+    {
+      "file": "386.webp"
+    },
+    {
+      "file": "387.webp"
+    },
+    {
+      "file": "388.webp"
+    },
+    {
+      "file": "389.webp"
+    },
+    {
+      "file": "390.webp"
+    },
+    {
+      "file": "391.webp"
+    },
+    {
+      "file": "392.webp"
+    },
+    {
+      "file": "393.webp"
+    },
+    {
+      "file": "394.webp"
+    },
+    {
+      "file": "395.webp"
+    },
+    {
+      "file": "396.webp"
+    },
+    {
+      "file": "397.webp"
+    },
+    {
+      "file": "398.webp"
+    },
+    {
+      "file": "399.webp"
+    },
+    {
+      "file": "400.webp"
+    },
+    {
+      "file": "401.webp"
+    },
+    {
+      "file": "402.webp"
+    },
+    {
+      "file": "403.webp"
+    },
+    {
+      "file": "404.webp"
+    },
+    {
+      "file": "405.webp"
+    },
+    {
+      "file": "406.webp"
+    },
+    {
+      "file": "407.webp"
+    },
+    {
+      "file": "408.webp"
+    },
+    {
+      "file": "409.webp"
+    },
+    {
+      "file": "410.webp"
+    },
+    {
+      "file": "411.webp"
+    },
+    {
+      "file": "412.webp"
+    },
+    {
+      "file": "413.webp"
+    },
+    {
+      "file": "414.webp"
+    },
+    {
+      "file": "415.webp"
+    },
+    {
+      "file": "416.webp"
+    },
+    {
+      "file": "417.webp"
+    },
+    {
+      "file": "418.webp"
+    },
+    {
+      "file": "419.webp"
+    },
+    {
+      "file": "420.webp"
+    },
+    {
+      "file": "421.webp"
+    },
+    {
+      "file": "422.webp"
+    },
+    {
+      "file": "423.webp"
+    },
+    {
+      "file": "424.webp"
+    },
+    {
+      "file": "425.webp"
+    },
+    {
+      "file": "426.webp"
+    }
+  ],
+  "captureCount": 426,
+  "pageOffset": 0,
+  "legacy": true,
+  "contents": [],
+  "legacyToc": [
+    {
+      "title": "01 · Units & Vectors (Solutions)",
+      "target": 1,
+      "start": 1,
+      "sections": [
+        {
+          "title": "1.A Exercise 1.A",
+          "target": 1,
+          "start": 1
+        },
+        {
+          "title": "1.B Exercise 1.B",
+          "target": 6,
+          "start": 6
+        },
+        {
+          "title": "1.C Exercise 1.C",
+          "target": 12,
+          "start": 12
+        },
+        {
+          "title": "1.D Exercise 1.D",
+          "target": 18,
+          "start": 18
+        },
+        {
+          "title": "1.E Exercise 1.E",
+          "target": 22,
+          "start": 22
+        },
+        {
+          "title": "1.F Exercise 1.F",
+          "target": 25,
+          "start": 25
+        },
+        {
+          "title": "1.G Exercise 1.G",
+          "target": 28,
+          "start": 28
+        }
+      ]
+    },
+    {
+      "title": "02 · Uniform Acceleration (Solutions)",
+      "target": 31,
+      "start": 31,
+      "sections": [
+        {
+          "title": "2.A Exercise 2.A",
+          "target": 31,
+          "start": 31
+        },
+        {
+          "title": "2.B Exercise 2.B",
+          "target": 35,
+          "start": 35
+        },
+        {
+          "title": "2.C Exercise 2.C",
+          "target": 41,
+          "start": 41
+        },
+        {
+          "title": "2.D Exercise 2.D",
+          "target": 44,
+          "start": 44
+        },
+        {
+          "title": "2.E Exercise 2.E",
+          "target": 46,
+          "start": 46
+        },
+        {
+          "title": "2.F Exercise 2.F",
+          "target": 49,
+          "start": 49
+        },
+        {
+          "title": "2.G Exercise 2.G",
+          "target": 51,
+          "start": 51
+        },
+        {
+          "title": "2.H Exercise 2.H",
+          "target": 53,
+          "start": 53
+        },
+        {
+          "title": "2.I Exercise 2.I",
+          "target": 56,
+          "start": 56
+        }
+      ]
+    },
+    {
+      "title": "03 · Projectiles (Solutions)",
+      "target": 59,
+      "start": 59,
+      "sections": [
+        {
+          "title": "3.A Exercise 3.A",
+          "target": 59,
+          "start": 59
+        },
+        {
+          "title": "3.B Exercise 3.B",
+          "target": 62,
+          "start": 62
+        },
+        {
+          "title": "3.C Exercise 3.C",
+          "target": 64,
+          "start": 64
+        },
+        {
+          "title": "3.D Exercise 3.D",
+          "target": 69,
+          "start": 69
+        },
+        {
+          "title": "3.E Exercise 3.E",
+          "target": 71,
+          "start": 71
+        },
+        {
+          "title": "3.F Exercise 3.F",
+          "target": 76,
+          "start": 76
+        },
+        {
+          "title": "3.G Exercise 3.G",
+          "target": 81,
+          "start": 81
+        }
+      ]
+    },
+    {
+      "title": "04 · Newton’s Laws & Connected Particles (Solutions)",
+      "target": 83,
+      "start": 83,
+      "sections": [
+        {
+          "title": "4.A Exercise 4.A",
+          "target": 83,
+          "start": 83
+        }
+      ]
+    },
+    {
+      "title": "05 · Work, Power, Energy & Momentum (Solutions)",
+      "target": 120,
+      "start": 120,
+      "sections": [
+        {
+          "title": "5.A Exercise 5.A",
+          "target": 120,
+          "start": 120
+        },
+        {
+          "title": "5.B Exercise 5.B",
+          "target": 124,
+          "start": 124
+        },
+        {
+          "title": "5.C Exercise 5.C",
+          "target": 126,
+          "start": 126
+        },
+        {
+          "title": "5.D Exercise 5.D",
+          "target": 128,
+          "start": 128
+        },
+        {
+          "title": "5.E Exercise 5.E",
+          "target": 129,
+          "start": 129
+        },
+        {
+          "title": "5.F Exercise 5.F",
+          "target": 131,
+          "start": 131
+        }
+      ]
+    },
+    {
+      "title": "06 · Impacts and Collisions (Solutions)",
+      "target": 134,
+      "start": 134,
+      "sections": [
+        {
+          "title": "6.A Exercise 6.A",
+          "target": 134,
+          "start": 134
+        },
+        {
+          "title": "6.B Exercise 6.B",
+          "target": 141,
+          "start": 141
+        }
+      ]
+    },
+    {
+      "title": "07 · Motion in a Circle (Solutions)",
+      "target": 188,
+      "start": 188,
+      "sections": [
+        {
+          "title": "7.A Exercise 7.A",
+          "target": 188,
+          "start": 188
+        },
+        {
+          "title": "7.B Exercise 7.B",
+          "target": 189,
+          "start": 189
+        },
+        {
+          "title": "7.C Exercise 7.C",
+          "target": 193,
+          "start": 193
+        },
+        {
+          "title": "7.D Exercise 7.D",
+          "target": 197,
+          "start": 197
+        },
+        {
+          "title": "7.E Exercise 7.E",
+          "target": 206,
+          "start": 206
+        },
+        {
+          "title": "7.F Exercise 7.F",
+          "target": 211,
+          "start": 211
+        }
+      ]
+    },
+    {
+      "title": "08 · Difference Equations (Solutions)",
+      "target": 216,
+      "start": 216,
+      "sections": [
+        {
+          "title": "8.A Exercise 8.A",
+          "target": 216,
+          "start": 216
+        },
+        {
+          "title": "8.B Exercise 8.B",
+          "target": 221,
+          "start": 221
+        },
+        {
+          "title": "8.C Exercise 8.C",
+          "target": 223,
+          "start": 223
+        },
+        {
+          "title": "8.D Exercise 8.D",
+          "target": 229,
+          "start": 229
+        },
+        {
+          "title": "8.E Exercise 8.E",
+          "target": 232,
+          "start": 232
+        },
+        {
+          "title": "8.F Exercise 8.F",
+          "target": 240,
+          "start": 240
+        },
+        {
+          "title": "8.G Exercise 8.G",
+          "target": 247,
+          "start": 247
+        }
+      ]
+    },
+    {
+      "title": "09 · Differentiation and Integration (Solutions)",
+      "target": 252,
+      "start": 252,
+      "sections": [
+        {
+          "title": "9.A Exercise 9.A",
+          "target": 252,
+          "start": 252
+        },
+        {
+          "title": "9.B Exercise 9.B",
+          "target": 254,
+          "start": 254
+        },
+        {
+          "title": "9.C Exercise 9.C",
+          "target": 255,
+          "start": 255
+        },
+        {
+          "title": "9.D Exercise 9.D",
+          "target": 258,
+          "start": 258
+        },
+        {
+          "title": "9.E Exercise 9.E",
+          "target": 263,
+          "start": 263
+        },
+        {
+          "title": "9.F Exercise 9.F",
+          "target": 268,
+          "start": 268
+        },
+        {
+          "title": "9.G Exercise 9.G",
+          "target": 277,
+          "start": 277
+        },
+        {
+          "title": "9.H Exercise 9.H",
+          "target": 279,
+          "start": 279
+        },
+        {
+          "title": "9.I Exercise 9.I",
+          "target": 281,
+          "start": 281
+        }
+      ]
+    },
+    {
+      "title": "10 · Differential Equations (Solutions)",
+      "target": 285,
+      "start": 285,
+      "sections": [
+        {
+          "title": "10.A Exercise 10.A",
+          "target": 285,
+          "start": 285
+        },
+        {
+          "title": "10.B Exercise 10.B",
+          "target": 287,
+          "start": 287
+        },
+        {
+          "title": "10.C Exercise 10.C",
+          "target": 297,
+          "start": 297
+        },
+        {
+          "title": "10.D Exercise 10.D",
+          "target": 300,
+          "start": 300
+        },
+        {
+          "title": "10.E Exercise 10.E",
+          "target": 306,
+          "start": 306
+        },
+        {
+          "title": "10.F Exercise 10.F",
+          "target": 319,
+          "start": 319
+        },
+        {
+          "title": "10.G Exercise 10.G",
+          "target": 324,
+          "start": 324
+        },
+        {
+          "title": "10.H Exercise 10.H",
+          "target": 329,
+          "start": 329
+        }
+      ]
+    },
+    {
+      "title": "11 · Networks and Graphs (Solutions)",
+      "target": 339,
+      "start": 339,
+      "sections": [
+        {
+          "title": "11.A Exercise 11.A",
+          "target": 339,
+          "start": 339
+        },
+        {
+          "title": "11.B Exercise 11.B",
+          "target": 343,
+          "start": 343
+        },
+        {
+          "title": "11.C Exercise 11.C",
+          "target": 345,
+          "start": 345
+        },
+        {
+          "title": "11.D Exercise 11.D",
+          "target": 348,
+          "start": 348
+        },
+        {
+          "title": "11.E Exercise 11.E",
+          "target": 353,
+          "start": 353
+        },
+        {
+          "title": "11.F Exercise 11.F",
+          "target": 356,
+          "start": 356
+        },
+        {
+          "title": "11.G Exercise 11.G",
+          "target": 360,
+          "start": 360
+        },
+        {
+          "title": "11.H Exercise 11.H",
+          "target": 365,
+          "start": 365
+        },
+        {
+          "title": "11.I Exercise 11.I",
+          "target": 369,
+          "start": 369
+        }
+      ]
+    },
+    {
+      "title": "12 · Optimal Paths (Solutions)",
+      "target": 376,
+      "start": 376,
+      "sections": [
+        {
+          "title": "12.A Exercise 12.A",
+          "target": 376,
+          "start": 376
+        },
+        {
+          "title": "12.B Exercise 12.B",
+          "target": 379,
+          "start": 379
+        },
+        {
+          "title": "12.C Exercise 12.C",
+          "target": 383,
+          "start": 383
+        },
+        {
+          "title": "12.D Exercise 12.D",
+          "target": 387,
+          "start": 387
+        },
+        {
+          "title": "12.E Exercise 12.E",
+          "target": 389,
+          "start": 389
+        },
+        {
+          "title": "12.F Exercise 12.F",
+          "target": 393,
+          "start": 393
+        },
+        {
+          "title": "12.G Exercise 12.G",
+          "target": 397,
+          "start": 397
+        },
+        {
+          "title": "12.H Exercise 12.H",
+          "target": 403,
+          "start": 403
+        },
+        {
+          "title": "12.I Exercise 12.I",
+          "target": 410,
+          "start": 410
+        },
+        {
+          "title": "12.J Exercise 12.J",
+          "target": 420,
+          "start": 420
+        }
+      ]
+    }
+  ],
+  "footerZone": true,
+  "classicUrl": "../fams/classic.html"
+}

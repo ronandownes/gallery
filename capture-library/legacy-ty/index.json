@@ -1,0 +1,467 @@
+{
+  "id": "legacy-ty",
+  "title": "Transition Year Maths",
+  "imageBase": "https://ronandownes.github.io/gallery/ty/webp/",
+  "pages": [
+    {
+      "file": "001.webp"
+    },
+    {
+      "file": "002.webp"
+    },
+    {
+      "file": "003.webp"
+    },
+    {
+      "file": "004.webp"
+    },
+    {
+      "file": "005.webp"
+    },
+    {
+      "file": "006.webp"
+    },
+    {
+      "file": "007.webp"
+    },
+    {
+      "file": "008.webp"
+    },
+    {
+      "file": "009.webp"
+    },
+    {
+      "file": "010.webp"
+    },
+    {
+      "file": "011.webp"
+    },
+    {
+      "file": "012.webp"
+    },
+    {
+      "file": "013.webp"
+    },
+    {
+      "file": "014.webp"
+    },
+    {
+      "file": "015.webp"
+    },
+    {
+      "file": "016.webp"
+    },
+    {
+      "file": "017.webp"
+    },
+    {
+      "file": "018.webp"
+    },
+    {
+      "file": "019.webp"
+    },
+    {
+      "file": "020.webp"
+    },
+    {
+      "file": "021.webp"
+    },
+    {
+      "file": "022.webp"
+    },
+    {
+      "file": "023.webp"
+    },
+    {
+      "file": "024.webp"
+    },
+    {
+      "file": "025.webp"
+    },
+    {
+      "file": "026.webp"
+    },
+    {
+      "file": "027.webp"
+    },
+    {
+      "file": "028.webp"
+    },
+    {
+      "file": "029.webp"
+    },
+    {
+      "file": "030.webp"
+    },
+    {
+      "file": "031.webp"
+    },
+    {
+      "file": "032.webp"
+    },
+    {
+      "file": "033.webp"
+    },
+    {
+      "file": "034.webp"
+    },
+    {
+      "file": "035.webp"
+    },
+    {
+      "file": "036.webp"
+    },
+    {
+      "file": "037.webp"
+    },
+    {
+      "file": "038.webp"
+    },
+    {
+      "file": "039.webp"
+    },
+    {
+      "file": "040.webp"
+    },
+    {
+      "file": "041.webp"
+    },
+    {
+      "file": "042.webp"
+    },
+    {
+      "file": "043.webp"
+    },
+    {
+      "file": "044.webp"
+    },
+    {
+      "file": "045.webp"
+    },
+    {
+      "file": "046.webp"
+    },
+    {
+      "file": "047.webp"
+    },
+    {
+      "file": "048.webp"
+    },
+    {
+      "file": "049.webp"
+    },
+    {
+      "file": "050.webp"
+    },
+    {
+      "file": "051.webp"
+    },
+    {
+      "file": "052.webp"
+    },
+    {
+      "file": "053.webp"
+    },
+    {
+      "file": "054.webp"
+    },
+    {
+      "file": "055.webp"
+    },
+    {
+      "file": "056.webp"
+    },
+    {
+      "file": "057.webp"
+    },
+    {
+      "file": "058.webp"
+    },
+    {
+      "file": "059.webp"
+    },
+    {
+      "file": "060.webp"
+    },
+    {
+      "file": "061.webp"
+    },
+    {
+      "file": "062.webp"
+    },
+    {
+      "file": "063.webp"
+    },
+    {
+      "file": "064.webp"
+    },
+    {
+      "file": "065.webp"
+    },
+    {
+      "file": "066.webp"
+    },
+    {
+      "file": "067.webp"
+    },
+    {
+      "file": "068.webp"
+    },
+    {
+      "file": "069.webp"
+    },
+    {
+      "file": "070.webp"
+    },
+    {
+      "file": "071.webp"
+    },
+    {
+      "file": "072.webp"
+    },
+    {
+      "file": "073.webp"
+    },
+    {
+      "file": "074.webp"
+    },
+    {
+      "file": "075.webp"
+    },
+    {
+      "file": "076.webp"
+    },
+    {
+      "file": "077.webp"
+    },
+    {
+      "file": "078.webp"
+    },
+    {
+      "file": "079.webp"
+    },
+    {
+      "file": "080.webp"
+    },
+    {
+      "file": "081.webp"
+    },
+    {
+      "file": "082.webp"
+    },
+    {
+      "file": "083.webp"
+    },
+    {
+      "file": "084.webp"
+    },
+    {
+      "file": "085.webp"
+    },
+    {
+      "file": "086.webp"
+    },
+    {
+      "file": "087.webp"
+    },
+    {
+      "file": "088.webp"
+    },
+    {
+      "file": "089.webp"
+    },
+    {
+      "file": "090.webp"
+    },
+    {
+      "file": "091.webp"
+    },
+    {
+      "file": "092.webp"
+    },
+    {
+      "file": "093.webp"
+    },
+    {
+      "file": "094.webp"
+    },
+    {
+      "file": "095.webp"
+    },
+    {
+      "file": "096.webp"
+    },
+    {
+      "file": "097.webp"
+    },
+    {
+      "file": "098.webp"
+    },
+    {
+      "file": "099.webp"
+    },
+    {
+      "file": "100.webp"
+    },
+    {
+      "file": "101.webp"
+    },
+    {
+      "file": "102.webp"
+    },
+    {
+      "file": "103.webp"
+    },
+    {
+      "file": "104.webp"
+    },
+    {
+      "file": "105.webp"
+    },
+    {
+      "file": "106.webp"
+    },
+    {
+      "file": "107.webp"
+    },
+    {
+      "file": "108.webp"
+    },
+    {
+      "file": "109.webp"
+    },
+    {
+      "file": "110.webp"
+    },
+    {
+      "file": "111.webp"
+    },
+    {
+      "file": "112.webp"
+    },
+    {
+      "file": "113.webp"
+    },
+    {
+      "file": "114.webp"
+    },
+    {
+      "file": "115.webp"
+    },
+    {
+      "file": "116.webp"
+    },
+    {
+      "file": "117.webp"
+    },
+    {
+      "file": "118.webp"
+    },
+    {
+      "file": "119.webp"
+    },
+    {
+      "file": "120.webp"
+    },
+    {
+      "file": "121.webp"
+    },
+    {
+      "file": "122.webp"
+    },
+    {
+      "file": "123.webp"
+    },
+    {
+      "file": "124.webp"
+    }
+  ],
+  "captureCount": 124,
+  "pageOffset": 6,
+  "legacy": true,
+  "contents": [
+    5
+  ],
+  "legacyToc": [
+    {
+      "title": "COVER · Cover & Title Pages",
+      "target": 1,
+      "start": 1,
+      "sections": []
+    },
+    {
+      "title": "TOC · Table of Contents",
+      "target": 5,
+      "start": 5,
+      "sections": []
+    },
+    {
+      "title": "INTRO · Introduction",
+      "target": 6,
+      "start": 6,
+      "sections": []
+    },
+    {
+      "title": "01 · Getting the Basics Right",
+      "target": 7,
+      "start": 7,
+      "sections": []
+    },
+    {
+      "title": "02 · Evaluating and Manipulating",
+      "target": 19,
+      "start": 19,
+      "sections": []
+    },
+    {
+      "title": "03 · Simultaneous Equations and Graphs",
+      "target": 31,
+      "start": 31,
+      "sections": []
+    },
+    {
+      "title": "04 · Quadratic Equations, Inequalities and Graphs",
+      "target": 46,
+      "start": 46,
+      "sections": []
+    },
+    {
+      "title": "05 · Co-ordinate Geometry: The Line",
+      "target": 59,
+      "start": 59,
+      "sections": []
+    },
+    {
+      "title": "06 · Co-ordinate Geometry: The Circle",
+      "target": 69,
+      "start": 69,
+      "sections": []
+    },
+    {
+      "title": "07 · Trigonometry",
+      "target": 80,
+      "start": 80,
+      "sections": []
+    },
+    {
+      "title": "08 · Indices",
+      "target": 98,
+      "start": 98,
+      "sections": []
+    },
+    {
+      "title": "09 · Probability",
+      "target": 112,
+      "start": 112,
+      "sections": []
+    },
+    {
+      "title": "ANSWERS · Answers",
+      "target": 119,
+      "start": 119,
+      "sections": []
+    }
+  ],
+  "footerZone": true,
+  "classicUrl": "../ty/classic.html"
+}

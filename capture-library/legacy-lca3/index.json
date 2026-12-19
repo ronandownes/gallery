@@ -1,0 +1,608 @@
+{
+  "id": "legacy-lca3",
+  "title": "LCA Maths 3",
+  "imageBase": "https://ronandownes.github.io/gallery/lca3/webp/",
+  "pages": [
+    {
+      "file": "001.webp"
+    },
+    {
+      "file": "002.webp"
+    },
+    {
+      "file": "003.webp"
+    },
+    {
+      "file": "004.webp"
+    },
+    {
+      "file": "005.webp"
+    },
+    {
+      "file": "006.webp"
+    },
+    {
+      "file": "007.webp"
+    },
+    {
+      "file": "008.webp"
+    },
+    {
+      "file": "009.webp"
+    },
+    {
+      "file": "010.webp"
+    },
+    {
+      "file": "011.webp"
+    },
+    {
+      "file": "012.webp"
+    },
+    {
+      "file": "013.webp"
+    },
+    {
+      "file": "014.webp"
+    },
+    {
+      "file": "015.webp"
+    },
+    {
+      "file": "016.webp"
+    },
+    {
+      "file": "017.webp"
+    },
+    {
+      "file": "018.webp"
+    },
+    {
+      "file": "019.webp"
+    },
+    {
+      "file": "020.webp"
+    },
+    {
+      "file": "021.webp"
+    },
+    {
+      "file": "022.webp"
+    },
+    {
+      "file": "023.webp"
+    },
+    {
+      "file": "024.webp"
+    },
+    {
+      "file": "025.webp"
+    },
+    {
+      "file": "026.webp"
+    },
+    {
+      "file": "027.webp"
+    },
+    {
+      "file": "028.webp"
+    },
+    {
+      "file": "029.webp"
+    },
+    {
+      "file": "030.webp"
+    },
+    {
+      "file": "031.webp"
+    },
+    {
+      "file": "032.webp"
+    },
+    {
+      "file": "033.webp"
+    },
+    {
+      "file": "034.webp"
+    },
+    {
+      "file": "035.webp"
+    },
+    {
+      "file": "036.webp"
+    },
+    {
+      "file": "037.webp"
+    },
+    {
+      "file": "038.webp"
+    },
+    {
+      "file": "039.webp"
+    },
+    {
+      "file": "040.webp"
+    },
+    {
+      "file": "041.webp"
+    },
+    {
+      "file": "042.webp"
+    },
+    {
+      "file": "043.webp"
+    },
+    {
+      "file": "044.webp"
+    },
+    {
+      "file": "045.webp"
+    },
+    {
+      "file": "046.webp"
+    },
+    {
+      "file": "047.webp"
+    },
+    {
+      "file": "048.webp"
+    },
+    {
+      "file": "049.webp"
+    },
+    {
+      "file": "050.webp"
+    },
+    {
+      "file": "051.webp"
+    },
+    {
+      "file": "052.webp"
+    },
+    {
+      "file": "053.webp"
+    },
+    {
+      "file": "054.webp"
+    },
+    {
+      "file": "055.webp"
+    },
+    {
+      "file": "056.webp"
+    },
+    {
+      "file": "057.webp"
+    },
+    {
+      "file": "058.webp"
+    },
+    {
+      "file": "059.webp"
+    },
+    {
+      "file": "060.webp"
+    },
+    {
+      "file": "061.webp"
+    },
+    {
+      "file": "062.webp"
+    },
+    {
+      "file": "063.webp"
+    },
+    {
+      "file": "064.webp"
+    },
+    {
+      "file": "065.webp"
+    },
+    {
+      "file": "066.webp"
+    },
+    {
+      "file": "067.webp"
+    },
+    {
+      "file": "068.webp"
+    },
+    {
+      "file": "069.webp"
+    },
+    {
+      "file": "070.webp"
+    },
+    {
+      "file": "071.webp"
+    },
+    {
+      "file": "072.webp"
+    },
+    {
+      "file": "073.webp"
+    },
+    {
+      "file": "074.webp"
+    },
+    {
+      "file": "075.webp"
+    },
+    {
+      "file": "076.webp"
+    },
+    {
+      "file": "077.webp"
+    },
+    {
+      "file": "078.webp"
+    },
+    {
+      "file": "079.webp"
+    },
+    {
+      "file": "080.webp"
+    },
+    {
+      "file": "081.webp"
+    },
+    {
+      "file": "082.webp"
+    },
+    {
+      "file": "083.webp"
+    },
+    {
+      "file": "084.webp"
+    },
+    {
+      "file": "085.webp"
+    },
+    {
+      "file": "086.webp"
+    },
+    {
+      "file": "087.webp"
+    },
+    {
+      "file": "088.webp"
+    },
+    {
+      "file": "089.webp"
+    },
+    {
+      "file": "090.webp"
+    },
+    {
+      "file": "091.webp"
+    },
+    {
+      "file": "092.webp"
+    },
+    {
+      "file": "093.webp"
+    },
+    {
+      "file": "094.webp"
+    },
+    {
+      "file": "095.webp"
+    },
+    {
+      "file": "096.webp"
+    },
+    {
+      "file": "097.webp"
+    },
+    {
+      "file": "098.webp"
+    },
+    {
+      "file": "099.webp"
+    },
+    {
+      "file": "100.webp"
+    },
+    {
+      "file": "101.webp"
+    },
+    {
+      "file": "102.webp"
+    },
+    {
+      "file": "103.webp"
+    },
+    {
+      "file": "104.webp"
+    },
+    {
+      "file": "105.webp"
+    },
+    {
+      "file": "106.webp"
+    },
+    {
+      "file": "107.webp"
+    },
+    {
+      "file": "108.webp"
+    },
+    {
+      "file": "109.webp"
+    },
+    {
+      "file": "110.webp"
+    },
+    {
+      "file": "111.webp"
+    },
+    {
+      "file": "112.webp"
+    },
+    {
+      "file": "113.webp"
+    },
+    {
+      "file": "114.webp"
+    },
+    {
+      "file": "115.webp"
+    },
+    {
+      "file": "116.webp"
+    },
+    {
+      "file": "117.webp"
+    },
+    {
+      "file": "118.webp"
+    },
+    {
+      "file": "119.webp"
+    },
+    {
+      "file": "120.webp"
+    },
+    {
+      "file": "121.webp"
+    },
+    {
+      "file": "122.webp"
+    },
+    {
+      "file": "123.webp"
+    },
+    {
+      "file": "124.webp"
+    },
+    {
+      "file": "125.webp"
+    },
+    {
+      "file": "126.webp"
+    },
+    {
+      "file": "127.webp"
+    },
+    {
+      "file": "128.webp"
+    },
+    {
+      "file": "129.webp"
+    },
+    {
+      "file": "130.webp"
+    },
+    {
+      "file": "131.webp"
+    },
+    {
+      "file": "132.webp"
+    },
+    {
+      "file": "133.webp"
+    },
+    {
+      "file": "134.webp"
+    },
+    {
+      "file": "135.webp"
+    },
+    {
+      "file": "136.webp"
+    },
+    {
+      "file": "137.webp"
+    },
+    {
+      "file": "138.webp"
+    },
+    {
+      "file": "139.webp"
+    },
+    {
+      "file": "140.webp"
+    },
+    {
+      "file": "141.webp"
+    },
+    {
+      "file": "142.webp"
+    }
+  ],
+  "captureCount": 142,
+  "pageOffset": 0,
+  "legacy": true,
+  "contents": [],
+  "legacyToc": [
+    {
+      "title": "COVER · Cover & Front Matter",
+      "target": 1,
+      "start": 1,
+      "sections": []
+    },
+    {
+      "title": "01 · Personal Finance",
+      "target": 4,
+      "start": 4,
+      "sections": [
+        {
+          "title": "1.1 To investigate the cost of borrowing",
+          "target": 4,
+          "start": 4
+        },
+        {
+          "title": "1.2 To fund a car purchase - part 1",
+          "target": 9,
+          "start": 9
+        },
+        {
+          "title": "1.3 To fund a car purchase - part 2",
+          "target": 14,
+          "start": 14
+        },
+        {
+          "title": "1.4 To look at other financing options",
+          "target": 19,
+          "start": 19
+        },
+        {
+          "title": "1.5 To examine credit cards and debit cards",
+          "target": 24,
+          "start": 24
+        },
+        {
+          "title": "1.6 To look at personal budgets",
+          "target": 29,
+          "start": 29
+        },
+        {
+          "title": "1.7 To analyse personal expenditure",
+          "target": 34,
+          "start": 34
+        },
+        {
+          "title": "1.8 To find student accommodation",
+          "target": 38,
+          "start": 38
+        },
+        {
+          "title": "1.9 To find an affordable student house share",
+          "target": 43,
+          "start": 43
+        },
+        {
+          "title": "1.10 To investigate purpose-built student accommodation",
+          "target": 48,
+          "start": 48
+        },
+        {
+          "title": "1.11 To consider whether to buy a new or second hand car",
+          "target": 53,
+          "start": 53
+        },
+        {
+          "title": "1.12 To estimate the annual cost of running a car",
+          "target": 57,
+          "start": 57
+        },
+        {
+          "title": "1.13 To investigate buying a mobile phone",
+          "target": 62,
+          "start": 62
+        }
+      ]
+    },
+    {
+      "title": "02 · Healthy Life Choices",
+      "target": 72,
+      "start": 72,
+      "sections": [
+        {
+          "title": "2.1 To measure fitness levels",
+          "target": 72,
+          "start": 72
+        },
+        {
+          "title": "2.2 To investigate the glycaemic index and sugar levels",
+          "target": 77,
+          "start": 77
+        },
+        {
+          "title": "2.3 To investigate guidelines for healthy eating",
+          "target": 82,
+          "start": 82
+        },
+        {
+          "title": "2.4 To analyse data from health and fitness apps",
+          "target": 87,
+          "start": 87
+        },
+        {
+          "title": "2.5 To examine food labelling",
+          "target": 92,
+          "start": 92
+        },
+        {
+          "title": "2.6 To investigate numbers on food packaging",
+          "target": 97,
+          "start": 97
+        },
+        {
+          "title": "2.7 To explore health recommendations for sleep",
+          "target": 102,
+          "start": 102
+        },
+        {
+          "title": "2.8 To understand blood pressure and how it is measured",
+          "target": 107,
+          "start": 107
+        },
+        {
+          "title": "2.9 To design a training programme for a 10km run",
+          "target": 112,
+          "start": 112
+        },
+        {
+          "title": "2.10 To convert your classroom into a fitness room",
+          "target": 117,
+          "start": 117
+        },
+        {
+          "title": "2.11 To explore the use of numbers in cooking",
+          "target": 121,
+          "start": 121
+        },
+        {
+          "title": "2.12 To compare fast food with home-cooked meals",
+          "target": 126,
+          "start": 126
+        },
+        {
+          "title": "2.13 To carry out a survey on healthy lifestyle choices",
+          "target": 131,
+          "start": 131
+        },
+        {
+          "title": "2.14 Student-designed case study",
+          "target": 136,
+          "start": 136
+        }
+      ]
+    },
+    {
+      "title": "03 · Module 3 Key Assignment",
+      "target": 141,
+      "start": 141,
+      "sections": [
+        {
+          "title": "3.1 Sign-off sheet",
+          "target": 141,
+          "start": 141
+        }
+      ]
+    }
+  ],
+  "footerZone": true,
+  "classicUrl": "../lca3/classic.html"
+}

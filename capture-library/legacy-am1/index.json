@@ -1,0 +1,3296 @@
+{
+  "id": "legacy-am1",
+  "title": "Active Maths 1",
+  "imageBase": "https://ronandownes.github.io/gallery/am1/webp/",
+  "pages": [
+    {
+      "file": "001.webp"
+    },
+    {
+      "file": "002.webp"
+    },
+    {
+      "file": "003.webp"
+    },
+    {
+      "file": "004.webp"
+    },
+    {
+      "file": "005.webp"
+    },
+    {
+      "file": "006.webp"
+    },
+    {
+      "file": "007.webp"
+    },
+    {
+      "file": "008.webp"
+    },
+    {
+      "file": "009.webp"
+    },
+    {
+      "file": "010.webp"
+    },
+    {
+      "file": "011.webp"
+    },
+    {
+      "file": "012.webp"
+    },
+    {
+      "file": "013.webp"
+    },
+    {
+      "file": "014.webp"
+    },
+    {
+      "file": "015.webp"
+    },
+    {
+      "file": "016.webp"
+    },
+    {
+      "file": "017.webp"
+    },
+    {
+      "file": "018.webp"
+    },
+    {
+      "file": "019.webp"
+    },
+    {
+      "file": "020.webp"
+    },
+    {
+      "file": "021.webp"
+    },
+    {
+      "file": "022.webp"
+    },
+    {
+      "file": "023.webp"
+    },
+    {
+      "file": "024.webp"
+    },
+    {
+      "file": "025.webp"
+    },
+    {
+      "file": "026.webp"
+    },
+    {
+      "file": "027.webp"
+    },
+    {
+      "file": "028.webp"
+    },
+    {
+      "file": "029.webp"
+    },
+    {
+      "file": "030.webp"
+    },
+    {
+      "file": "031.webp"
+    },
+    {
+      "file": "032.webp"
+    },
+    {
+      "file": "033.webp"
+    },
+    {
+      "file": "034.webp"
+    },
+    {
+      "file": "035.webp"
+    },
+    {
+      "file": "036.webp"
+    },
+    {
+      "file": "037.webp"
+    },
+    {
+      "file": "038.webp"
+    },
+    {
+      "file": "039.webp"
+    },
+    {
+      "file": "040.webp"
+    },
+    {
+      "file": "041.webp"
+    },
+    {
+      "file": "042.webp"
+    },
+    {
+      "file": "043.webp"
+    },
+    {
+      "file": "044.webp"
+    },
+    {
+      "file": "045.webp"
+    },
+    {
+      "file": "046.webp"
+    },
+    {
+      "file": "047.webp"
+    },
+    {
+      "file": "048.webp"
+    },
+    {
+      "file": "049.webp"
+    },
+    {
+      "file": "050.webp"
+    },
+    {
+      "file": "051.webp"
+    },
+    {
+      "file": "052.webp"
+    },
+    {
+      "file": "053.webp"
+    },
+    {
+      "file": "054.webp"
+    },
+    {
+      "file": "055.webp"
+    },
+    {
+      "file": "056.webp"
+    },
+    {
+      "file": "057.webp"
+    },
+    {
+      "file": "058.webp"
+    },
+    {
+      "file": "059.webp"
+    },
+    {
+      "file": "060.webp"
+    },
+    {
+      "file": "061.webp"
+    },
+    {
+      "file": "062.webp"
+    },
+    {
+      "file": "063.webp"
+    },
+    {
+      "file": "064.webp"
+    },
+    {
+      "file": "065.webp"
+    },
+    {
+      "file": "066.webp"
+    },
+    {
+      "file": "067.webp"
+    },
+    {
+      "file": "068.webp"
+    },
+    {
+      "file": "069.webp"
+    },
+    {
+      "file": "070.webp"
+    },
+    {
+      "file": "071.webp"
+    },
+    {
+      "file": "072.webp"
+    },
+    {
+      "file": "073.webp"
+    },
+    {
+      "file": "074.webp"
+    },
+    {
+      "file": "075.webp"
+    },
+    {
+      "file": "076.webp"
+    },
+    {
+      "file": "077.webp"
+    },
+    {
+      "file": "078.webp"
+    },
+    {
+      "file": "079.webp"
+    },
+    {
+      "file": "080.webp"
+    },
+    {
+      "file": "081.webp"
+    },
+    {
+      "file": "082.webp"
+    },
+    {
+      "file": "083.webp"
+    },
+    {
+      "file": "084.webp"
+    },
+    {
+      "file": "085.webp"
+    },
+    {
+      "file": "086.webp"
+    },
+    {
+      "file": "087.webp"
+    },
+    {
+      "file": "088.webp"
+    },
+    {
+      "file": "089.webp"
+    },
+    {
+      "file": "090.webp"
+    },
+    {
+      "file": "091.webp"
+    },
+    {
+      "file": "092.webp"
+    },
+    {
+      "file": "093.webp"
+    },
+    {
+      "file": "094.webp"
+    },
+    {
+      "file": "095.webp"
+    },
+    {
+      "file": "096.webp"
+    },
+    {
+      "file": "097.webp"
+    },
+    {
+      "file": "098.webp"
+    },
+    {
+      "file": "099.webp"
+    },
+    {
+      "file": "100.webp"
+    },
+    {
+      "file": "101.webp"
+    },
+    {
+      "file": "102.webp"
+    },
+    {
+      "file": "103.webp"
+    },
+    {
+      "file": "104.webp"
+    },
+    {
+      "file": "105.webp"
+    },
+    {
+      "file": "106.webp"
+    },
+    {
+      "file": "107.webp"
+    },
+    {
+      "file": "108.webp"
+    },
+    {
+      "file": "109.webp"
+    },
+    {
+      "file": "110.webp"
+    },
+    {
+      "file": "111.webp"
+    },
+    {
+      "file": "112.webp"
+    },
+    {
+      "file": "113.webp"
+    },
+    {
+      "file": "114.webp"
+    },
+    {
+      "file": "115.webp"
+    },
+    {
+      "file": "116.webp"
+    },
+    {
+      "file": "117.webp"
+    },
+    {
+      "file": "118.webp"
+    },
+    {
+      "file": "119.webp"
+    },
+    {
+      "file": "120.webp"
+    },
+    {
+      "file": "121.webp"
+    },
+    {
+      "file": "122.webp"
+    },
+    {
+      "file": "123.webp"
+    },
+    {
+      "file": "124.webp"
+    },
+    {
+      "file": "125.webp"
+    },
+    {
+      "file": "126.webp"
+    },
+    {
+      "file": "127.webp"
+    },
+    {
+      "file": "128.webp"
+    },
+    {
+      "file": "129.webp"
+    },
+    {
+      "file": "130.webp"
+    },
+    {
+      "file": "131.webp"
+    },
+    {
+      "file": "132.webp"
+    },
+    {
+      "file": "133.webp"
+    },
+    {
+      "file": "134.webp"
+    },
+    {
+      "file": "135.webp"
+    },
+    {
+      "file": "136.webp"
+    },
+    {
+      "file": "137.webp"
+    },
+    {
+      "file": "138.webp"
+    },
+    {
+      "file": "139.webp"
+    },
+    {
+      "file": "140.webp"
+    },
+    {
+      "file": "141.webp"
+    },
+    {
+      "file": "142.webp"
+    },
+    {
+      "file": "143.webp"
+    },
+    {
+      "file": "144.webp"
+    },
+    {
+      "file": "145.webp"
+    },
+    {
+      "file": "146.webp"
+    },
+    {
+      "file": "147.webp"
+    },
+    {
+      "file": "148.webp"
+    },
+    {
+      "file": "149.webp"
+    },
+    {
+      "file": "150.webp"
+    },
+    {
+      "file": "151.webp"
+    },
+    {
+      "file": "152.webp"
+    },
+    {
+      "file": "153.webp"
+    },
+    {
+      "file": "154.webp"
+    },
+    {
+      "file": "155.webp"
+    },
+    {
+      "file": "156.webp"
+    },
+    {
+      "file": "157.webp"
+    },
+    {
+      "file": "158.webp"
+    },
+    {
+      "file": "159.webp"
+    },
+    {
+      "file": "160.webp"
+    },
+    {
+      "file": "161.webp"
+    },
+    {
+      "file": "162.webp"
+    },
+    {
+      "file": "163.webp"
+    },
+    {
+      "file": "164.webp"
+    },
+    {
+      "file": "165.webp"
+    },
+    {
+      "file": "166.webp"
+    },
+    {
+      "file": "167.webp"
+    },
+    {
+      "file": "168.webp"
+    },
+    {
+      "file": "169.webp"
+    },
+    {
+      "file": "170.webp"
+    },
+    {
+      "file": "171.webp"
+    },
+    {
+      "file": "172.webp"
+    },
+    {
+      "file": "173.webp"
+    },
+    {
+      "file": "174.webp"
+    },
+    {
+      "file": "175.webp"
+    },
+    {
+      "file": "176.webp"
+    },
+    {
+      "file": "177.webp"
+    },
+    {
+      "file": "178.webp"
+    },
+    {
+      "file": "179.webp"
+    },
+    {
+      "file": "180.webp"
+    },
+    {
+      "file": "181.webp"
+    },
+    {
+      "file": "182.webp"
+    },
+    {
+      "file": "183.webp"
+    },
+    {
+      "file": "184.webp"
+    },
+    {
+      "file": "185.webp"
+    },
+    {
+      "file": "186.webp"
+    },
+    {
+      "file": "187.webp"
+    },
+    {
+      "file": "188.webp"
+    },
+    {
+      "file": "189.webp"
+    },
+    {
+      "file": "190.webp"
+    },
+    {
+      "file": "191.webp"
+    },
+    {
+      "file": "192.webp"
+    },
+    {
+      "file": "193.webp"
+    },
+    {
+      "file": "194.webp"
+    },
+    {
+      "file": "195.webp"
+    },
+    {
+      "file": "196.webp"
+    },
+    {
+      "file": "197.webp"
+    },
+    {
+      "file": "198.webp"
+    },
+    {
+      "file": "199.webp"
+    },
+    {
+      "file": "200.webp"
+    },
+    {
+      "file": "201.webp"
+    },
+    {
+      "file": "202.webp"
+    },
+    {
+      "file": "203.webp"
+    },
+    {
+      "file": "204.webp"
+    },
+    {
+      "file": "205.webp"
+    },
+    {
+      "file": "206.webp"
+    },
+    {
+      "file": "207.webp"
+    },
+    {
+      "file": "208.webp"
+    },
+    {
+      "file": "209.webp"
+    },
+    {
+      "file": "210.webp"
+    },
+    {
+      "file": "211.webp"
+    },
+    {
+      "file": "212.webp"
+    },
+    {
+      "file": "213.webp"
+    },
+    {
+      "file": "214.webp"
+    },
+    {
+      "file": "215.webp"
+    },
+    {
+      "file": "216.webp"
+    },
+    {
+      "file": "217.webp"
+    },
+    {
+      "file": "218.webp"
+    },
+    {
+      "file": "219.webp"
+    },
+    {
+      "file": "220.webp"
+    },
+    {
+      "file": "221.webp"
+    },
+    {
+      "file": "222.webp"
+    },
+    {
+      "file": "223.webp"
+    },
+    {
+      "file": "224.webp"
+    },
+    {
+      "file": "225.webp"
+    },
+    {
+      "file": "226.webp"
+    },
+    {
+      "file": "227.webp"
+    },
+    {
+      "file": "228.webp"
+    },
+    {
+      "file": "229.webp"
+    },
+    {
+      "file": "230.webp"
+    },
+    {
+      "file": "231.webp"
+    },
+    {
+      "file": "232.webp"
+    },
+    {
+      "file": "233.webp"
+    },
+    {
+      "file": "234.webp"
+    },
+    {
+      "file": "235.webp"
+    },
+    {
+      "file": "236.webp"
+    },
+    {
+      "file": "237.webp"
+    },
+    {
+      "file": "238.webp"
+    },
+    {
+      "file": "239.webp"
+    },
+    {
+      "file": "240.webp"
+    },
+    {
+      "file": "241.webp"
+    },
+    {
+      "file": "242.webp"
+    },
+    {
+      "file": "243.webp"
+    },
+    {
+      "file": "244.webp"
+    },
+    {
+      "file": "245.webp"
+    },
+    {
+      "file": "246.webp"
+    },
+    {
+      "file": "247.webp"
+    },
+    {
+      "file": "248.webp"
+    },
+    {
+      "file": "249.webp"
+    },
+    {
+      "file": "250.webp"
+    },
+    {
+      "file": "251.webp"
+    },
+    {
+      "file": "252.webp"
+    },
+    {
+      "file": "253.webp"
+    },
+    {
+      "file": "254.webp"
+    },
+    {
+      "file": "255.webp"
+    },
+    {
+      "file": "256.webp"
+    },
+    {
+      "file": "257.webp"
+    },
+    {
+      "file": "258.webp"
+    },
+    {
+      "file": "259.webp"
+    },
+    {
+      "file": "260.webp"
+    },
+    {
+      "file": "261.webp"
+    },
+    {
+      "file": "262.webp"
+    },
+    {
+      "file": "263.webp"
+    },
+    {
+      "file": "264.webp"
+    },
+    {
+      "file": "265.webp"
+    },
+    {
+      "file": "266.webp"
+    },
+    {
+      "file": "267.webp"
+    },
+    {
+      "file": "268.webp"
+    },
+    {
+      "file": "269.webp"
+    },
+    {
+      "file": "270.webp"
+    },
+    {
+      "file": "271.webp"
+    },
+    {
+      "file": "272.webp"
+    },
+    {
+      "file": "273.webp"
+    },
+    {
+      "file": "274.webp"
+    },
+    {
+      "file": "275.webp"
+    },
+    {
+      "file": "276.webp"
+    },
+    {
+      "file": "277.webp"
+    },
+    {
+      "file": "278.webp"
+    },
+    {
+      "file": "279.webp"
+    },
+    {
+      "file": "280.webp"
+    },
+    {
+      "file": "281.webp"
+    },
+    {
+      "file": "282.webp"
+    },
+    {
+      "file": "283.webp"
+    },
+    {
+      "file": "284.webp"
+    },
+    {
+      "file": "285.webp"
+    },
+    {
+      "file": "286.webp"
+    },
+    {
+      "file": "287.webp"
+    },
+    {
+      "file": "288.webp"
+    },
+    {
+      "file": "289.webp"
+    },
+    {
+      "file": "290.webp"
+    },
+    {
+      "file": "291.webp"
+    },
+    {
+      "file": "292.webp"
+    },
+    {
+      "file": "293.webp"
+    },
+    {
+      "file": "294.webp"
+    },
+    {
+      "file": "295.webp"
+    },
+    {
+      "file": "296.webp"
+    },
+    {
+      "file": "297.webp"
+    },
+    {
+      "file": "298.webp"
+    },
+    {
+      "file": "299.webp"
+    },
+    {
+      "file": "300.webp"
+    },
+    {
+      "file": "301.webp"
+    },
+    {
+      "file": "302.webp"
+    },
+    {
+      "file": "303.webp"
+    },
+    {
+      "file": "304.webp"
+    },
+    {
+      "file": "305.webp"
+    },
+    {
+      "file": "306.webp"
+    },
+    {
+      "file": "307.webp"
+    },
+    {
+      "file": "308.webp"
+    },
+    {
+      "file": "309.webp"
+    },
+    {
+      "file": "310.webp"
+    },
+    {
+      "file": "311.webp"
+    },
+    {
+      "file": "312.webp"
+    },
+    {
+      "file": "313.webp"
+    },
+    {
+      "file": "314.webp"
+    },
+    {
+      "file": "315.webp"
+    },
+    {
+      "file": "316.webp"
+    },
+    {
+      "file": "317.webp"
+    },
+    {
+      "file": "318.webp"
+    },
+    {
+      "file": "319.webp"
+    },
+    {
+      "file": "320.webp"
+    },
+    {
+      "file": "321.webp"
+    },
+    {
+      "file": "322.webp"
+    },
+    {
+      "file": "323.webp"
+    },
+    {
+      "file": "324.webp"
+    },
+    {
+      "file": "325.webp"
+    },
+    {
+      "file": "326.webp"
+    },
+    {
+      "file": "327.webp"
+    },
+    {
+      "file": "328.webp"
+    },
+    {
+      "file": "329.webp"
+    },
+    {
+      "file": "330.webp"
+    },
+    {
+      "file": "331.webp"
+    },
+    {
+      "file": "332.webp"
+    },
+    {
+      "file": "333.webp"
+    },
+    {
+      "file": "334.webp"
+    },
+    {
+      "file": "335.webp"
+    },
+    {
+      "file": "336.webp"
+    },
+    {
+      "file": "337.webp"
+    },
+    {
+      "file": "338.webp"
+    },
+    {
+      "file": "339.webp"
+    },
+    {
+      "file": "340.webp"
+    },
+    {
+      "file": "341.webp"
+    },
+    {
+      "file": "342.webp"
+    },
+    {
+      "file": "343.webp"
+    },
+    {
+      "file": "344.webp"
+    },
+    {
+      "file": "345.webp"
+    },
+    {
+      "file": "346.webp"
+    },
+    {
+      "file": "347.webp"
+    },
+    {
+      "file": "348.webp"
+    },
+    {
+      "file": "349.webp"
+    },
+    {
+      "file": "350.webp"
+    },
+    {
+      "file": "351.webp"
+    },
+    {
+      "file": "352.webp"
+    },
+    {
+      "file": "353.webp"
+    },
+    {
+      "file": "354.webp"
+    },
+    {
+      "file": "355.webp"
+    },
+    {
+      "file": "356.webp"
+    },
+    {
+      "file": "357.webp"
+    },
+    {
+      "file": "358.webp"
+    },
+    {
+      "file": "359.webp"
+    },
+    {
+      "file": "360.webp"
+    },
+    {
+      "file": "361.webp"
+    },
+    {
+      "file": "362.webp"
+    },
+    {
+      "file": "363.webp"
+    },
+    {
+      "file": "364.webp"
+    },
+    {
+      "file": "365.webp"
+    },
+    {
+      "file": "366.webp"
+    },
+    {
+      "file": "367.webp"
+    },
+    {
+      "file": "368.webp"
+    },
+    {
+      "file": "369.webp"
+    },
+    {
+      "file": "370.webp"
+    },
+    {
+      "file": "371.webp"
+    },
+    {
+      "file": "372.webp"
+    },
+    {
+      "file": "373.webp"
+    },
+    {
+      "file": "374.webp"
+    },
+    {
+      "file": "375.webp"
+    },
+    {
+      "file": "376.webp"
+    },
+    {
+      "file": "377.webp"
+    },
+    {
+      "file": "378.webp"
+    },
+    {
+      "file": "379.webp"
+    },
+    {
+      "file": "380.webp"
+    },
+    {
+      "file": "381.webp"
+    },
+    {
+      "file": "382.webp"
+    },
+    {
+      "file": "383.webp"
+    },
+    {
+      "file": "384.webp"
+    },
+    {
+      "file": "385.webp"
+    },
+    {
+      "file": "386.webp"
+    },
+    {
+      "file": "387.webp"
+    },
+    {
+      "file": "388.webp"
+    },
+    {
+      "file": "389.webp"
+    },
+    {
+      "file": "390.webp"
+    },
+    {
+      "file": "391.webp"
+    },
+    {
+      "file": "392.webp"
+    },
+    {
+      "file": "393.webp"
+    },
+    {
+      "file": "394.webp"
+    },
+    {
+      "file": "395.webp"
+    },
+    {
+      "file": "396.webp"
+    },
+    {
+      "file": "397.webp"
+    },
+    {
+      "file": "398.webp"
+    },
+    {
+      "file": "399.webp"
+    },
+    {
+      "file": "400.webp"
+    },
+    {
+      "file": "401.webp"
+    },
+    {
+      "file": "402.webp"
+    },
+    {
+      "file": "403.webp"
+    },
+    {
+      "file": "404.webp"
+    },
+    {
+      "file": "405.webp"
+    },
+    {
+      "file": "406.webp"
+    },
+    {
+      "file": "407.webp"
+    },
+    {
+      "file": "408.webp"
+    },
+    {
+      "file": "409.webp"
+    },
+    {
+      "file": "410.webp"
+    },
+    {
+      "file": "411.webp"
+    },
+    {
+      "file": "412.webp"
+    },
+    {
+      "file": "413.webp"
+    },
+    {
+      "file": "414.webp"
+    },
+    {
+      "file": "415.webp"
+    },
+    {
+      "file": "416.webp"
+    },
+    {
+      "file": "417.webp"
+    },
+    {
+      "file": "418.webp"
+    },
+    {
+      "file": "419.webp"
+    },
+    {
+      "file": "420.webp"
+    },
+    {
+      "file": "421.webp"
+    },
+    {
+      "file": "422.webp"
+    },
+    {
+      "file": "423.webp"
+    },
+    {
+      "file": "424.webp"
+    },
+    {
+      "file": "425.webp"
+    },
+    {
+      "file": "426.webp"
+    },
+    {
+      "file": "427.webp"
+    },
+    {
+      "file": "428.webp"
+    },
+    {
+      "file": "429.webp"
+    },
+    {
+      "file": "430.webp"
+    },
+    {
+      "file": "431.webp"
+    },
+    {
+      "file": "432.webp"
+    },
+    {
+      "file": "433.webp"
+    },
+    {
+      "file": "434.webp"
+    },
+    {
+      "file": "435.webp"
+    },
+    {
+      "file": "436.webp"
+    },
+    {
+      "file": "437.webp"
+    },
+    {
+      "file": "438.webp"
+    },
+    {
+      "file": "439.webp"
+    },
+    {
+      "file": "440.webp"
+    },
+    {
+      "file": "441.webp"
+    },
+    {
+      "file": "442.webp"
+    },
+    {
+      "file": "443.webp"
+    },
+    {
+      "file": "444.webp"
+    },
+    {
+      "file": "445.webp"
+    },
+    {
+      "file": "446.webp"
+    },
+    {
+      "file": "447.webp"
+    },
+    {
+      "file": "448.webp"
+    },
+    {
+      "file": "449.webp"
+    },
+    {
+      "file": "450.webp"
+    },
+    {
+      "file": "451.webp"
+    },
+    {
+      "file": "452.webp"
+    },
+    {
+      "file": "453.webp"
+    },
+    {
+      "file": "454.webp"
+    },
+    {
+      "file": "455.webp"
+    },
+    {
+      "file": "456.webp"
+    },
+    {
+      "file": "457.webp"
+    },
+    {
+      "file": "458.webp"
+    },
+    {
+      "file": "459.webp"
+    },
+    {
+      "file": "460.webp"
+    },
+    {
+      "file": "461.webp"
+    },
+    {
+      "file": "462.webp"
+    },
+    {
+      "file": "463.webp"
+    },
+    {
+      "file": "464.webp"
+    },
+    {
+      "file": "465.webp"
+    },
+    {
+      "file": "466.webp"
+    },
+    {
+      "file": "467.webp"
+    },
+    {
+      "file": "468.webp"
+    },
+    {
+      "file": "469.webp"
+    },
+    {
+      "file": "470.webp"
+    },
+    {
+      "file": "471.webp"
+    },
+    {
+      "file": "472.webp"
+    },
+    {
+      "file": "473.webp"
+    },
+    {
+      "file": "474.webp"
+    },
+    {
+      "file": "475.webp"
+    },
+    {
+      "file": "476.webp"
+    },
+    {
+      "file": "477.webp"
+    },
+    {
+      "file": "478.webp"
+    },
+    {
+      "file": "479.webp"
+    },
+    {
+      "file": "480.webp"
+    },
+    {
+      "file": "481.webp"
+    },
+    {
+      "file": "482.webp"
+    },
+    {
+      "file": "483.webp"
+    },
+    {
+      "file": "484.webp"
+    },
+    {
+      "file": "485.webp"
+    },
+    {
+      "file": "486.webp"
+    },
+    {
+      "file": "487.webp"
+    },
+    {
+      "file": "488.webp"
+    },
+    {
+      "file": "489.webp"
+    },
+    {
+      "file": "490.webp"
+    },
+    {
+      "file": "491.webp"
+    },
+    {
+      "file": "492.webp"
+    },
+    {
+      "file": "493.webp"
+    },
+    {
+      "file": "494.webp"
+    },
+    {
+      "file": "495.webp"
+    },
+    {
+      "file": "496.webp"
+    },
+    {
+      "file": "497.webp"
+    },
+    {
+      "file": "498.webp"
+    },
+    {
+      "file": "499.webp"
+    },
+    {
+      "file": "500.webp"
+    },
+    {
+      "file": "501.webp"
+    },
+    {
+      "file": "502.webp"
+    },
+    {
+      "file": "503.webp"
+    },
+    {
+      "file": "504.webp"
+    },
+    {
+      "file": "505.webp"
+    },
+    {
+      "file": "506.webp"
+    },
+    {
+      "file": "507.webp"
+    },
+    {
+      "file": "508.webp"
+    },
+    {
+      "file": "509.webp"
+    },
+    {
+      "file": "510.webp"
+    },
+    {
+      "file": "511.webp"
+    },
+    {
+      "file": "512.webp"
+    },
+    {
+      "file": "513.webp"
+    },
+    {
+      "file": "514.webp"
+    },
+    {
+      "file": "515.webp"
+    },
+    {
+      "file": "516.webp"
+    },
+    {
+      "file": "517.webp"
+    },
+    {
+      "file": "518.webp"
+    },
+    {
+      "file": "519.webp"
+    },
+    {
+      "file": "520.webp"
+    },
+    {
+      "file": "521.webp"
+    },
+    {
+      "file": "522.webp"
+    },
+    {
+      "file": "523.webp"
+    },
+    {
+      "file": "524.webp"
+    },
+    {
+      "file": "525.webp"
+    },
+    {
+      "file": "526.webp"
+    },
+    {
+      "file": "527.webp"
+    },
+    {
+      "file": "528.webp"
+    },
+    {
+      "file": "529.webp"
+    },
+    {
+      "file": "530.webp"
+    },
+    {
+      "file": "531.webp"
+    },
+    {
+      "file": "532.webp"
+    },
+    {
+      "file": "533.webp"
+    },
+    {
+      "file": "534.webp"
+    },
+    {
+      "file": "535.webp"
+    },
+    {
+      "file": "536.webp"
+    },
+    {
+      "file": "537.webp"
+    },
+    {
+      "file": "538.webp"
+    },
+    {
+      "file": "539.webp"
+    },
+    {
+      "file": "540.webp"
+    },
+    {
+      "file": "541.webp"
+    },
+    {
+      "file": "542.webp"
+    },
+    {
+      "file": "543.webp"
+    },
+    {
+      "file": "544.webp"
+    },
+    {
+      "file": "545.webp"
+    },
+    {
+      "file": "546.webp"
+    },
+    {
+      "file": "547.webp"
+    },
+    {
+      "file": "548.webp"
+    },
+    {
+      "file": "549.webp"
+    },
+    {
+      "file": "550.webp"
+    },
+    {
+      "file": "551.webp"
+    },
+    {
+      "file": "552.webp"
+    },
+    {
+      "file": "553.webp"
+    },
+    {
+      "file": "554.webp"
+    },
+    {
+      "file": "555.webp"
+    },
+    {
+      "file": "556.webp"
+    },
+    {
+      "file": "557.webp"
+    },
+    {
+      "file": "558.webp"
+    },
+    {
+      "file": "559.webp"
+    },
+    {
+      "file": "560.webp"
+    },
+    {
+      "file": "561.webp"
+    },
+    {
+      "file": "562.webp"
+    },
+    {
+      "file": "563.webp"
+    },
+    {
+      "file": "564.webp"
+    },
+    {
+      "file": "565.webp"
+    },
+    {
+      "file": "566.webp"
+    },
+    {
+      "file": "567.webp"
+    },
+    {
+      "file": "568.webp"
+    },
+    {
+      "file": "569.webp"
+    },
+    {
+      "file": "570.webp"
+    },
+    {
+      "file": "571.webp"
+    },
+    {
+      "file": "572.webp"
+    },
+    {
+      "file": "573.webp"
+    },
+    {
+      "file": "574.webp"
+    },
+    {
+      "file": "575.webp"
+    },
+    {
+      "file": "576.webp"
+    },
+    {
+      "file": "577.webp"
+    },
+    {
+      "file": "578.webp"
+    },
+    {
+      "file": "579.webp"
+    },
+    {
+      "file": "580.webp"
+    },
+    {
+      "file": "581.webp"
+    },
+    {
+      "file": "582.webp"
+    },
+    {
+      "file": "583.webp"
+    },
+    {
+      "file": "584.webp"
+    },
+    {
+      "file": "585.webp"
+    },
+    {
+      "file": "586.webp"
+    },
+    {
+      "file": "587.webp"
+    },
+    {
+      "file": "588.webp"
+    },
+    {
+      "file": "589.webp"
+    },
+    {
+      "file": "590.webp"
+    },
+    {
+      "file": "591.webp"
+    },
+    {
+      "file": "592.webp"
+    },
+    {
+      "file": "593.webp"
+    },
+    {
+      "file": "594.webp"
+    },
+    {
+      "file": "595.webp"
+    },
+    {
+      "file": "596.webp"
+    },
+    {
+      "file": "597.webp"
+    },
+    {
+      "file": "598.webp"
+    },
+    {
+      "file": "599.webp"
+    },
+    {
+      "file": "600.webp"
+    },
+    {
+      "file": "601.webp"
+    },
+    {
+      "file": "602.webp"
+    },
+    {
+      "file": "603.webp"
+    },
+    {
+      "file": "604.webp"
+    },
+    {
+      "file": "605.webp"
+    },
+    {
+      "file": "606.webp"
+    },
+    {
+      "file": "607.webp"
+    },
+    {
+      "file": "608.webp"
+    },
+    {
+      "file": "609.webp"
+    },
+    {
+      "file": "610.webp"
+    },
+    {
+      "file": "611.webp"
+    },
+    {
+      "file": "612.webp"
+    },
+    {
+      "file": "613.webp"
+    },
+    {
+      "file": "614.webp"
+    },
+    {
+      "file": "615.webp"
+    },
+    {
+      "file": "616.webp"
+    },
+    {
+      "file": "617.webp"
+    },
+    {
+      "file": "618.webp"
+    },
+    {
+      "file": "619.webp"
+    },
+    {
+      "file": "620.webp"
+    },
+    {
+      "file": "621.webp"
+    },
+    {
+      "file": "622.webp"
+    },
+    {
+      "file": "623.webp"
+    },
+    {
+      "file": "624.webp"
+    },
+    {
+      "file": "625.webp"
+    },
+    {
+      "file": "626.webp"
+    },
+    {
+      "file": "627.webp"
+    }
+  ],
+  "captureCount": 627,
+  "pageOffset": 0,
+  "legacy": true,
+  "contents": [
+    5,
+    6,
+    7,
+    8
+  ],
+  "legacyToc": [
+    {
+      "title": "COVER · Cover & Title Pages",
+      "target": 1,
+      "start": 1,
+      "sections": []
+    },
+    {
+      "title": "TOC · Table of Contents",
+      "target": 5,
+      "start": 5,
+      "sections": []
+    },
+    {
+      "title": "INTRO · Introduction",
+      "target": 9,
+      "start": 9,
+      "sections": []
+    },
+    {
+      "title": "01 · Sets",
+      "target": 11,
+      "start": 11,
+      "sections": [
+        {
+          "title": "1.1 Introduction",
+          "target": 12,
+          "start": 12
+        },
+        {
+          "title": "1.2 Set Notation",
+          "target": 12,
+          "start": 12
+        },
+        {
+          "title": "1.3 Describing a Set",
+          "target": 14,
+          "start": 14
+        },
+        {
+          "title": "1.4 Subsets",
+          "target": 15,
+          "start": 15
+        },
+        {
+          "title": "1.5 Venn Diagrams, Intersection and Union",
+          "target": 16,
+          "start": 16
+        },
+        {
+          "title": "1.6 Universal Set and Complement",
+          "target": 19,
+          "start": 19
+        },
+        {
+          "title": "1.7 Set Difference",
+          "target": 21,
+          "start": 21
+        },
+        {
+          "title": "1.8 Problem-Solving Using Sets",
+          "target": 23,
+          "start": 23
+        }
+      ]
+    },
+    {
+      "title": "02 · Natural Numbers",
+      "target": 28,
+      "start": 28,
+      "sections": [
+        {
+          "title": "2.1 Introduction",
+          "target": 29,
+          "start": 29
+        },
+        {
+          "title": "2.2 Addition and Subtraction",
+          "target": 29,
+          "start": 29
+        },
+        {
+          "title": "2.3 Factors and Prime Numbers",
+          "target": 32,
+          "start": 32
+        },
+        {
+          "title": "2.4 Multiples",
+          "target": 35,
+          "start": 35
+        },
+        {
+          "title": "2.5 Multiplication and Division",
+          "target": 37,
+          "start": 37
+        },
+        {
+          "title": "2.6 Indices and Square Roots",
+          "target": 39,
+          "start": 39
+        },
+        {
+          "title": "2.7 Order of Operations",
+          "target": 40,
+          "start": 40
+        }
+      ]
+    },
+    {
+      "title": "03 · Integers",
+      "target": 43,
+      "start": 43,
+      "sections": [
+        {
+          "title": "3.1 Integers",
+          "target": 44,
+          "start": 44
+        },
+        {
+          "title": "3.2 Addition and Subtraction of Integers",
+          "target": 47,
+          "start": 47
+        },
+        {
+          "title": "3.3 Multiplication and Division of Integers",
+          "target": 50,
+          "start": 50
+        },
+        {
+          "title": "3.4 Properties of Integers",
+          "target": 53,
+          "start": 53
+        },
+        {
+          "title": "3.5 Order of Operations",
+          "target": 55,
+          "start": 55
+        }
+      ]
+    },
+    {
+      "title": "04 · Rational Numbers",
+      "target": 57,
+      "start": 57,
+      "sections": [
+        {
+          "title": "4.1 Rational Numbers or Fractions",
+          "target": 58,
+          "start": 58
+        },
+        {
+          "title": "4.2 Adding and Subtracting Fractions",
+          "target": 62,
+          "start": 62
+        },
+        {
+          "title": "4.3 Multiplying Fractions",
+          "target": 66,
+          "start": 66
+        },
+        {
+          "title": "4.4 Properties of Rational Numbers",
+          "target": 68,
+          "start": 68
+        },
+        {
+          "title": "4.5 Working with the Calculator",
+          "target": 70,
+          "start": 70
+        }
+      ]
+    },
+    {
+      "title": "05 · Geometry I",
+      "target": 73,
+      "start": 73,
+      "sections": [
+        {
+          "title": "5.1 Geometry: Introduction",
+          "target": 74,
+          "start": 74
+        },
+        {
+          "title": "5.2 Basic Concepts",
+          "target": 74,
+          "start": 74
+        },
+        {
+          "title": "5.3 Angles",
+          "target": 77,
+          "start": 77
+        }
+      ]
+    },
+    {
+      "title": "06 · Constructions I",
+      "target": 83,
+      "start": 83,
+      "sections": [
+        {
+          "title": "6.1 Construction Equipment",
+          "target": 84,
+          "start": 84
+        },
+        {
+          "title": "6.2 Construction 1",
+          "target": 85,
+          "start": 85
+        },
+        {
+          "title": "6.3 Construction 2",
+          "target": 87,
+          "start": 87
+        },
+        {
+          "title": "6.4 Construction 4",
+          "target": 88,
+          "start": 88
+        },
+        {
+          "title": "6.5 Construction 5",
+          "target": 90,
+          "start": 90
+        },
+        {
+          "title": "6.6 Construction 6",
+          "target": 92,
+          "start": 92
+        },
+        {
+          "title": "6.7 Construction 8",
+          "target": 94,
+          "start": 94
+        },
+        {
+          "title": "6.8 Construction 9",
+          "target": 95,
+          "start": 95
+        }
+      ]
+    },
+    {
+      "title": "07 · Rational Numbers II",
+      "target": 97,
+      "start": 97,
+      "sections": [
+        {
+          "title": "7.1 Dividing Fractions",
+          "target": 97,
+          "start": 97
+        },
+        {
+          "title": "7.2 Ratio and Proportion",
+          "target": 100,
+          "start": 100
+        }
+      ]
+    },
+    {
+      "title": "08 · Decimals and Percentages",
+      "target": 104,
+      "start": 104,
+      "sections": [
+        {
+          "title": "8.1 Decimals",
+          "target": 105,
+          "start": 105
+        },
+        {
+          "title": "8.2 Fractions and Decimals",
+          "target": 105,
+          "start": 105
+        },
+        {
+          "title": "8.3 Rounding I",
+          "target": 109,
+          "start": 109
+        },
+        {
+          "title": "8.4 Rounding II",
+          "target": 112,
+          "start": 112
+        },
+        {
+          "title": "8.5 Percentages",
+          "target": 114,
+          "start": 114
+        }
+      ]
+    },
+    {
+      "title": "09 · Fundamental Principle of Counting and Probability",
+      "target": 118,
+      "start": 118,
+      "sections": [
+        {
+          "title": "9.1 Listing Outcomes",
+          "target": 119,
+          "start": 119
+        },
+        {
+          "title": "9.2 Fundamental Principle of Counting",
+          "target": 124,
+          "start": 124
+        },
+        {
+          "title": "9.3 Introducing Probability",
+          "target": 126,
+          "start": 126
+        },
+        {
+          "title": "9.4 Relative Frequency",
+          "target": 129,
+          "start": 129
+        },
+        {
+          "title": "9.5 Relative Frequency and Fairness",
+          "target": 132,
+          "start": 132
+        },
+        {
+          "title": "9.6 Theoretical Probability",
+          "target": 133,
+          "start": 133
+        },
+        {
+          "title": "9.7 Expected Frequency",
+          "target": 138,
+          "start": 138
+        },
+        {
+          "title": "9.8 Sample Spaces for Successive Events",
+          "target": 139,
+          "start": 139
+        }
+      ]
+    },
+    {
+      "title": "10 · Co-ordinate Geometry I",
+      "target": 146,
+      "start": 146,
+      "sections": [
+        {
+          "title": "10.1 The Cartesian Plane",
+          "target": 146,
+          "start": 146
+        }
+      ]
+    },
+    {
+      "title": "11 · Transformation Geometry",
+      "target": 154,
+      "start": 154,
+      "sections": [
+        {
+          "title": "11.1 Axis of Symmetry",
+          "target": 154,
+          "start": 154
+        },
+        {
+          "title": "11.2 Transformations",
+          "target": 158,
+          "start": 158
+        }
+      ]
+    },
+    {
+      "title": "12 · Number Patterns I",
+      "target": 167,
+      "start": 167,
+      "sections": [
+        {
+          "title": "12.1 Patterns",
+          "target": 168,
+          "start": 168
+        },
+        {
+          "title": "12.2 Linear Patterns",
+          "target": 170,
+          "start": 170
+        },
+        {
+          "title": "12.3 Non-Linear Sequences",
+          "target": 173,
+          "start": 173
+        },
+        {
+          "title": "12.4 Real-World Phenomena",
+          "target": 176,
+          "start": 176
+        }
+      ]
+    },
+    {
+      "title": "13 · Indices and Scientific Notation",
+      "target": 187,
+      "start": 187,
+      "sections": [
+        {
+          "title": "13.1 Indices and Square Roots",
+          "target": 188,
+          "start": 188
+        },
+        {
+          "title": "13.2 First Law of Indices",
+          "target": 190,
+          "start": 190
+        },
+        {
+          "title": "13.3 Second Law of Indices",
+          "target": 193,
+          "start": 193
+        },
+        {
+          "title": "13.4 Third Law of Indices",
+          "target": 195,
+          "start": 195
+        },
+        {
+          "title": "13.5 Scientific Notation",
+          "target": 196,
+          "start": 196
+        }
+      ]
+    },
+    {
+      "title": "14 · Algebra I: An Introduction",
+      "target": 201,
+      "start": 201,
+      "sections": [
+        {
+          "title": "14.1 Introduction",
+          "target": 202,
+          "start": 202
+        },
+        {
+          "title": "14.2 Notation in Algebra",
+          "target": 202,
+          "start": 202
+        },
+        {
+          "title": "14.3 Evaluating Expressions",
+          "target": 202,
+          "start": 202
+        },
+        {
+          "title": "14.4 Adding and Subtracting Terms",
+          "target": 205,
+          "start": 205
+        },
+        {
+          "title": "14.5 Multiplying Terms",
+          "target": 207,
+          "start": 207
+        },
+        {
+          "title": "14.6 Multiplying Terms with Brackets 1",
+          "target": 208,
+          "start": 208
+        },
+        {
+          "title": "14.7 Multiplying Terms with Brackets 2",
+          "target": 210,
+          "start": 210
+        },
+        {
+          "title": "14.8 Multiplying Two Expressions",
+          "target": 211,
+          "start": 211
+        }
+      ]
+    },
+    {
+      "title": "15 · Algebra II: Solving Linear Equations",
+      "target": 214,
+      "start": 214,
+      "sections": [
+        {
+          "title": "15.1 Simple Linear Equations",
+          "target": 214,
+          "start": 214
+        },
+        {
+          "title": "15.2 Linear Equations with Constants",
+          "target": 217,
+          "start": 217
+        },
+        {
+          "title": "15.3 Linear Equations with Variables",
+          "target": 218,
+          "start": 218
+        },
+        {
+          "title": "15.4 Linear Equations with Variables and Constants",
+          "target": 218,
+          "start": 218
+        },
+        {
+          "title": "15.5 Linear Equations with Brackets",
+          "target": 220,
+          "start": 220
+        }
+      ]
+    },
+    {
+      "title": "16 · Applied Arithmetic I",
+      "target": 222,
+      "start": 222,
+      "sections": [
+        {
+          "title": "16.1 Calculating with Percentages",
+          "target": 223,
+          "start": 223
+        },
+        {
+          "title": "16.2 Percentage Increase and Decrease",
+          "target": 225,
+          "start": 225
+        },
+        {
+          "title": "16.3 VAT: Value Added Tax",
+          "target": 226,
+          "start": 226
+        },
+        {
+          "title": "16.4 Household Bills",
+          "target": 229,
+          "start": 229
+        },
+        {
+          "title": "16.5 Ratio and Proportion",
+          "target": 232,
+          "start": 232
+        },
+        {
+          "title": "16.6 Currency Exchange",
+          "target": 235,
+          "start": 235
+        }
+      ]
+    },
+    {
+      "title": "17 · Functions I",
+      "target": 239,
+      "start": 239,
+      "sections": [
+        {
+          "title": "17.1 Functions",
+          "target": 239,
+          "start": 239
+        },
+        {
+          "title": "17.2 Important Terms",
+          "target": 243,
+          "start": 243
+        },
+        {
+          "title": "17.3 Function Notation",
+          "target": 245,
+          "start": 245
+        }
+      ]
+    },
+    {
+      "title": "18 · Statistics I: Collecting Data",
+      "target": 251,
+      "start": 251,
+      "sections": [
+        {
+          "title": "18.1 Statistical Investigations",
+          "target": 251,
+          "start": 251
+        },
+        {
+          "title": "18.2 Collecting Data",
+          "target": 253,
+          "start": 253
+        },
+        {
+          "title": "18.3 Frequency Tables",
+          "target": 256,
+          "start": 256
+        }
+      ]
+    },
+    {
+      "title": "19 · Statistics II: Representing Data Graphically",
+      "target": 260,
+      "start": 260,
+      "sections": [
+        {
+          "title": "19.1 Line Plots",
+          "target": 260,
+          "start": 260
+        },
+        {
+          "title": "19.2 Bar Charts",
+          "target": 262,
+          "start": 262
+        },
+        {
+          "title": "19.3 Pie Charts",
+          "target": 266,
+          "start": 266
+        },
+        {
+          "title": "19.4 Stem-and-Leaf Plots",
+          "target": 271,
+          "start": 271
+        },
+        {
+          "title": "19.5 Histograms",
+          "target": 275,
+          "start": 275
+        },
+        {
+          "title": "19.6 Trend Graphs",
+          "target": 278,
+          "start": 278
+        },
+        {
+          "title": "19.7 Choosing a Suitable Chart",
+          "target": 280,
+          "start": 280
+        }
+      ]
+    },
+    {
+      "title": "20 · Applied Measure I",
+      "target": 286,
+      "start": 286,
+      "sections": [
+        {
+          "title": "20.1 Units of Measurements",
+          "target": 287,
+          "start": 287
+        },
+        {
+          "title": "20.2 Area and Perimeter of Rectangles",
+          "target": 288,
+          "start": 288
+        },
+        {
+          "title": "20.3 Nets of Rectangular Solids",
+          "target": 293,
+          "start": 293
+        },
+        {
+          "title": "20.4 Surface Area of Rectangular Solids",
+          "target": 297,
+          "start": 297
+        }
+      ]
+    },
+    {
+      "title": "21 · Geometry II: Theorems",
+      "target": 304,
+      "start": 304,
+      "sections": [
+        {
+          "title": "21.1 Axioms",
+          "target": 305,
+          "start": 305
+        },
+        {
+          "title": "21.2 Vertically Opposite Angles",
+          "target": 307,
+          "start": 307
+        },
+        {
+          "title": "21.3 Alternate and Corresponding Angles",
+          "target": 309,
+          "start": 309
+        },
+        {
+          "title": "21.4 Triangles",
+          "target": 313,
+          "start": 313
+        }
+      ]
+    },
+    {
+      "title": "22 · Algebra III: Problem-Solving",
+      "target": 319,
+      "start": 319,
+      "sections": [
+        {
+          "title": "22.1 Writing Expressions",
+          "target": 319,
+          "start": 319
+        },
+        {
+          "title": "22.2 Solving Word Problems",
+          "target": 322,
+          "start": 322
+        }
+      ]
+    },
+    {
+      "title": "23 · Geometry III: Further Theorems",
+      "target": 332,
+      "start": 332,
+      "sections": [
+        {
+          "title": "23.1 Quadrilaterals",
+          "target": 333,
+          "start": 333
+        },
+        {
+          "title": "23.2 Similar Triangles",
+          "target": 338,
+          "start": 338
+        },
+        {
+          "title": "23.3 Theorem of Pythagoras",
+          "target": 342,
+          "start": 342
+        },
+        {
+          "title": "23.4 Circles",
+          "target": 346,
+          "start": 346
+        },
+        {
+          "title": "23.5 Congruent Triangles",
+          "target": 349,
+          "start": 349
+        },
+        {
+          "title": "23.6 Theorem Terms",
+          "target": 353,
+          "start": 353
+        }
+      ]
+    },
+    {
+      "title": "24 · Co-ordinate Geometry II",
+      "target": 358,
+      "start": 358,
+      "sections": [
+        {
+          "title": "24.1 Midpoint of a Line Segment",
+          "target": 358,
+          "start": 358
+        },
+        {
+          "title": "24.2 Slope of a Line",
+          "target": 362,
+          "start": 362
+        },
+        {
+          "title": "24.3 Distance Between Two Points",
+          "target": 365,
+          "start": 365
+        }
+      ]
+    },
+    {
+      "title": "25 · Constructions II",
+      "target": 371,
+      "start": 371,
+      "sections": [
+        {
+          "title": "25.1 Construction 10",
+          "target": 372,
+          "start": 372
+        },
+        {
+          "title": "25.2 Construction 11",
+          "target": 373,
+          "start": 373
+        },
+        {
+          "title": "25.3 Construction 12",
+          "target": 375,
+          "start": 375
+        },
+        {
+          "title": "25.4 Construction 13",
+          "target": 377,
+          "start": 377
+        },
+        {
+          "title": "25.5 Construction 14",
+          "target": 379,
+          "start": 379
+        },
+        {
+          "title": "25.6 Construction 15",
+          "target": 383,
+          "start": 383
+        }
+      ]
+    },
+    {
+      "title": "26 · Statistics III",
+      "target": 386,
+      "start": 386,
+      "sections": [
+        {
+          "title": "26.1 Measures of Centre: Mode and Median",
+          "target": 386,
+          "start": 386
+        },
+        {
+          "title": "26.2 Measures of Centre: Mean",
+          "target": 391,
+          "start": 391
+        },
+        {
+          "title": "26.3 Deciding Which Average",
+          "target": 394,
+          "start": 394
+        },
+        {
+          "title": "26.4 Measure of Spread",
+          "target": 396,
+          "start": 396
+        },
+        {
+          "title": "26.5 Misuses of Statistics",
+          "target": 399,
+          "start": 399
+        }
+      ]
+    },
+    {
+      "title": "27 · Co-ordinate Geometry III",
+      "target": 403,
+      "start": 403,
+      "sections": [
+        {
+          "title": "27.1 Equation of a Line",
+          "target": 403,
+          "start": 403
+        },
+        {
+          "title": "27.2",
+          "target": 405,
+          "start": 405
+        },
+        {
+          "title": "27.3 Equation with Slope m",
+          "target": 408,
+          "start": 408
+        },
+        {
+          "title": "27.4 Graphing Lines",
+          "target": 410,
+          "start": 410
+        }
+      ]
+    },
+    {
+      "title": "28 · Algebra IV: Linear Inequalities",
+      "target": 416,
+      "start": 416,
+      "sections": [
+        {
+          "title": "28.1 Inequalities",
+          "target": 416,
+          "start": 416
+        },
+        {
+          "title": "28.2 Graphing Inequalities",
+          "target": 417,
+          "start": 417
+        },
+        {
+          "title": "28.3 Solving Linear Inequalities",
+          "target": 421,
+          "start": 421
+        }
+      ]
+    },
+    {
+      "title": "29 · Algebra V: Simultaneous Equations",
+      "target": 427,
+      "start": 427,
+      "sections": [
+        {
+          "title": "29.1 Verifying Solutions",
+          "target": 428,
+          "start": 428
+        },
+        {
+          "title": "29.2 Solving Using Algebra",
+          "target": 429,
+          "start": 429
+        },
+        {
+          "title": "29.3 Solving Word Problems",
+          "target": 431,
+          "start": 431
+        }
+      ]
+    },
+    {
+      "title": "30 · Applied Measure II",
+      "target": 435,
+      "start": 435,
+      "sections": [
+        {
+          "title": "30.1 Perimeter and Area of Triangles",
+          "target": 435,
+          "start": 435
+        },
+        {
+          "title": "30.2 Perimeter and Area of Discs",
+          "target": 438,
+          "start": 438
+        },
+        {
+          "title": "30.3 Combinations of Shapes",
+          "target": 442,
+          "start": 442
+        },
+        {
+          "title": "30.4 Volume of Rectangular Solids",
+          "target": 444,
+          "start": 444
+        },
+        {
+          "title": "30.5 Volume of Cylinders",
+          "target": 448,
+          "start": 448
+        },
+        {
+          "title": "30.6 Scaled Diagrams",
+          "target": 451,
+          "start": 451
+        }
+      ]
+    },
+    {
+      "title": "31 · Algebra VI: Algebraic Factorising",
+      "target": 458,
+      "start": 458,
+      "sections": [
+        {
+          "title": "31.1 Algebraic Factors",
+          "target": 458,
+          "start": 458
+        },
+        {
+          "title": "31.2 Highest Common Factor",
+          "target": 461,
+          "start": 461
+        },
+        {
+          "title": "31.3 Grouping Factors I",
+          "target": 462,
+          "start": 462
+        },
+        {
+          "title": "31.4 Grouping Factors II",
+          "target": 463,
+          "start": 463
+        },
+        {
+          "title": "31.5 Quadratic Trinomials I",
+          "target": 464,
+          "start": 464
+        },
+        {
+          "title": "31.6 Quadratic Trinomials II",
+          "target": 466,
+          "start": 466
+        },
+        {
+          "title": "31.7 Difference of Two Squares",
+          "target": 467,
+          "start": 467
+        }
+      ]
+    },
+    {
+      "title": "32 · Distance, Speed, Time",
+      "target": 470,
+      "start": 470,
+      "sections": [
+        {
+          "title": "32.1 Time and 24-Hour Clock",
+          "target": 470,
+          "start": 470
+        },
+        {
+          "title": "32.2 Distance, Speed and Time",
+          "target": 476,
+          "start": 476
+        },
+        {
+          "title": "32.3 Graphs without Formulae",
+          "target": 480,
+          "start": 480
+        },
+        {
+          "title": "32.4 Other Graphs",
+          "target": 484,
+          "start": 484
+        }
+      ]
+    },
+    {
+      "title": "33 · Trigonometry",
+      "target": 491,
+      "start": 491,
+      "sections": [
+        {
+          "title": "33.1 Right-Angled Triangles and Pythagoras",
+          "target": 491,
+          "start": 491
+        },
+        {
+          "title": "33.2 Trigonometric Ratios",
+          "target": 495,
+          "start": 495
+        },
+        {
+          "title": "33.3 Finding Side Lengths",
+          "target": 498,
+          "start": 498
+        },
+        {
+          "title": "33.4 Finding Angles",
+          "target": 500,
+          "start": 500
+        },
+        {
+          "title": "33.5 Practical Problems",
+          "target": 502,
+          "start": 502
+        }
+      ]
+    },
+    {
+      "title": "34 · Applied Arithmetic II",
+      "target": 508,
+      "start": 508,
+      "sections": [
+        {
+          "title": "34.1 Income Tax",
+          "target": 509,
+          "start": 509
+        },
+        {
+          "title": "34.2 Profit, Loss and Discounts",
+          "target": 511,
+          "start": 511
+        },
+        {
+          "title": "34.3 Compound Interest",
+          "target": 516,
+          "start": 516
+        }
+      ]
+    },
+    {
+      "title": "35 · Algebra VII: Quadratic Equations",
+      "target": 520,
+      "start": 520,
+      "sections": [
+        {
+          "title": "35.1 Solving Quadratic Equations",
+          "target": 520,
+          "start": 520
+        },
+        {
+          "title": "35.2 Highest Common Factor",
+          "target": 521,
+          "start": 521
+        },
+        {
+          "title": "35.3 Difference of Two Squares",
+          "target": 522,
+          "start": 522
+        },
+        {
+          "title": "35.4 Quadratic Trinomials",
+          "target": 523,
+          "start": 523
+        },
+        {
+          "title": "35.5 Word Problems",
+          "target": 525,
+          "start": 525
+        }
+      ]
+    },
+    {
+      "title": "36 · Functions II",
+      "target": 530,
+      "start": 530,
+      "sections": [
+        {
+          "title": "36.1 Linear Functions",
+          "target": 530,
+          "start": 530
+        },
+        {
+          "title": "36.2 Quadratic Functions",
+          "target": 534,
+          "start": 534
+        },
+        {
+          "title": "36.3 Interpreting Graphs",
+          "target": 539,
+          "start": 539
+        },
+        {
+          "title": "36.4",
+          "target": 542,
+          "start": 542
+        }
+      ]
+    },
+    {
+      "title": "37 · Number Patterns II",
+      "target": 551,
+      "start": 551,
+      "sections": [
+        {
+          "title": "37.1 General Term",
+          "target": 551,
+          "start": 551
+        },
+        {
+          "title": "37.2 Graphing Linear Patterns",
+          "target": 556,
+          "start": 556
+        },
+        {
+          "title": "37.3 Graphing Non-Linear Patterns",
+          "target": 560,
+          "start": 560
+        },
+        {
+          "title": "37.4 Using Graphs to Solve Problems",
+          "target": 563,
+          "start": 563
+        }
+      ]
+    },
+    {
+      "title": "38 · Algebra VIII: Algebraic Fractions",
+      "target": 571,
+      "start": 571,
+      "sections": [
+        {
+          "title": "38.1 Algebraic Fractions",
+          "target": 571,
+          "start": 571
+        },
+        {
+          "title": "38.2 Solving Equations",
+          "target": 573,
+          "start": 573
+        }
+      ]
+    },
+    {
+      "title": "39 · Algebra IX: Further Expansions",
+      "target": 578,
+      "start": 578,
+      "sections": [
+        {
+          "title": "39.1 Multiplying Terms with Brackets",
+          "target": 578,
+          "start": 578
+        },
+        {
+          "title": "39.2 Division in Algebra",
+          "target": 580,
+          "start": 580
+        }
+      ]
+    },
+    {
+      "title": "CBA · Classroom-Based Assessments",
+      "target": 590,
+      "start": 590,
+      "sections": []
+    },
+    {
+      "title": "ANSWERS · Answers",
+      "target": 596,
+      "start": 596,
+      "sections": [
+        {
+          "title": "1.A Answers",
+          "target": 596,
+          "start": 596
+        },
+        {
+          "title": "2.A Answers",
+          "target": 597,
+          "start": 597
+        },
+        {
+          "title": "3.A Answers",
+          "target": 599,
+          "start": 599
+        },
+        {
+          "title": "4.A Answers",
+          "target": 600,
+          "start": 600
+        },
+        {
+          "title": "5.A Answers",
+          "target": 601,
+          "start": 601
+        },
+        {
+          "title": "7.A Answers",
+          "target": 601,
+          "start": 601
+        },
+        {
+          "title": "8.A Answers",
+          "target": 602,
+          "start": 602
+        },
+        {
+          "title": "9.A Answers",
+          "target": 603,
+          "start": 603
+        },
+        {
+          "title": "10.A Answers",
+          "target": 603,
+          "start": 603
+        },
+        {
+          "title": "11.A Answers",
+          "target": 604,
+          "start": 604
+        },
+        {
+          "title": "12.A Answers",
+          "target": 604,
+          "start": 604
+        },
+        {
+          "title": "LL1_12.A Linking Learning (Ch 1–12)",
+          "target": 605,
+          "start": 605
+        },
+        {
+          "title": "13.A Answers",
+          "target": 605,
+          "start": 605
+        },
+        {
+          "title": "14.A Answers",
+          "target": 606,
+          "start": 606
+        },
+        {
+          "title": "15.A Answers",
+          "target": 607,
+          "start": 607
+        },
+        {
+          "title": "16.A Answers",
+          "target": 607,
+          "start": 607
+        },
+        {
+          "title": "17.A Answers",
+          "target": 607,
+          "start": 607
+        },
+        {
+          "title": "18.A Answers",
+          "target": 608,
+          "start": 608
+        },
+        {
+          "title": "19.A Answers",
+          "target": 609,
+          "start": 609
+        },
+        {
+          "title": "20.A Answers",
+          "target": 612,
+          "start": 612
+        },
+        {
+          "title": "21.A Answers",
+          "target": 612,
+          "start": 612
+        },
+        {
+          "title": "22.A Answers",
+          "target": 613,
+          "start": 613
+        },
+        {
+          "title": "LL13_22.A Linking Learning (Ch 13–22)",
+          "target": 613,
+          "start": 613
+        },
+        {
+          "title": "23.A Answers",
+          "target": 613,
+          "start": 613
+        },
+        {
+          "title": "24.A Answers",
+          "target": 614,
+          "start": 614
+        },
+        {
+          "title": "25.A Answers",
+          "target": 615,
+          "start": 615
+        },
+        {
+          "title": "26.A Answers",
+          "target": 615,
+          "start": 615
+        },
+        {
+          "title": "27.A Answers",
+          "target": 616,
+          "start": 616
+        },
+        {
+          "title": "28.A Answers",
+          "target": 618,
+          "start": 618
+        },
+        {
+          "title": "29.A Answers",
+          "target": 618,
+          "start": 618
+        },
+        {
+          "title": "30.A Answers",
+          "target": 618,
+          "start": 618
+        },
+        {
+          "title": "31.A Answers",
+          "target": 619,
+          "start": 619
+        },
+        {
+          "title": "32.A Answers",
+          "target": 621,
+          "start": 621
+        },
+        {
+          "title": "33.A Answers",
+          "target": 621,
+          "start": 621
+        },
+        {
+          "title": "34.A Answers",
+          "target": 621,
+          "start": 621
+        },
+        {
+          "title": "35.A Answers",
+          "target": 622,
+          "start": 622
+        },
+        {
+          "title": "36.A Answers",
+          "target": 622,
+          "start": 622
+        },
+        {
+          "title": "37.A Answers",
+          "target": 623,
+          "start": 623
+        },
+        {
+          "title": "38.A Answers",
+          "target": 624,
+          "start": 624
+        },
+        {
+          "title": "39.A Answers",
+          "target": 624,
+          "start": 624
+        }
+      ]
+    },
+    {
+      "title": "BACKCOVER · End Pages / Credits",
+      "target": 627,
+      "start": 627,
+      "sections": []
+    }
+  ],
+  "footerZone": true,
+  "classicUrl": "../am1/classic.html"
+}

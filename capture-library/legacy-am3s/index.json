@@ -1,0 +1,903 @@
+{
+  "id": "legacy-am3s",
+  "title": "Active Maths 3 Solutions",
+  "imageBase": "https://ronandownes.github.io/gallery/am3s/webp/",
+  "pages": [
+    {
+      "file": "001.webp"
+    },
+    {
+      "file": "002.webp"
+    },
+    {
+      "file": "003.webp"
+    },
+    {
+      "file": "004.webp"
+    },
+    {
+      "file": "005.webp"
+    },
+    {
+      "file": "006.webp"
+    },
+    {
+      "file": "007.webp"
+    },
+    {
+      "file": "008.webp"
+    },
+    {
+      "file": "009.webp"
+    },
+    {
+      "file": "010.webp"
+    },
+    {
+      "file": "011.webp"
+    },
+    {
+      "file": "012.webp"
+    },
+    {
+      "file": "013.webp"
+    },
+    {
+      "file": "014.webp"
+    },
+    {
+      "file": "015.webp"
+    },
+    {
+      "file": "016.webp"
+    },
+    {
+      "file": "017.webp"
+    },
+    {
+      "file": "018.webp"
+    },
+    {
+      "file": "019.webp"
+    },
+    {
+      "file": "020.webp"
+    },
+    {
+      "file": "021.webp"
+    },
+    {
+      "file": "022.webp"
+    },
+    {
+      "file": "023.webp"
+    },
+    {
+      "file": "024.webp"
+    },
+    {
+      "file": "025.webp"
+    },
+    {
+      "file": "026.webp"
+    },
+    {
+      "file": "027.webp"
+    },
+    {
+      "file": "028.webp"
+    },
+    {
+      "file": "029.webp"
+    },
+    {
+      "file": "030.webp"
+    },
+    {
+      "file": "031.webp"
+    },
+    {
+      "file": "032.webp"
+    },
+    {
+      "file": "033.webp"
+    },
+    {
+      "file": "034.webp"
+    },
+    {
+      "file": "035.webp"
+    },
+    {
+      "file": "036.webp"
+    },
+    {
+      "file": "037.webp"
+    },
+    {
+      "file": "038.webp"
+    },
+    {
+      "file": "039.webp"
+    },
+    {
+      "file": "040.webp"
+    },
+    {
+      "file": "041.webp"
+    },
+    {
+      "file": "042.webp"
+    },
+    {
+      "file": "043.webp"
+    },
+    {
+      "file": "044.webp"
+    },
+    {
+      "file": "045.webp"
+    },
+    {
+      "file": "046.webp"
+    },
+    {
+      "file": "047.webp"
+    },
+    {
+      "file": "048.webp"
+    },
+    {
+      "file": "049.webp"
+    },
+    {
+      "file": "050.webp"
+    },
+    {
+      "file": "051.webp"
+    },
+    {
+      "file": "052.webp"
+    },
+    {
+      "file": "053.webp"
+    },
+    {
+      "file": "054.webp"
+    },
+    {
+      "file": "055.webp"
+    },
+    {
+      "file": "056.webp"
+    },
+    {
+      "file": "057.webp"
+    },
+    {
+      "file": "058.webp"
+    },
+    {
+      "file": "059.webp"
+    },
+    {
+      "file": "060.webp"
+    },
+    {
+      "file": "061.webp"
+    },
+    {
+      "file": "062.webp"
+    },
+    {
+      "file": "063.webp"
+    },
+    {
+      "file": "064.webp"
+    },
+    {
+      "file": "065.webp"
+    },
+    {
+      "file": "066.webp"
+    },
+    {
+      "file": "067.webp"
+    },
+    {
+      "file": "068.webp"
+    },
+    {
+      "file": "069.webp"
+    },
+    {
+      "file": "070.webp"
+    },
+    {
+      "file": "071.webp"
+    },
+    {
+      "file": "072.webp"
+    },
+    {
+      "file": "073.webp"
+    },
+    {
+      "file": "074.webp"
+    },
+    {
+      "file": "075.webp"
+    },
+    {
+      "file": "076.webp"
+    },
+    {
+      "file": "077.webp"
+    },
+    {
+      "file": "078.webp"
+    },
+    {
+      "file": "079.webp"
+    },
+    {
+      "file": "080.webp"
+    },
+    {
+      "file": "081.webp"
+    },
+    {
+      "file": "082.webp"
+    },
+    {
+      "file": "083.webp"
+    },
+    {
+      "file": "084.webp"
+    },
+    {
+      "file": "085.webp"
+    },
+    {
+      "file": "086.webp"
+    },
+    {
+      "file": "087.webp"
+    },
+    {
+      "file": "088.webp"
+    },
+    {
+      "file": "089.webp"
+    },
+    {
+      "file": "090.webp"
+    },
+    {
+      "file": "091.webp"
+    },
+    {
+      "file": "092.webp"
+    },
+    {
+      "file": "093.webp"
+    },
+    {
+      "file": "094.webp"
+    },
+    {
+      "file": "095.webp"
+    },
+    {
+      "file": "096.webp"
+    },
+    {
+      "file": "097.webp"
+    },
+    {
+      "file": "098.webp"
+    },
+    {
+      "file": "099.webp"
+    },
+    {
+      "file": "100.webp"
+    },
+    {
+      "file": "101.webp"
+    },
+    {
+      "file": "102.webp"
+    },
+    {
+      "file": "103.webp"
+    },
+    {
+      "file": "104.webp"
+    },
+    {
+      "file": "105.webp"
+    },
+    {
+      "file": "106.webp"
+    },
+    {
+      "file": "107.webp"
+    },
+    {
+      "file": "108.webp"
+    },
+    {
+      "file": "109.webp"
+    },
+    {
+      "file": "110.webp"
+    },
+    {
+      "file": "111.webp"
+    },
+    {
+      "file": "112.webp"
+    },
+    {
+      "file": "113.webp"
+    },
+    {
+      "file": "114.webp"
+    },
+    {
+      "file": "115.webp"
+    },
+    {
+      "file": "116.webp"
+    },
+    {
+      "file": "117.webp"
+    },
+    {
+      "file": "118.webp"
+    },
+    {
+      "file": "119.webp"
+    },
+    {
+      "file": "120.webp"
+    },
+    {
+      "file": "121.webp"
+    },
+    {
+      "file": "122.webp"
+    },
+    {
+      "file": "123.webp"
+    },
+    {
+      "file": "124.webp"
+    },
+    {
+      "file": "125.webp"
+    },
+    {
+      "file": "126.webp"
+    },
+    {
+      "file": "127.webp"
+    },
+    {
+      "file": "128.webp"
+    },
+    {
+      "file": "129.webp"
+    },
+    {
+      "file": "130.webp"
+    },
+    {
+      "file": "131.webp"
+    },
+    {
+      "file": "132.webp"
+    },
+    {
+      "file": "133.webp"
+    },
+    {
+      "file": "134.webp"
+    },
+    {
+      "file": "135.webp"
+    },
+    {
+      "file": "136.webp"
+    },
+    {
+      "file": "137.webp"
+    },
+    {
+      "file": "138.webp"
+    },
+    {
+      "file": "139.webp"
+    },
+    {
+      "file": "140.webp"
+    },
+    {
+      "file": "141.webp"
+    },
+    {
+      "file": "142.webp"
+    },
+    {
+      "file": "143.webp"
+    },
+    {
+      "file": "144.webp"
+    },
+    {
+      "file": "145.webp"
+    },
+    {
+      "file": "146.webp"
+    },
+    {
+      "file": "147.webp"
+    },
+    {
+      "file": "148.webp"
+    },
+    {
+      "file": "149.webp"
+    },
+    {
+      "file": "150.webp"
+    },
+    {
+      "file": "151.webp"
+    },
+    {
+      "file": "152.webp"
+    },
+    {
+      "file": "153.webp"
+    },
+    {
+      "file": "154.webp"
+    },
+    {
+      "file": "155.webp"
+    },
+    {
+      "file": "156.webp"
+    },
+    {
+      "file": "157.webp"
+    },
+    {
+      "file": "158.webp"
+    },
+    {
+      "file": "159.webp"
+    },
+    {
+      "file": "160.webp"
+    },
+    {
+      "file": "161.webp"
+    },
+    {
+      "file": "162.webp"
+    },
+    {
+      "file": "163.webp"
+    },
+    {
+      "file": "164.webp"
+    },
+    {
+      "file": "165.webp"
+    },
+    {
+      "file": "166.webp"
+    },
+    {
+      "file": "167.webp"
+    },
+    {
+      "file": "168.webp"
+    },
+    {
+      "file": "169.webp"
+    },
+    {
+      "file": "170.webp"
+    },
+    {
+      "file": "171.webp"
+    },
+    {
+      "file": "172.webp"
+    },
+    {
+      "file": "173.webp"
+    },
+    {
+      "file": "174.webp"
+    },
+    {
+      "file": "175.webp"
+    },
+    {
+      "file": "176.webp"
+    },
+    {
+      "file": "177.webp"
+    },
+    {
+      "file": "178.webp"
+    },
+    {
+      "file": "179.webp"
+    },
+    {
+      "file": "180.webp"
+    },
+    {
+      "file": "181.webp"
+    },
+    {
+      "file": "182.webp"
+    },
+    {
+      "file": "183.webp"
+    },
+    {
+      "file": "184.webp"
+    },
+    {
+      "file": "185.webp"
+    },
+    {
+      "file": "186.webp"
+    },
+    {
+      "file": "187.webp"
+    },
+    {
+      "file": "188.webp"
+    },
+    {
+      "file": "189.webp"
+    },
+    {
+      "file": "190.webp"
+    },
+    {
+      "file": "191.webp"
+    },
+    {
+      "file": "192.webp"
+    },
+    {
+      "file": "193.webp"
+    },
+    {
+      "file": "194.webp"
+    },
+    {
+      "file": "195.webp"
+    },
+    {
+      "file": "196.webp"
+    },
+    {
+      "file": "197.webp"
+    },
+    {
+      "file": "198.webp"
+    },
+    {
+      "file": "199.webp"
+    },
+    {
+      "file": "200.webp"
+    },
+    {
+      "file": "201.webp"
+    },
+    {
+      "file": "202.webp"
+    },
+    {
+      "file": "203.webp"
+    },
+    {
+      "file": "204.webp"
+    },
+    {
+      "file": "205.webp"
+    },
+    {
+      "file": "206.webp"
+    },
+    {
+      "file": "207.webp"
+    },
+    {
+      "file": "208.webp"
+    },
+    {
+      "file": "209.webp"
+    },
+    {
+      "file": "210.webp"
+    },
+    {
+      "file": "211.webp"
+    },
+    {
+      "file": "212.webp"
+    },
+    {
+      "file": "213.webp"
+    },
+    {
+      "file": "214.webp"
+    },
+    {
+      "file": "215.webp"
+    },
+    {
+      "file": "216.webp"
+    },
+    {
+      "file": "217.webp"
+    },
+    {
+      "file": "218.webp"
+    },
+    {
+      "file": "219.webp"
+    },
+    {
+      "file": "220.webp"
+    },
+    {
+      "file": "221.webp"
+    },
+    {
+      "file": "222.webp"
+    },
+    {
+      "file": "223.webp"
+    },
+    {
+      "file": "224.webp"
+    },
+    {
+      "file": "225.webp"
+    },
+    {
+      "file": "226.webp"
+    },
+    {
+      "file": "227.webp"
+    },
+    {
+      "file": "228.webp"
+    },
+    {
+      "file": "229.webp"
+    },
+    {
+      "file": "230.webp"
+    },
+    {
+      "file": "231.webp"
+    },
+    {
+      "file": "232.webp"
+    },
+    {
+      "file": "233.webp"
+    },
+    {
+      "file": "234.webp"
+    },
+    {
+      "file": "235.webp"
+    },
+    {
+      "file": "236.webp"
+    },
+    {
+      "file": "237.webp"
+    },
+    {
+      "file": "238.webp"
+    },
+    {
+      "file": "239.webp"
+    },
+    {
+      "file": "240.webp"
+    },
+    {
+      "file": "241.webp"
+    },
+    {
+      "file": "242.webp"
+    },
+    {
+      "file": "243.webp"
+    },
+    {
+      "file": "244.webp"
+    },
+    {
+      "file": "245.webp"
+    },
+    {
+      "file": "246.webp"
+    },
+    {
+      "file": "247.webp"
+    },
+    {
+      "file": "248.webp"
+    },
+    {
+      "file": "249.webp"
+    },
+    {
+      "file": "250.webp"
+    },
+    {
+      "file": "251.webp"
+    },
+    {
+      "file": "252.webp"
+    },
+    {
+      "file": "253.webp"
+    },
+    {
+      "file": "254.webp"
+    },
+    {
+      "file": "255.webp"
+    },
+    {
+      "file": "256.webp"
+    }
+  ],
+  "captureCount": 256,
+  "pageOffset": 0,
+  "legacy": true,
+  "contents": [],
+  "legacyToc": [
+    {
+      "title": "AM3-SOL-CH01 · Chapter 1 – Real Numbers",
+      "target": 5,
+      "start": 5,
+      "sections": []
+    },
+    {
+      "title": "AM3-SOL-CH02 · Chapter 2 – Arithmetic",
+      "target": 12,
+      "start": 12,
+      "sections": []
+    },
+    {
+      "title": "AM3-SOL-CH03 · Chapter 3 – Algebra I",
+      "target": 23,
+      "start": 23,
+      "sections": []
+    },
+    {
+      "title": "AM3-SOL-CH04 · Chapter 4 – Indices and Surds",
+      "target": 34,
+      "start": 34,
+      "sections": []
+    },
+    {
+      "title": "AM3-SOL-CH05 · Chapter 5 – Algebra II",
+      "target": 40,
+      "start": 40,
+      "sections": []
+    },
+    {
+      "title": "AM3-SOL-CH06 · Chapter 6 – Linear and Quadratic Functions",
+      "target": 61,
+      "start": 61,
+      "sections": []
+    },
+    {
+      "title": "AM3-SOL-CH07 · Chapter 7 – Complex Numbers",
+      "target": 79,
+      "start": 79,
+      "sections": []
+    },
+    {
+      "title": "AM3-SOL-CH08 · Chapter 8 – Cubic and Exponential Functions",
+      "target": 98,
+      "start": 98,
+      "sections": []
+    },
+    {
+      "title": "AM3-SOL-CH09 · Chapter 9 – Number Patterns",
+      "target": 107,
+      "start": 107,
+      "sections": []
+    },
+    {
+      "title": "AM3-SOL-CH10 · Chapter 10 – Calculus",
+      "target": 121,
+      "start": 121,
+      "sections": []
+    },
+    {
+      "title": "AM3-SOL-CH11 · Chapter 11 – Applied Measure",
+      "target": 137,
+      "start": 137,
+      "sections": []
+    },
+    {
+      "title": "AM3-SOL-CH12 · Chapter 12 – Counting and Arrangements",
+      "target": 150,
+      "start": 150,
+      "sections": []
+    },
+    {
+      "title": "AM3-SOL-CH13 · Chapter 13 – Probability",
+      "target": 154,
+      "start": 154,
+      "sections": []
+    },
+    {
+      "title": "AM3-SOL-CH14 · Chapter 14 – Statistics I",
+      "target": 169,
+      "start": 169,
+      "sections": []
+    },
+    {
+      "title": "AM3-SOL-CH15 · Chapter 15 – Statistics II",
+      "target": 185,
+      "start": 185,
+      "sections": []
+    },
+    {
+      "title": "AM3-SOL-CH16 · Chapter 16 – Geometry",
+      "target": 197,
+      "start": 197,
+      "sections": []
+    },
+    {
+      "title": "AM3-SOL-CH17 · Chapter 17 – Trigonometry",
+      "target": 209,
+      "start": 209,
+      "sections": []
+    },
+    {
+      "title": "AM3-SOL-CH18 · Chapter 18 – Co-ordinate Geometry: The Line",
+      "target": 221,
+      "start": 221,
+      "sections": []
+    },
+    {
+      "title": "AM3-SOL-CH19 · Chapter 19 – Constructions, Transformations and Enlargements",
+      "target": 237,
+      "start": 237,
+      "sections": []
+    },
+    {
+      "title": "AM3-SOL-CH20 · Chapter 20 – Co-ordinate Geometry: The Circle",
+      "target": 243,
+      "start": 243,
+      "sections": []
+    }
+  ],
+  "footerZone": true,
+  "classicUrl": "../am3s/classic.html"
+}

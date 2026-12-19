@@ -1,0 +1,1694 @@
+{
+  "id": "legacy-ft",
+  "title": "Formulae & Tables",
+  "imageBase": "https://ronandownes.github.io/gallery/ft/webp/",
+  "pages": [
+    {
+      "file": "001.webp"
+    },
+    {
+      "file": "002.webp"
+    },
+    {
+      "file": "003.webp"
+    },
+    {
+      "file": "004.webp"
+    },
+    {
+      "file": "005.webp"
+    },
+    {
+      "file": "006.webp"
+    },
+    {
+      "file": "007.webp"
+    },
+    {
+      "file": "008.webp"
+    },
+    {
+      "file": "009.webp"
+    },
+    {
+      "file": "010.webp"
+    },
+    {
+      "file": "011.webp"
+    },
+    {
+      "file": "012.webp"
+    },
+    {
+      "file": "013.webp"
+    },
+    {
+      "file": "014.webp"
+    },
+    {
+      "file": "015.webp"
+    },
+    {
+      "file": "016.webp"
+    },
+    {
+      "file": "017.webp"
+    },
+    {
+      "file": "018.webp"
+    },
+    {
+      "file": "019.webp"
+    },
+    {
+      "file": "020.webp"
+    },
+    {
+      "file": "021.webp"
+    },
+    {
+      "file": "022.webp"
+    },
+    {
+      "file": "023.webp"
+    },
+    {
+      "file": "024.webp"
+    },
+    {
+      "file": "025.webp"
+    },
+    {
+      "file": "026.webp"
+    },
+    {
+      "file": "027.webp"
+    },
+    {
+      "file": "028.webp"
+    },
+    {
+      "file": "029.webp"
+    },
+    {
+      "file": "030.webp"
+    },
+    {
+      "file": "031.webp"
+    },
+    {
+      "file": "032.webp"
+    },
+    {
+      "file": "033.webp"
+    },
+    {
+      "file": "034.webp"
+    },
+    {
+      "file": "035.webp"
+    },
+    {
+      "file": "036.webp"
+    },
+    {
+      "file": "037.webp"
+    },
+    {
+      "file": "038.webp"
+    },
+    {
+      "file": "039.webp"
+    },
+    {
+      "file": "040.webp"
+    },
+    {
+      "file": "041.webp"
+    },
+    {
+      "file": "042.webp"
+    },
+    {
+      "file": "043.webp"
+    },
+    {
+      "file": "044.webp"
+    },
+    {
+      "file": "045.webp"
+    },
+    {
+      "file": "046.webp"
+    },
+    {
+      "file": "047.webp"
+    },
+    {
+      "file": "048.webp"
+    },
+    {
+      "file": "049.webp"
+    },
+    {
+      "file": "050.webp"
+    },
+    {
+      "file": "051.webp"
+    },
+    {
+      "file": "052.webp"
+    },
+    {
+      "file": "053.webp"
+    },
+    {
+      "file": "054.webp"
+    },
+    {
+      "file": "055.webp"
+    },
+    {
+      "file": "056.webp"
+    },
+    {
+      "file": "057.webp"
+    },
+    {
+      "file": "058.webp"
+    },
+    {
+      "file": "059.webp"
+    },
+    {
+      "file": "060.webp"
+    },
+    {
+      "file": "061.webp"
+    },
+    {
+      "file": "062.webp"
+    },
+    {
+      "file": "063.webp"
+    },
+    {
+      "file": "064.webp"
+    },
+    {
+      "file": "065.webp"
+    },
+    {
+      "file": "066.webp"
+    },
+    {
+      "file": "067.webp"
+    },
+    {
+      "file": "068.webp"
+    },
+    {
+      "file": "069.webp"
+    },
+    {
+      "file": "070.webp"
+    },
+    {
+      "file": "071.webp"
+    },
+    {
+      "file": "072.webp"
+    },
+    {
+      "file": "073.webp"
+    },
+    {
+      "file": "074.webp"
+    },
+    {
+      "file": "075.webp"
+    },
+    {
+      "file": "076.webp"
+    },
+    {
+      "file": "077.webp"
+    },
+    {
+      "file": "078.webp"
+    },
+    {
+      "file": "079.webp"
+    },
+    {
+      "file": "080.webp"
+    },
+    {
+      "file": "081.webp"
+    },
+    {
+      "file": "082.webp"
+    },
+    {
+      "file": "083.webp"
+    },
+    {
+      "file": "084.webp"
+    },
+    {
+      "file": "085.webp"
+    },
+    {
+      "file": "086.webp"
+    },
+    {
+      "file": "087.webp"
+    },
+    {
+      "file": "088.webp"
+    },
+    {
+      "file": "089.webp"
+    },
+    {
+      "file": "090.webp"
+    },
+    {
+      "file": "091.webp"
+    },
+    {
+      "file": "092.webp"
+    },
+    {
+      "file": "093.webp"
+    },
+    {
+      "file": "094.webp"
+    }
+  ],
+  "captureCount": 94,
+  "pageOffset": 0,
+  "legacy": true,
+  "contents": [
+    5,
+    6
+  ],
+  "legacyToc": [
+    {
+      "title": "COVER · Cover & Title Pages",
+      "target": 1,
+      "start": 1,
+      "sections": [
+        {
+          "title": "Notice: Copies Supplied / No Personal Tables",
+          "target": 3,
+          "start": 3
+        }
+      ]
+    },
+    {
+      "title": "MATHS CONTENTS · Contents",
+      "target": 5,
+      "start": 5,
+      "sections": []
+    },
+    {
+      "title": "PHYSICAL SCIENCES CONTENTS · Contents",
+      "target": 6,
+      "start": 6,
+      "sections": []
+    },
+    {
+      "title": "CHEMISTRY CONTENTS · Contents",
+      "target": 6,
+      "start": 6,
+      "sections": []
+    },
+    {
+      "title": "Length and Area · Length and Area",
+      "target": 8,
+      "start": 8,
+      "sections": [
+        {
+          "title": "Parallelogram",
+          "target": 8,
+          "start": 8
+        },
+        {
+          "title": "Trapezium",
+          "target": 8,
+          "start": 8
+        },
+        {
+          "title": "Circle / Disc",
+          "target": 9,
+          "start": 9
+        },
+        {
+          "title": "Arc",
+          "target": 9,
+          "start": 9
+        },
+        {
+          "title": "Sector",
+          "target": 9,
+          "start": 9
+        },
+        {
+          "title": "Triangle",
+          "target": 9,
+          "start": 9
+        }
+      ]
+    },
+    {
+      "title": "Surface Area and Volume · Surface Area and Volume",
+      "target": 10,
+      "start": 10,
+      "sections": [
+        {
+          "title": "Cuboid",
+          "target": 10,
+          "start": 10
+        },
+        {
+          "title": "Prism",
+          "target": 10,
+          "start": 10
+        },
+        {
+          "title": "Cylinder",
+          "target": 11,
+          "start": 11
+        },
+        {
+          "title": "Cone",
+          "target": 11,
+          "start": 11
+        },
+        {
+          "title": "Sphere",
+          "target": 11,
+          "start": 11
+        },
+        {
+          "title": "Frustum of Cone",
+          "target": 11,
+          "start": 11
+        },
+        {
+          "title": "Pyramid (Any Base)",
+          "target": 11,
+          "start": 11
+        }
+      ]
+    },
+    {
+      "title": "Area Approximations · Area Approximations",
+      "target": 12,
+      "start": 12,
+      "sections": [
+        {
+          "title": "Trapezoidal Rule",
+          "target": 12,
+          "start": 12
+        },
+        {
+          "title": "Simpson’s Rule",
+          "target": 12,
+          "start": 12
+        }
+      ]
+    },
+    {
+      "title": "Trigonometry · Trigonometry",
+      "target": 13,
+      "start": 13,
+      "sections": [
+        {
+          "title": "Introduction",
+          "target": 13,
+          "start": 13
+        },
+        {
+          "title": "Compound Angle Formulae",
+          "target": 14,
+          "start": 14
+        },
+        {
+          "title": "Double Angle Formulae",
+          "target": 14,
+          "start": 14
+        },
+        {
+          "title": "Products to Sums",
+          "target": 15,
+          "start": 15
+        },
+        {
+          "title": "Sums to Products",
+          "target": 15,
+          "start": 15
+        },
+        {
+          "title": "Trigonometry of the Triangle",
+          "target": 16,
+          "start": 16
+        },
+        {
+          "title": "Right-Angled Triangles",
+          "target": 16,
+          "start": 16
+        }
+      ]
+    },
+    {
+      "title": "Geometry · Geometry",
+      "target": 17,
+      "start": 17,
+      "sections": [
+        {
+          "title": "Notation",
+          "target": 17,
+          "start": 17
+        },
+        {
+          "title": "Vector Operations",
+          "target": 17,
+          "start": 17
+        }
+      ]
+    },
+    {
+      "title": "Coordinate Geometry of the Line · Coordinate Geometry of the Line",
+      "target": 18,
+      "start": 18,
+      "sections": [
+        {
+          "title": "Slope of PQ",
+          "target": 18,
+          "start": 18
+        },
+        {
+          "title": "Length of PQ",
+          "target": 18,
+          "start": 18
+        },
+        {
+          "title": "Midpoint of PQ",
+          "target": 18,
+          "start": 18
+        },
+        {
+          "title": "Equation of a Line",
+          "target": 18,
+          "start": 18
+        },
+        {
+          "title": "Area of Triangle OPQ",
+          "target": 18,
+          "start": 18
+        },
+        {
+          "title": "Point Dividing a Line",
+          "target": 18,
+          "start": 18
+        },
+        {
+          "title": "Distance from a Point to a Line",
+          "target": 19,
+          "start": 19
+        },
+        {
+          "title": "Angle Between Two Lines",
+          "target": 19,
+          "start": 19
+        }
+      ]
+    },
+    {
+      "title": "Coordinate Geometry of the Circle · Coordinate Geometry of the Circle",
+      "target": 19,
+      "start": 19,
+      "sections": [
+        {
+          "title": "Given Centre and Radius",
+          "target": 19,
+          "start": 19
+        },
+        {
+          "title": "Given General Equation",
+          "target": 19,
+          "start": 19
+        },
+        {
+          "title": "Tangent at a Point",
+          "target": 19,
+          "start": 19
+        }
+      ]
+    },
+    {
+      "title": "Algebra · Algebra",
+      "target": 20,
+      "start": 20,
+      "sections": [
+        {
+          "title": "Roots of a Quadratic",
+          "target": 20,
+          "start": 20
+        },
+        {
+          "title": "Inverse of a Matrix",
+          "target": 20,
+          "start": 20
+        },
+        {
+          "title": "De Moivre’s Theorem",
+          "target": 20,
+          "start": 20
+        },
+        {
+          "title": "Binomial Theorem",
+          "target": 20,
+          "start": 20
+        }
+      ]
+    },
+    {
+      "title": "Indices and Logarithms · Indices and Logarithms",
+      "target": 21,
+      "start": 21,
+      "sections": [
+        {
+          "title": "Product Rule (Indices)",
+          "target": 21,
+          "start": 21
+        },
+        {
+          "title": "Quotient Rule (Indices)",
+          "target": 21,
+          "start": 21
+        },
+        {
+          "title": "Power Rule (Indices)",
+          "target": 21,
+          "start": 21
+        },
+        {
+          "title": "Negative Indices",
+          "target": 21,
+          "start": 21
+        },
+        {
+          "title": "Zero Index",
+          "target": 21,
+          "start": 21
+        },
+        {
+          "title": "Fractional Indices",
+          "target": 21,
+          "start": 21
+        },
+        {
+          "title": "Definition of a Logarithm",
+          "target": 21,
+          "start": 21
+        },
+        {
+          "title": "Logarithm of a Product",
+          "target": 21,
+          "start": 21
+        },
+        {
+          "title": "Logarithm of a Quotient",
+          "target": 21,
+          "start": 21
+        },
+        {
+          "title": "Logarithm of a Power",
+          "target": 21,
+          "start": 21
+        },
+        {
+          "title": "Logarithm of One",
+          "target": 21,
+          "start": 21
+        },
+        {
+          "title": "Logarithm of a Unit Fraction",
+          "target": 21,
+          "start": 21
+        },
+        {
+          "title": "Power of a Logarithm",
+          "target": 21,
+          "start": 21
+        },
+        {
+          "title": "Change of Base Formula",
+          "target": 21,
+          "start": 21
+        }
+      ]
+    },
+    {
+      "title": "Sequences and Series · Sequences and Series",
+      "target": 22,
+      "start": 22,
+      "sections": [
+        {
+          "title": "Arithmetic Sequences",
+          "target": 22,
+          "start": 22
+        },
+        {
+          "title": "Geometric Sequences",
+          "target": 22,
+          "start": 22
+        },
+        {
+          "title": "Summation Formulae",
+          "target": 22,
+          "start": 22
+        }
+      ]
+    },
+    {
+      "title": "Sets and Logic · Sets and Logic",
+      "target": 23,
+      "start": 23,
+      "sections": [
+        {
+          "title": "Set Symbols",
+          "target": 23,
+          "start": 23
+        },
+        {
+          "title": "Number Sets",
+          "target": 23,
+          "start": 23
+        },
+        {
+          "title": "Logic Symbols",
+          "target": 23,
+          "start": 23
+        },
+        {
+          "title": "De Morgan’s Laws",
+          "target": 23,
+          "start": 23
+        },
+        {
+          "title": "Negation and Quantifiers",
+          "target": 23,
+          "start": 23
+        }
+      ]
+    },
+    {
+      "title": "Calculus · Calculus",
+      "target": 25,
+      "start": 25,
+      "sections": [
+        {
+          "title": "Product Rule",
+          "target": 25,
+          "start": 25
+        },
+        {
+          "title": "Quotient Rule",
+          "target": 25,
+          "start": 25
+        },
+        {
+          "title": "Chain Rule",
+          "target": 25,
+          "start": 25
+        },
+        {
+          "title": "Table of Integrals",
+          "target": 26,
+          "start": 26
+        },
+        {
+          "title": "Integration by Parts",
+          "target": 26,
+          "start": 26
+        },
+        {
+          "title": "Newton–Raphson Iteration",
+          "target": 27,
+          "start": 27
+        },
+        {
+          "title": "Taylor Series (Centre a)",
+          "target": 27,
+          "start": 27
+        },
+        {
+          "title": "Maclaurin Series",
+          "target": 27,
+          "start": 27
+        },
+        {
+          "title": "Volume of Solid of Revolution",
+          "target": 27,
+          "start": 27
+        }
+      ]
+    },
+    {
+      "title": "Economics · Economics",
+      "target": 28,
+      "start": 28,
+      "sections": [
+        {
+          "title": "Elasticity",
+          "target": 28,
+          "start": 28
+        },
+        {
+          "title": "GDP and Multipliers",
+          "target": 29,
+          "start": 29
+        }
+      ]
+    },
+    {
+      "title": "Financial Mathematics · Financial Mathematics",
+      "target": 30,
+      "start": 30,
+      "sections": [
+        {
+          "title": "Compound Interest",
+          "target": 30,
+          "start": 30
+        },
+        {
+          "title": "Present Value",
+          "target": 30,
+          "start": 30
+        },
+        {
+          "title": "Depreciation (Reducing Balance)",
+          "target": 31,
+          "start": 31
+        },
+        {
+          "title": "Depreciation (Straight Line)",
+          "target": 31,
+          "start": 31
+        },
+        {
+          "title": "Loans and Mortgages",
+          "target": 31,
+          "start": 31
+        },
+        {
+          "title": "Annual Percentage Rate",
+          "target": 31,
+          "start": 31
+        },
+        {
+          "title": "Conversion of Compounding Periods",
+          "target": 32,
+          "start": 32
+        },
+        {
+          "title": "Continuous Compounding",
+          "target": 32,
+          "start": 32
+        },
+        {
+          "title": "Euler’s Number e",
+          "target": 32,
+          "start": 32
+        }
+      ]
+    },
+    {
+      "title": "Statistics and Probability · Statistics and Probability",
+      "target": 33,
+      "start": 33,
+      "sections": [
+        {
+          "title": "Mean from a List",
+          "target": 33,
+          "start": 33
+        },
+        {
+          "title": "Mean from a Frequency Table",
+          "target": 33,
+          "start": 33
+        },
+        {
+          "title": "Standard Deviation (List)",
+          "target": 35,
+          "start": 35
+        },
+        {
+          "title": "Standard Deviation (Frequency Table)",
+          "target": 35,
+          "start": 35
+        },
+        {
+          "title": "Probability Laws",
+          "target": 37,
+          "start": 37
+        }
+      ]
+    },
+    {
+      "title": "Units of Measurement · Units of Measurement",
+      "target": 44,
+      "start": 44,
+      "sections": [
+        {
+          "title": "SI Base Units",
+          "target": 44,
+          "start": 44
+        },
+        {
+          "title": "Derived Units",
+          "target": 44,
+          "start": 44
+        },
+        {
+          "title": "SI Prefixes",
+          "target": 45,
+          "start": 45
+        }
+      ]
+    },
+    {
+      "title": "Fundamental Physical Constants · Fundamental Physical Constants",
+      "target": 46,
+      "start": 46,
+      "sections": [
+        {
+          "title": "Permeability of Free Space",
+          "target": 46,
+          "start": 46
+        },
+        {
+          "title": "Permittivity of Free Space",
+          "target": 46,
+          "start": 46
+        },
+        {
+          "title": "Planck Constant",
+          "target": 46,
+          "start": 46
+        },
+        {
+          "title": "Reduced Planck Constant",
+          "target": 46,
+          "start": 46
+        },
+        {
+          "title": "Proton Mass",
+          "target": 46,
+          "start": 46
+        },
+        {
+          "title": "Proton–Electron Mass Ratio",
+          "target": 46,
+          "start": 46
+        },
+        {
+          "title": "Speed of Light in Vacuum",
+          "target": 46,
+          "start": 46
+        },
+        {
+          "title": "Unified Atomic Mass Unit",
+          "target": 46,
+          "start": 46
+        },
+        {
+          "title": "Universal Gas Constant",
+          "target": 46,
+          "start": 46
+        },
+        {
+          "title": "Electron Rest Mass",
+          "target": 47,
+          "start": 47
+        },
+        {
+          "title": "Neutron Rest Mass",
+          "target": 47,
+          "start": 47
+        },
+        {
+          "title": "Elementary Charge",
+          "target": 47,
+          "start": 47
+        },
+        {
+          "title": "Avogadro Constant",
+          "target": 47,
+          "start": 47
+        },
+        {
+          "title": "Boltzmann Constant",
+          "target": 47,
+          "start": 47
+        },
+        {
+          "title": "Acceleration Due to Gravity",
+          "target": 47,
+          "start": 47
+        },
+        {
+          "title": "Stefan–Boltzmann Constant",
+          "target": 47,
+          "start": 47
+        }
+      ]
+    },
+    {
+      "title": "Particle Physics · Particle Physics",
+      "target": 48,
+      "start": 48,
+      "sections": [
+        {
+          "title": "Quark Symbols and Charges",
+          "target": 48,
+          "start": 48
+        },
+        {
+          "title": "Leptons",
+          "target": 48,
+          "start": 48
+        },
+        {
+          "title": "The Six Quark Flavours",
+          "target": 49,
+          "start": 49
+        },
+        {
+          "title": "Conservation Laws",
+          "target": 49,
+          "start": 49
+        },
+        {
+          "title": "Mass–Energy Equivalence",
+          "target": 49,
+          "start": 49
+        }
+      ]
+    },
+    {
+      "title": "Mechanics · Mechanics",
+      "target": 50,
+      "start": 50,
+      "sections": [
+        {
+          "title": "Equations of Motion",
+          "target": 50,
+          "start": 50
+        },
+        {
+          "title": "Newton’s Laws of Motion",
+          "target": 50,
+          "start": 50
+        },
+        {
+          "title": "Momentum",
+          "target": 51,
+          "start": 51
+        },
+        {
+          "title": "Impulse",
+          "target": 51,
+          "start": 51
+        },
+        {
+          "title": "Work",
+          "target": 51,
+          "start": 51
+        },
+        {
+          "title": "Kinetic Energy",
+          "target": 52,
+          "start": 52
+        },
+        {
+          "title": "Potential Energy",
+          "target": 52,
+          "start": 52
+        },
+        {
+          "title": "Power",
+          "target": 52,
+          "start": 52
+        },
+        {
+          "title": "Pressure",
+          "target": 53,
+          "start": 53
+        },
+        {
+          "title": "Density",
+          "target": 53,
+          "start": 53
+        },
+        {
+          "title": "Hooke’s Law",
+          "target": 53,
+          "start": 53
+        },
+        {
+          "title": "Circular Motion",
+          "target": 54,
+          "start": 54
+        },
+        {
+          "title": "Gravitational Force",
+          "target": 55,
+          "start": 55
+        },
+        {
+          "title": "Simple Harmonic Motion",
+          "target": 56,
+          "start": 56
+        },
+        {
+          "title": "Projectile Motion",
+          "target": 57,
+          "start": 57
+        }
+      ]
+    },
+    {
+      "title": "Electricity · Electricity",
+      "target": 61,
+      "start": 61,
+      "sections": [
+        {
+          "title": "Coulomb’s Law",
+          "target": 61,
+          "start": 61
+        },
+        {
+          "title": "Electric Field Strength",
+          "target": 61,
+          "start": 61
+        },
+        {
+          "title": "Potential Difference",
+          "target": 61,
+          "start": 61
+        },
+        {
+          "title": "Resistance",
+          "target": 61,
+          "start": 61
+        },
+        {
+          "title": "Resistivity",
+          "target": 61,
+          "start": 61
+        },
+        {
+          "title": "Resistors in Series",
+          "target": 61,
+          "start": 61
+        },
+        {
+          "title": "Resistors in Parallel",
+          "target": 61,
+          "start": 61
+        },
+        {
+          "title": "Wheatstone Bridge",
+          "target": 61,
+          "start": 61
+        },
+        {
+          "title": "Joule’s Law",
+          "target": 61,
+          "start": 61
+        },
+        {
+          "title": "Instantaneous Power",
+          "target": 61,
+          "start": 61
+        },
+        {
+          "title": "Force on a Current",
+          "target": 61,
+          "start": 61
+        },
+        {
+          "title": "Force on a Charge",
+          "target": 61,
+          "start": 61
+        },
+        {
+          "title": "Alternating Voltage and Current",
+          "target": 62,
+          "start": 62
+        },
+        {
+          "title": "Capacitance",
+          "target": 62,
+          "start": 62
+        },
+        {
+          "title": "Parallel Plate Capacitor",
+          "target": 62,
+          "start": 62
+        },
+        {
+          "title": "Energy Stored in a Capacitor",
+          "target": 62,
+          "start": 62
+        },
+        {
+          "title": "Magnetic Flux",
+          "target": 62,
+          "start": 62
+        },
+        {
+          "title": "Transformer",
+          "target": 62,
+          "start": 62
+        }
+      ]
+    },
+    {
+      "title": "Radioactivity · Radioactivity",
+      "target": 63,
+      "start": 63,
+      "sections": [
+        {
+          "title": "Activity",
+          "target": 63,
+          "start": 63
+        },
+        {
+          "title": "Law of Radioactive Decay",
+          "target": 63,
+          "start": 63
+        },
+        {
+          "title": "Half-Life",
+          "target": 63,
+          "start": 63
+        },
+        {
+          "title": "Mass–Energy Equivalence",
+          "target": 63,
+          "start": 63
+        }
+      ]
+    },
+    {
+      "title": "Chemistry · Chemistry",
+      "target": 64,
+      "start": 64,
+      "sections": [
+        {
+          "title": "Standard Temperature",
+          "target": 64,
+          "start": 64
+        },
+        {
+          "title": "Standard Pressure",
+          "target": 64,
+          "start": 64
+        },
+        {
+          "title": "Triple Point of Water",
+          "target": 64,
+          "start": 64
+        },
+        {
+          "title": "Molar Volume",
+          "target": 64,
+          "start": 64
+        },
+        {
+          "title": "pH",
+          "target": 64,
+          "start": 64
+        },
+        {
+          "title": "Ionic Product of Water",
+          "target": 64,
+          "start": 64
+        },
+        {
+          "title": "Mole Definition",
+          "target": 64,
+          "start": 64
+        }
+      ]
+    },
+    {
+      "title": "SU p65 · Symbols & Units p65",
+      "target": 65,
+      "start": 65,
+      "sections": [
+        {
+          "title": "Acceleration",
+          "target": 65,
+          "start": 65
+        },
+        {
+          "title": "Activity",
+          "target": 65,
+          "start": 65
+        },
+        {
+          "title": "Amount of Substance",
+          "target": 65,
+          "start": 65
+        },
+        {
+          "title": "Angular Acceleration",
+          "target": 65,
+          "start": 65
+        },
+        {
+          "title": "Angular Displacement",
+          "target": 65,
+          "start": 65
+        },
+        {
+          "title": "Angular Velocity",
+          "target": 65,
+          "start": 65
+        },
+        {
+          "title": "Area",
+          "target": 65,
+          "start": 65
+        },
+        {
+          "title": "Avogadro Constant",
+          "target": 65,
+          "start": 65
+        }
+      ]
+    },
+    {
+      "title": "SU p66 · Symbols & Units p66",
+      "target": 66,
+      "start": 66,
+      "sections": [
+        {
+          "title": "Capacitance",
+          "target": 66,
+          "start": 66
+        },
+        {
+          "title": "Charge",
+          "target": 66,
+          "start": 66
+        },
+        {
+          "title": "Coefficient of Friction",
+          "target": 66,
+          "start": 66
+        },
+        {
+          "title": "Critical Angle",
+          "target": 66,
+          "start": 66
+        },
+        {
+          "title": "Current",
+          "target": 66,
+          "start": 66
+        },
+        {
+          "title": "Density",
+          "target": 66,
+          "start": 66
+        },
+        {
+          "title": "Displacement",
+          "target": 66,
+          "start": 66
+        },
+        {
+          "title": "Distance",
+          "target": 66,
+          "start": 66
+        }
+      ]
+    },
+    {
+      "title": "SU p67 · Symbols & Units p67",
+      "target": 67,
+      "start": 67,
+      "sections": [
+        {
+          "title": "Electric Field Strength",
+          "target": 67,
+          "start": 67
+        },
+        {
+          "title": "Electric Potential Difference",
+          "target": 67,
+          "start": 67
+        },
+        {
+          "title": "Electric Power",
+          "target": 67,
+          "start": 67
+        },
+        {
+          "title": "Electric Resistance",
+          "target": 67,
+          "start": 67
+        },
+        {
+          "title": "Electric Resistivity",
+          "target": 67,
+          "start": 67
+        },
+        {
+          "title": "Energy",
+          "target": 67,
+          "start": 67
+        },
+        {
+          "title": "Force",
+          "target": 67,
+          "start": 67
+        },
+        {
+          "title": "Frequency",
+          "target": 67,
+          "start": 67
+        }
+      ]
+    },
+    {
+      "title": "SU p68 · Symbols & Units p68",
+      "target": 68,
+      "start": 68,
+      "sections": [
+        {
+          "title": "Gravitational Constant",
+          "target": 68,
+          "start": 68
+        },
+        {
+          "title": "Gravitational Field Strength",
+          "target": 68,
+          "start": 68
+        },
+        {
+          "title": "Impulse",
+          "target": 68,
+          "start": 68
+        },
+        {
+          "title": "Intensity",
+          "target": 68,
+          "start": 68
+        },
+        {
+          "title": "Kinetic Energy",
+          "target": 68,
+          "start": 68
+        },
+        {
+          "title": "Length",
+          "target": 68,
+          "start": 68
+        },
+        {
+          "title": "Magnetic Flux",
+          "target": 68,
+          "start": 68
+        },
+        {
+          "title": "Mass",
+          "target": 68,
+          "start": 68
+        }
+      ]
+    },
+    {
+      "title": "SU p69 · Symbols & Units p69",
+      "target": 69,
+      "start": 69,
+      "sections": [
+        {
+          "title": "Momentum",
+          "target": 69,
+          "start": 69
+        },
+        {
+          "title": "Period",
+          "target": 69,
+          "start": 69
+        },
+        {
+          "title": "Planck Constant",
+          "target": 69,
+          "start": 69
+        },
+        {
+          "title": "Potential Energy",
+          "target": 69,
+          "start": 69
+        },
+        {
+          "title": "Power",
+          "target": 69,
+          "start": 69
+        },
+        {
+          "title": "Pressure",
+          "target": 69,
+          "start": 69
+        },
+        {
+          "title": "Resistance",
+          "target": 69,
+          "start": 69
+        },
+        {
+          "title": "Resistivity",
+          "target": 69,
+          "start": 69
+        }
+      ]
+    },
+    {
+      "title": "SU p70 · Symbols & Units p70",
+      "target": 70,
+      "start": 70,
+      "sections": [
+        {
+          "title": "Specific Heat Capacity",
+          "target": 70,
+          "start": 70
+        },
+        {
+          "title": "Speed",
+          "target": 70,
+          "start": 70
+        },
+        {
+          "title": "Spring Constant",
+          "target": 70,
+          "start": 70
+        },
+        {
+          "title": "Temperature",
+          "target": 70,
+          "start": 70
+        },
+        {
+          "title": "Time",
+          "target": 70,
+          "start": 70
+        },
+        {
+          "title": "Velocity",
+          "target": 70,
+          "start": 70
+        },
+        {
+          "title": "Volume",
+          "target": 70,
+          "start": 70
+        },
+        {
+          "title": "Work",
+          "target": 70,
+          "start": 70
+        }
+      ]
+    },
+    {
+      "title": "SU p71 · Symbols & Units p71",
+      "target": 71,
+      "start": 71,
+      "sections": [
+        {
+          "title": "Wavelength",
+          "target": 71,
+          "start": 71
+        },
+        {
+          "title": "Wave Speed",
+          "target": 71,
+          "start": 71
+        },
+        {
+          "title": "Weight",
+          "target": 71,
+          "start": 71
+        },
+        {
+          "title": "Young Modulus",
+          "target": 71,
+          "start": 71
+        },
+        {
+          "title": "Celsius Temperature",
+          "target": 71,
+          "start": 71
+        },
+        {
+          "title": "Solid Angle",
+          "target": 71,
+          "start": 71
+        }
+      ]
+    },
+    {
+      "title": "Electrical Circuit Symbols · Electrical Circuit Symbols",
+      "target": 72,
+      "start": 72,
+      "sections": [
+        {
+          "title": "Switches",
+          "target": 72,
+          "start": 72
+        },
+        {
+          "title": "Conductors",
+          "target": 73,
+          "start": 73
+        },
+        {
+          "title": "Power Supply",
+          "target": 73,
+          "start": 73
+        },
+        {
+          "title": "Resistors",
+          "target": 74,
+          "start": 74
+        },
+        {
+          "title": "Capacitors",
+          "target": 74,
+          "start": 74
+        },
+        {
+          "title": "Diodes",
+          "target": 75,
+          "start": 75
+        },
+        {
+          "title": "Meters",
+          "target": 75,
+          "start": 75
+        },
+        {
+          "title": "Transistors and Amplifiers",
+          "target": 76,
+          "start": 76
+        },
+        {
+          "title": "Audio Devices",
+          "target": 76,
+          "start": 76
+        },
+        {
+          "title": "Lamps",
+          "target": 77,
+          "start": 77
+        },
+        {
+          "title": "Other Devices",
+          "target": 77,
+          "start": 77
+        },
+        {
+          "title": "OR Gate",
+          "target": 78,
+          "start": 78
+        },
+        {
+          "title": "AND Gate",
+          "target": 78,
+          "start": 78
+        },
+        {
+          "title": "NOT Gate",
+          "target": 78,
+          "start": 78
+        },
+        {
+          "title": "NAND Gate",
+          "target": 78,
+          "start": 78
+        },
+        {
+          "title": "NOR Gate",
+          "target": 78,
+          "start": 78
+        }
+      ]
+    },
+    {
+      "title": "The Elements · The Elements",
+      "target": 79,
+      "start": 79,
+      "sections": [
+        {
+          "title": "Periodic Table of the Elements",
+          "target": 79,
+          "start": 79
+        },
+        {
+          "title": "Lanthanide Series",
+          "target": 81,
+          "start": 81
+        },
+        {
+          "title": "Actinide Series",
+          "target": 81,
+          "start": 81
+        }
+      ]
+    },
+    {
+      "title": "Table of Nuclides · Table of Nuclides",
+      "target": 82,
+      "start": 82,
+      "sections": []
+    },
+    {
+      "title": "Elements Sorted by Symbol · Elements Sorted by Symbol",
+      "target": 91,
+      "start": 91,
+      "sections": []
+    }
+  ],
+  "footerZone": true,
+  "classicUrl": "../ft/classic.html"
+}

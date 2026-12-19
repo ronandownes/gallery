@@ -1,0 +1,560 @@
+{
+  "id": "legacy-lca1",
+  "title": "LCA Maths 1",
+  "imageBase": "https://ronandownes.github.io/gallery/lca1/webp/",
+  "pages": [
+    {
+      "file": "001.webp"
+    },
+    {
+      "file": "002.webp"
+    },
+    {
+      "file": "003.webp"
+    },
+    {
+      "file": "004.webp"
+    },
+    {
+      "file": "005.webp"
+    },
+    {
+      "file": "006.webp"
+    },
+    {
+      "file": "007.webp"
+    },
+    {
+      "file": "008.webp"
+    },
+    {
+      "file": "009.webp"
+    },
+    {
+      "file": "010.webp"
+    },
+    {
+      "file": "011.webp"
+    },
+    {
+      "file": "012.webp"
+    },
+    {
+      "file": "013.webp"
+    },
+    {
+      "file": "014.webp"
+    },
+    {
+      "file": "015.webp"
+    },
+    {
+      "file": "016.webp"
+    },
+    {
+      "file": "017.webp"
+    },
+    {
+      "file": "018.webp"
+    },
+    {
+      "file": "019.webp"
+    },
+    {
+      "file": "020.webp"
+    },
+    {
+      "file": "021.webp"
+    },
+    {
+      "file": "022.webp"
+    },
+    {
+      "file": "023.webp"
+    },
+    {
+      "file": "024.webp"
+    },
+    {
+      "file": "025.webp"
+    },
+    {
+      "file": "026.webp"
+    },
+    {
+      "file": "027.webp"
+    },
+    {
+      "file": "028.webp"
+    },
+    {
+      "file": "029.webp"
+    },
+    {
+      "file": "030.webp"
+    },
+    {
+      "file": "031.webp"
+    },
+    {
+      "file": "032.webp"
+    },
+    {
+      "file": "033.webp"
+    },
+    {
+      "file": "034.webp"
+    },
+    {
+      "file": "035.webp"
+    },
+    {
+      "file": "036.webp"
+    },
+    {
+      "file": "037.webp"
+    },
+    {
+      "file": "038.webp"
+    },
+    {
+      "file": "039.webp"
+    },
+    {
+      "file": "040.webp"
+    },
+    {
+      "file": "041.webp"
+    },
+    {
+      "file": "042.webp"
+    },
+    {
+      "file": "043.webp"
+    },
+    {
+      "file": "044.webp"
+    },
+    {
+      "file": "045.webp"
+    },
+    {
+      "file": "046.webp"
+    },
+    {
+      "file": "047.webp"
+    },
+    {
+      "file": "048.webp"
+    },
+    {
+      "file": "049.webp"
+    },
+    {
+      "file": "050.webp"
+    },
+    {
+      "file": "051.webp"
+    },
+    {
+      "file": "052.webp"
+    },
+    {
+      "file": "053.webp"
+    },
+    {
+      "file": "054.webp"
+    },
+    {
+      "file": "055.webp"
+    },
+    {
+      "file": "056.webp"
+    },
+    {
+      "file": "057.webp"
+    },
+    {
+      "file": "058.webp"
+    },
+    {
+      "file": "059.webp"
+    },
+    {
+      "file": "060.webp"
+    },
+    {
+      "file": "061.webp"
+    },
+    {
+      "file": "062.webp"
+    },
+    {
+      "file": "063.webp"
+    },
+    {
+      "file": "064.webp"
+    },
+    {
+      "file": "065.webp"
+    },
+    {
+      "file": "066.webp"
+    },
+    {
+      "file": "067.webp"
+    },
+    {
+      "file": "068.webp"
+    },
+    {
+      "file": "069.webp"
+    },
+    {
+      "file": "070.webp"
+    },
+    {
+      "file": "071.webp"
+    },
+    {
+      "file": "072.webp"
+    },
+    {
+      "file": "073.webp"
+    },
+    {
+      "file": "074.webp"
+    },
+    {
+      "file": "075.webp"
+    },
+    {
+      "file": "076.webp"
+    },
+    {
+      "file": "077.webp"
+    },
+    {
+      "file": "078.webp"
+    },
+    {
+      "file": "079.webp"
+    },
+    {
+      "file": "080.webp"
+    },
+    {
+      "file": "081.webp"
+    },
+    {
+      "file": "082.webp"
+    },
+    {
+      "file": "083.webp"
+    },
+    {
+      "file": "084.webp"
+    },
+    {
+      "file": "085.webp"
+    },
+    {
+      "file": "086.webp"
+    },
+    {
+      "file": "087.webp"
+    },
+    {
+      "file": "088.webp"
+    },
+    {
+      "file": "089.webp"
+    },
+    {
+      "file": "090.webp"
+    },
+    {
+      "file": "091.webp"
+    },
+    {
+      "file": "092.webp"
+    },
+    {
+      "file": "093.webp"
+    },
+    {
+      "file": "094.webp"
+    },
+    {
+      "file": "095.webp"
+    },
+    {
+      "file": "096.webp"
+    },
+    {
+      "file": "097.webp"
+    },
+    {
+      "file": "098.webp"
+    },
+    {
+      "file": "099.webp"
+    },
+    {
+      "file": "100.webp"
+    },
+    {
+      "file": "101.webp"
+    },
+    {
+      "file": "102.webp"
+    },
+    {
+      "file": "103.webp"
+    },
+    {
+      "file": "104.webp"
+    },
+    {
+      "file": "105.webp"
+    },
+    {
+      "file": "106.webp"
+    },
+    {
+      "file": "107.webp"
+    },
+    {
+      "file": "108.webp"
+    },
+    {
+      "file": "109.webp"
+    },
+    {
+      "file": "110.webp"
+    },
+    {
+      "file": "111.webp"
+    },
+    {
+      "file": "112.webp"
+    },
+    {
+      "file": "113.webp"
+    },
+    {
+      "file": "114.webp"
+    },
+    {
+      "file": "115.webp"
+    },
+    {
+      "file": "116.webp"
+    },
+    {
+      "file": "117.webp"
+    },
+    {
+      "file": "118.webp"
+    },
+    {
+      "file": "119.webp"
+    },
+    {
+      "file": "120.webp"
+    },
+    {
+      "file": "121.webp"
+    },
+    {
+      "file": "122.webp"
+    },
+    {
+      "file": "123.webp"
+    },
+    {
+      "file": "124.webp"
+    },
+    {
+      "file": "125.webp"
+    },
+    {
+      "file": "126.webp"
+    }
+  ],
+  "captureCount": 126,
+  "pageOffset": 0,
+  "legacy": true,
+  "contents": [],
+  "legacyToc": [
+    {
+      "title": "COVER · Cover & Front Matter",
+      "target": 1,
+      "start": 1,
+      "sections": []
+    },
+    {
+      "title": "01 · Researching and Planning",
+      "target": 4,
+      "start": 4,
+      "sections": [
+        {
+          "title": "1.1 To investigate how life expectancy in Ireland has changed over time",
+          "target": 4,
+          "start": 4
+        },
+        {
+          "title": "1.2 To compare the rainfall in Limerick and Samara",
+          "target": 8,
+          "start": 8
+        },
+        {
+          "title": "1.3 To find out which supermarket offers the best value for money",
+          "target": 13,
+          "start": 13
+        },
+        {
+          "title": "1.4 To investigate the change in the height of students from 1st year to 4th year",
+          "target": 18,
+          "start": 18
+        },
+        {
+          "title": "1.5 To compare this week's weather forecast for Dublin and Rome",
+          "target": 23,
+          "start": 23
+        },
+        {
+          "title": "1.6 To determine the most popular type of student mobile phone",
+          "target": 27,
+          "start": 27
+        },
+        {
+          "title": "1.7 To investigate the rate at which hot water cools in various containers",
+          "target": 31,
+          "start": 31
+        },
+        {
+          "title": "1.8 To identify the most popular colour in a box of Smarties",
+          "target": 36,
+          "start": 36
+        },
+        {
+          "title": "1.9 To investigate Apple's sales figures for three products",
+          "target": 40,
+          "start": 40
+        },
+        {
+          "title": "1.10 To investigate and use a histogram",
+          "target": 44,
+          "start": 44
+        },
+        {
+          "title": "1.11 To calculate the mean, mode, median and range of the number of red Skittles in a bag",
+          "target": 48,
+          "start": 48
+        },
+        {
+          "title": "1.12 To examine how graphs can be misleading",
+          "target": 53,
+          "start": 53
+        },
+        {
+          "title": "1.13 To select the best type of graph to represent your data",
+          "target": 57,
+          "start": 57
+        }
+      ]
+    },
+    {
+      "title": "02 · Budgeting",
+      "target": 61,
+      "start": 61,
+      "sections": [
+        {
+          "title": "2.1 To prepare a budget for furnishing a child's bedroom",
+          "target": 61,
+          "start": 61
+        },
+        {
+          "title": "2.2 To investigate the use of scale drawings",
+          "target": 66,
+          "start": 66
+        },
+        {
+          "title": "2.3 To investigate floor covering options for a child's bedroom",
+          "target": 70,
+          "start": 70
+        },
+        {
+          "title": "2.4 To investigate a playground design by measuring various shapes",
+          "target": 74,
+          "start": 74
+        },
+        {
+          "title": "2.5 To design and budget for a mural for a child's bedroom using simple shapes",
+          "target": 79,
+          "start": 79
+        },
+        {
+          "title": "2.6 To design and price the materials needed to make stage props",
+          "target": 84,
+          "start": 84
+        },
+        {
+          "title": "2.7 To make a 3D cube from a 2D net",
+          "target": 89,
+          "start": 89
+        },
+        {
+          "title": "2.8 To make a 3D rectangular box from a 2D net",
+          "target": 93,
+          "start": 93
+        },
+        {
+          "title": "2.9 To continue the investigation of 3D shapes",
+          "target": 97,
+          "start": 97
+        },
+        {
+          "title": "2.10 To create a class design with 3D shapes",
+          "target": 101,
+          "start": 101
+        },
+        {
+          "title": "2.11 To explore the volume of regular shapes",
+          "target": 104,
+          "start": 104
+        },
+        {
+          "title": "2.12 To investigate the nature of angles",
+          "target": 109,
+          "start": 109
+        },
+        {
+          "title": "2.13 To investigate Pythagoras' theorem",
+          "target": 114,
+          "start": 114
+        },
+        {
+          "title": "2.14 Student-designed case study",
+          "target": 119,
+          "start": 119
+        }
+      ]
+    },
+    {
+      "title": "03 · Module 1 Key Assignment",
+      "target": 124,
+      "start": 124,
+      "sections": [
+        {
+          "title": "3.1 Sign-off sheet",
+          "target": 124,
+          "start": 124
+        }
+      ]
+    }
+  ],
+  "footerZone": true,
+  "classicUrl": "../lca1/classic.html"
+}
