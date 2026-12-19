@@ -1,1 +1,3307 @@
-{"imageBase":"https://raw.githubusercontent.com/ronandownes/gallery/capture-tthl2-ef1d4e7423/webp/","contents":[5,6,7,8,9],"chapters":[{"title":"Algebra 1","start":1,"target":11,"contentsPage":5,"rect":[0.065,0.1497,0.627,0.016]},{"title":"Factors","start":25,"target":35,"contentsPage":5,"rect":[0.065,0.3668,0.912,0.016]},{"title":"Sets","start":38,"target":48,"contentsPage":5,"rect":[0.065,0.5278,0.912,0.016]},{"title":"Applied Arithmetic","start":62,"target":72,"contentsPage":5,"rect":[0.065,0.6697,0.912,0.016]},{"title":"Statistics 1 - Collecting Data","start":91,"target":101,"contentsPage":5,"rect":[0.065,0.8307,0.912,0.016]},{"title":"Perimeter, Area, Volume","start":107,"target":117,"contentsPage":6,"rect":[0.065,0.0591,0.882,0.016]},{"title":"Statistics 2 - Averages and Variability","start":142,"target":152,"contentsPage":6,"rect":[0.065,0.2388,0.882,0.016]},{"title":"Geometry 1 - Triangles, Quadrilaterals, Theorems","start":165,"target":175,"contentsPage":6,"rect":[0.065,0.3997,0.882,0.016]},{"title":"Probability","start":199,"target":209,"contentsPage":6,"rect":[0.065,0.5801,0.882,0.016]},{"title":"10. Simultaneous Equations","start":235,"target":245,"contentsPage":6,"rect":[0.065,0.7778,0.882,0.016]},{"title":"11 Coordinate Geometry - the Line","start":247,"target":257,"contentsPage":7,"rect":[0.065,0.0591,0.892,0.016]},{"title":"12 Ratio, Time, Speed","start":281,"target":291,"contentsPage":7,"rect":[0.065,0.2768,0.892,0.016]},{"title":"13. Statistics 3 - Presenting Data","start":297,"target":307,"contentsPage":7,"rect":[0.065,0.3997,0.892,0.016]},{"title":"14 Indices - Standard form - Surds","start":325,"target":335,"contentsPage":7,"rect":[0.065,0.5604,0.892,0.016]},{"title":"15 Quadratic Equations","start":350,"target":360,"contentsPage":7,"rect":[0.065,0.7591,0.892,0.016]},{"title":"16 Geometry 2 - Similar Triangles, Circles, Theorems","start":364,"target":374,"contentsPage":8,"rect":[0.065,0.0591,0.882,0.016]},{"title":"17 Cylinder, Sphere","start":395,"target":405,"contentsPage":8,"rect":[0.065,0.2014,0.882,0.016]},{"title":"18 Patterns and Sequences","start":412,"target":422,"contentsPage":8,"rect":[0.065,0.3243,0.882,0.016]},{"title":"19 Functions","start":442,"target":452,"contentsPage":8,"rect":[0.065,0.523,0.882,0.016]},{"title":"20. Drawing and Interpreting Real-life Graphs","start":461,"target":471,"contentsPage":8,"rect":[0.065,0.6649,0.882,0.016]},{"title":"21 Algebra 2","start":479,"target":489,"contentsPage":9,"rect":[0.065,0.0594,0.892,0.016]},{"title":"22 Trigonometry","start":497,"target":507,"contentsPage":9,"rect":[0.065,0.2204,0.892,0.016]},{"title":"23 Graphing functions","start":523,"target":533,"contentsPage":9,"rect":[0.065,0.381,0.892,0.016]},{"title":"24. Geometry 3 - Transformations, Constructions","start":553,"target":563,"contentsPage":9,"rect":[0.065,0.5417,0.892,0.016]},{"title":"Answers","start":584,"target":594,"contentsPage":9,"rect":[0.065,0.703,0.892,0.016]}],"entries":[{"title":"Algebra 1","start":1,"target":11,"contentsPage":5,"rect":[0.065,0.1497,0.627,0.016]},{"title":"1.1 Simplifying expressions","start":1,"target":11,"contentsPage":5,"rect":[0.065,0.1714,0.627,0.016]},{"title":"1.2 Removing brackets","start":3,"target":13,"contentsPage":5,"rect":[0.065,0.1904,0.627,0.016]},{"title":"1.3 Evaluating expressions","start":6,"target":16,"contentsPage":5,"rect":[0.065,0.2094,0.627,0.016]},{"title":"1.4 Solving linear equations","start":8,"target":18,"contentsPage":5,"rect":[0.065,0.2278,0.627,0.016]},{"title":"1.5 Solving problems using linear equations","start":10,"target":20,"contentsPage":5,"rect":[0.065,0.2465,0.892,0.016]},{"title":"1.6 Algebraic division","start":13,"target":23,"contentsPage":5,"rect":[0.065,0.2655,0.892,0.016]},{"title":"17 Plotting numbers on the number line","start":15,"target":25,"contentsPage":5,"rect":[0.065,0.2846,0.892,0.016]},{"title":"1.8 Solving inequalities","start":19,"target":29,"contentsPage":5,"rect":[0.065,0.3036,0.892,0.016]},{"title":"Test Yourself 1","start":22,"target":32,"contentsPage":5,"rect":[0.065,0.322,0.892,0.016]},{"title":"Assignment","start":24,"target":34,"contentsPage":5,"rect":[0.065,0.341,0.892,0.016]},{"title":"Factors","start":25,"target":35,"contentsPage":5,"rect":[0.065,0.3668,0.912,0.016]},{"title":"2.1 with factors","start":25,"target":35,"contentsPage":5,"rect":[0.065,0.3833,0.892,0.016]},{"title":"2.2 Factorising by grouping terms","start":27,"target":37,"contentsPage":5,"rect":[0.065,0.4081,0.892,0.016]},{"title":"2.3 Difference of two squares","start":29,"target":39,"contentsPage":5,"rect":[0.065,0.4265,0.892,0.016]},{"title":"2.4 Factorising quadratic expressions","start":32,"target":42,"contentsPage":5,"rect":[0.065,0.4455,0.892,0.016]},{"title":"2.5 Using factors to simplify algebraic fractions","start":35,"target":45,"contentsPage":5,"rect":[0.065,0.4639,0.892,0.016]},{"title":"Test Yourself 2","start":36,"target":46,"contentsPage":5,"rect":[0.065,0.4833,0.892,0.016]},{"title":"Assignment","start":37,"target":47,"contentsPage":5,"rect":[0.065,0.5023,0.892,0.016]},{"title":"Sets","start":38,"target":48,"contentsPage":5,"rect":[0.065,0.5278,0.912,0.016]},{"title":"3.1 Revision of sets terminology","start":38,"target":48,"contentsPage":5,"rect":[0.065,0.5497,0.892,0.016]},{"title":"3.2 Set difference","start":43,"target":53,"contentsPage":5,"rect":[0.065,0.5685,0.892,0.016]},{"title":"3.3 Venn diagrams involving three sets","start":46,"target":56,"contentsPage":5,"rect":[0.065,0.5875,0.892,0.016]},{"title":"3.4 Solving problems using three sets","start":52,"target":62,"contentsPage":5,"rect":[0.065,0.6065,0.892,0.016]},{"title":"Test Yourself 3","start":58,"target":68,"contentsPage":5,"rect":[0.065,0.6252,0.892,0.016]},{"title":"Assignment","start":61,"target":71,"contentsPage":5,"rect":[0.065,0.6443,0.892,0.016]},{"title":"Applied Arithmetic","start":62,"target":72,"contentsPage":5,"rect":[0.065,0.6697,0.912,0.016]},{"title":"41 VAT - profit and loss","start":62,"target":72,"contentsPage":5,"rect":[0.065,0.6917,0.892,0.016]},{"title":"4.2 Household bills","start":67,"target":77,"contentsPage":5,"rect":[0.065,0.7107,0.892,0.016]},{"title":"43 Income tax","start":70,"target":80,"contentsPage":5,"rect":[0.065,0.7297,0.892,0.016]},{"title":"44 Currency exchange","start":77,"target":87,"contentsPage":5,"rect":[0.065,0.7488,0.892,0.016]},{"title":"45 Compound interest","start":80,"target":90,"contentsPage":5,"rect":[0.065,0.7675,0.892,0.016]},{"title":"Test Yourself 4","start":87,"target":97,"contentsPage":5,"rect":[0.065,0.7859,0.892,0.016]},{"title":"Assignment","start":90,"target":100,"contentsPage":5,"rect":[0.065,0.8052,0.892,0.016]},{"title":"Statistics 1 - Collecting Data","start":91,"target":101,"contentsPage":5,"rect":[0.065,0.8307,0.912,0.016]},{"title":"5.1 Statistical questions","start":91,"target":101,"contentsPage":5,"rect":[0.065,0.853,0.892,0.016]},{"title":"5.2 Sampling","start":100,"target":110,"contentsPage":5,"rect":[0.065,0.872,0.882,0.016]},{"title":"Test Yourself 5","start":104,"target":114,"contentsPage":5,"rect":[0.065,0.8904,0.882,0.016]},{"title":"Assignment","start":106,"target":116,"contentsPage":5,"rect":[0.065,0.9094,0.882,0.016]},{"title":"Perimeter, Area, Volume","start":107,"target":117,"contentsPage":6,"rect":[0.065,0.0591,0.882,0.016]},{"title":"6.1 Review of perimeter and area","start":107,"target":117,"contentsPage":6,"rect":[0.065,0.0807,0.862,0.016]},{"title":"6.2 Area of parallelogram","start":111,"target":121,"contentsPage":6,"rect":[0.065,0.0997,0.862,0.016]},{"title":"6.3 Area and circumference of a circle","start":114,"target":124,"contentsPage":6,"rect":[0.065,0.1188,0.862,0.016]},{"title":"6.4 Rectangular solids","start":122,"target":132,"contentsPage":6,"rect":[0.065,0.1375,0.862,0.016]},{"title":"6.5 Prisms","start":129,"target":139,"contentsPage":6,"rect":[0.065,0.1562,0.862,0.016]},{"title":"6.6 Scale drawing","start":134,"target":144,"contentsPage":6,"rect":[0.065,0.1752,0.862,0.016]},{"title":"Test Yourself 6","start":138,"target":148,"contentsPage":6,"rect":[0.065,0.1943,0.862,0.016]},{"title":"Assignment","start":141,"target":151,"contentsPage":6,"rect":[0.065,0.2133,0.862,0.016]},{"title":"Statistics 2 - Averages and Variability","start":142,"target":152,"contentsPage":6,"rect":[0.065,0.2388,0.882,0.016]},{"title":"7.1 Summary statistics","start":142,"target":152,"contentsPage":6,"rect":[0.065,0.2607,0.862,0.016]},{"title":"7.2 The mean","start":146,"target":156,"contentsPage":6,"rect":[0.065,0.2794,0.862,0.016]},{"title":"7.3 Which average to use?","start":149,"target":159,"contentsPage":6,"rect":[0.065,0.2985,0.862,0.016]},{"title":"74 Frequency tables","start":152,"target":162,"contentsPage":6,"rect":[0.065,0.3175,0.862,0.016]},{"title":"75 Range and variability","start":159,"target":169,"contentsPage":6,"rect":[0.065,0.3362,0.862,0.016]},{"title":"Test Yourself 7","start":162,"target":172,"contentsPage":6,"rect":[0.065,0.3549,0.862,0.016]},{"title":"Assignment","start":164,"target":174,"contentsPage":6,"rect":[0.065,0.3739,0.862,0.016]},{"title":"Geometry 1 - Triangles, Quadrilaterals, Theorems","start":165,"target":175,"contentsPage":6,"rect":[0.065,0.3997,0.882,0.016]},{"title":"8.1 Revision of lines and angles","start":165,"target":175,"contentsPage":6,"rect":[0.065,0.4217,0.862,0.016]},{"title":"8.2 Angles of a triangle","start":168,"target":178,"contentsPage":6,"rect":[0.065,0.4407,0.862,0.016]},{"title":"8.3 Quadrilaterals","start":173,"target":183,"contentsPage":6,"rect":[0.065,0.4594,0.862,0.016]},{"title":"8.4 Congruent triangles","start":177,"target":187,"contentsPage":6,"rect":[0.065,0.4785,0.862,0.016]},{"title":"8.5 The theorem of Pythagoras","start":184,"target":194,"contentsPage":6,"rect":[0.065,0.4972,0.862,0.016]},{"title":"8.6 Understanding formal proofs of theorems 1, 2, 3, 5, 10, 13, 15","start":191,"target":201,"contentsPage":6,"rect":[0.065,0.5159,0.862,0.016]},{"title":"Test Yourself 8","start":195,"target":205,"contentsPage":6,"rect":[0.065,0.5349,0.862,0.016]},{"title":"Assignment","start":198,"target":208,"contentsPage":6,"rect":[0.065,0.5539,0.862,0.016]},{"title":"Probability","start":199,"target":209,"contentsPage":6,"rect":[0.065,0.5801,0.882,0.016]},{"title":"9.1 Revision of listing outcomes","start":199,"target":209,"contentsPage":6,"rect":[0.065,0.6014,0.862,0.016]},{"title":"9.2 Chance and the probability scale","start":203,"target":213,"contentsPage":6,"rect":[0.065,0.6204,0.862,0.016]},{"title":"9.3 Probability and equally likely outcomes","start":206,"target":216,"contentsPage":6,"rect":[0.065,0.6391,0.862,0.016]},{"title":"9.4 Two events — use of sample spaces: tree diagrams/two-way tables","start":212,"target":222,"contentsPage":6,"rect":[0.065,0.6581,0.862,0.016]},{"title":"9.5 Estimating probabilities from experiments","start":215,"target":225,"contentsPage":6,"rect":[0.065,0.6768,0.862,0.016]},{"title":"9.6 Probability using Venn diagrams","start":222,"target":232,"contentsPage":6,"rect":[0.065,0.6955,0.862,0.016]},{"title":"9.7 Tree diagrams - probability of multiple events","start":225,"target":235,"contentsPage":6,"rect":[0.065,0.7146,0.862,0.016]},{"title":"Test Yourself 9","start":229,"target":239,"contentsPage":6,"rect":[0.065,0.7336,0.862,0.016]},{"title":"Assignment","start":234,"target":244,"contentsPage":6,"rect":[0.065,0.7526,0.862,0.016]},{"title":"10. Simultaneous Equations","start":235,"target":245,"contentsPage":6,"rect":[0.065,0.7778,0.882,0.016]},{"title":"10.1 Solving simultaneous equations","start":235,"target":245,"contentsPage":6,"rect":[0.065,0.8001,0.862,0.016]},{"title":"10.2 Solving simultaneous equations graphically","start":238,"target":248,"contentsPage":6,"rect":[0.065,0.8188,0.862,0.016]},{"title":"Test Yourself 10","start":244,"target":254,"contentsPage":6,"rect":[0.065,0.8378,0.862,0.016]},{"title":"Assignment","start":246,"target":256,"contentsPage":6,"rect":[0.065,0.8572,0.862,0.016]},{"title":"11 Coordinate Geometry - the Line","start":247,"target":257,"contentsPage":7,"rect":[0.065,0.0591,0.892,0.016]},{"title":"11.1 Distance and mid-point formulae","start":247,"target":257,"contentsPage":7,"rect":[0.065,0.0807,0.882,0.016]},{"title":"11.2 The slope of a line","start":251,"target":261,"contentsPage":7,"rect":[0.065,0.0997,0.882,0.016]},{"title":"11.3 The equation of a line","start":257,"target":267,"contentsPage":7,"rect":[0.065,0.1188,0.882,0.016]},{"title":"11.4 The equation y= mx +c","start":260,"target":270,"contentsPage":7,"rect":[0.065,0.1375,0.882,0.016]},{"title":"11.5 Parallel and perpendicular lines","start":264,"target":274,"contentsPage":7,"rect":[0.065,0.1562,0.882,0.016]},{"title":"11.6 Graphing lines","start":266,"target":276,"contentsPage":7,"rect":[0.065,0.1752,0.882,0.016]},{"title":"11.7 Intersection of two lines","start":270,"target":280,"contentsPage":7,"rect":[0.065,0.1939,0.882,0.016]},{"title":"11.8 Rates of change","start":272,"target":282,"contentsPage":7,"rect":[0.065,0.213,0.882,0.016]},{"title":"Test Yourself 11","start":276,"target":286,"contentsPage":7,"rect":[0.065,0.2317,0.882,0.016]},{"title":"Assignment","start":280,"target":290,"contentsPage":7,"rect":[0.065,0.2507,0.882,0.016]},{"title":"12 Ratio, Time, Speed","start":281,"target":291,"contentsPage":7,"rect":[0.065,0.2768,0.892,0.016]},{"title":"12.1 Ratio and proportion","start":281,"target":291,"contentsPage":7,"rect":[0.065,0.2985,0.882,0.016]},{"title":"12.2 Times and timetables","start":287,"target":297,"contentsPage":7,"rect":[0.065,0.3175,0.882,0.016]},{"title":"12.3. Speed, distance, time","start":290,"target":300,"contentsPage":7,"rect":[0.065,0.3362,0.882,0.016]},{"title":"Test Yourself 12","start":294,"target":304,"contentsPage":7,"rect":[0.065,0.3549,0.882,0.016]},{"title":"Assignment","start":296,"target":306,"contentsPage":7,"rect":[0.065,0.3739,0.882,0.016]},{"title":"13. Statistics 3 - Presenting Data","start":297,"target":307,"contentsPage":7,"rect":[0.065,0.3997,0.892,0.016]},{"title":"13.1 Revision of line plots and bar charts","start":297,"target":307,"contentsPage":7,"rect":[0.065,0.4217,0.882,0.016]},{"title":"13.2 Pie charts","start":302,"target":312,"contentsPage":7,"rect":[0.065,0.4407,0.882,0.016]},{"title":"13.3 Histograms","start":306,"target":316,"contentsPage":7,"rect":[0.065,0.4597,0.882,0.016]},{"title":"13.4 Stem and leaf plots","start":310,"target":320,"contentsPage":7,"rect":[0.065,0.4781,0.882,0.016]},{"title":"13.5 Misleading graphs","start":317,"target":327,"contentsPage":7,"rect":[0.065,0.4972,0.882,0.016]},{"title":"Test Yourself 13","start":320,"target":330,"contentsPage":7,"rect":[0.065,0.5159,0.882,0.016]},{"title":"Assignment","start":324,"target":334,"contentsPage":7,"rect":[0.065,0.5352,0.882,0.016]},{"title":"14 Indices - Standard form - Surds","start":325,"target":335,"contentsPage":7,"rect":[0.065,0.5604,0.892,0.016]},{"title":"14.1 The law of indices","start":325,"target":335,"contentsPage":7,"rect":[0.065,0.5826,0.882,0.016]},{"title":"14.2 Fractional indices","start":328,"target":338,"contentsPage":7,"rect":[0.065,0.6014,0.882,0.016]},{"title":"14.3 Equations involving indices","start":330,"target":340,"contentsPage":7,"rect":[0.065,0.6204,0.882,0.016]},{"title":"14.4 Irrational numbers - surds","start":333,"target":343,"contentsPage":7,"rect":[0.065,0.6391,0.882,0.016]},{"title":"14.5 Numbers in standard form","start":337,"target":347,"contentsPage":7,"rect":[0.065,0.6581,0.882,0.016]},{"title":"14.6 Significant numbers - approximation","start":341,"target":351,"contentsPage":7,"rect":[0.065,0.6768,0.882,0.016]},{"title":"14.7 Using a calculator","start":344,"target":354,"contentsPage":7,"rect":[0.065,0.6955,0.882,0.016]},{"title":"Test Yourself 14","start":347,"target":357,"contentsPage":7,"rect":[0.065,0.7146,0.882,0.016]},{"title":"Assignment","start":349,"target":359,"contentsPage":7,"rect":[0.065,0.7339,0.882,0.016]},{"title":"15 Quadratic Equations","start":350,"target":360,"contentsPage":7,"rect":[0.065,0.7591,0.892,0.016]},{"title":"15.1 Solving quadratic equations using factors","start":350,"target":360,"contentsPage":7,"rect":[0.065,0.7814,0.882,0.016]},{"title":"15.2 Using the quadratic formula","start":354,"target":364,"contentsPage":7,"rect":[0.065,0.8001,0.882,0.016]},{"title":"15.3 Problems leading to quadratic equations","start":356,"target":366,"contentsPage":7,"rect":[0.065,0.8188,0.882,0.016]},{"title":"15.4 Forming a quadratic equation given its roots","start":359,"target":369,"contentsPage":7,"rect":[0.065,0.8378,0.882,0.016]},{"title":"Test Yourself 15","start":361,"target":371,"contentsPage":7,"rect":[0.065,0.8568,0.882,0.016]},{"title":"Assignment","start":363,"target":373,"contentsPage":7,"rect":[0.065,0.8759,0.882,0.016]},{"title":"16 Geometry 2 - Similar Triangles, Circles, Theorems","start":364,"target":374,"contentsPage":8,"rect":[0.065,0.0591,0.882,0.016]},{"title":"16.1 Similar triangles","start":364,"target":374,"contentsPage":8,"rect":[0.065,0.081,0.862,0.016]},{"title":"16.2 Transversals and triangles","start":371,"target":381,"contentsPage":8,"rect":[0.065,0.0997,0.862,0.016]},{"title":"16.3 Angles and circles","start":377,"target":387,"contentsPage":8,"rect":[0.065,0.1188,0.862,0.016]},{"title":"16.4 Understanding proofs of theorems 4, 6, 9, 14, 19","start":386,"target":396,"contentsPage":8,"rect":[0.065,0.1375,0.862,0.016]},{"title":"Test Yourself 16","start":390,"target":400,"contentsPage":8,"rect":[0.065,0.1562,0.862,0.016]},{"title":"Assignment","start":394,"target":404,"contentsPage":8,"rect":[0.065,0.1752,0.862,0.016]},{"title":"17 Cylinder, Sphere","start":395,"target":405,"contentsPage":8,"rect":[0.065,0.2014,0.882,0.016]},{"title":"17.1 The cylinder","start":395,"target":405,"contentsPage":8,"rect":[0.065,0.223,0.862,0.016]},{"title":"17.2 The sphere and hemisphere","start":399,"target":409,"contentsPage":8,"rect":[0.065,0.242,0.862,0.016]},{"title":"17.3 Rates of flow","start":405,"target":415,"contentsPage":8,"rect":[0.065,0.2607,0.862,0.016]},{"title":"Test Yourself 17","start":407,"target":417,"contentsPage":8,"rect":[0.065,0.2794,0.862,0.016]},{"title":"Assignment","start":411,"target":421,"contentsPage":8,"rect":[0.065,0.2985,0.862,0.016]},{"title":"18 Patterns and Sequences","start":412,"target":422,"contentsPage":8,"rect":[0.065,0.3243,0.882,0.016]},{"title":"18.1 Sequences","start":412,"target":422,"contentsPage":8,"rect":[0.065,0.3465,0.862,0.016]},{"title":"18.2 Repeating patterns","start":417,"target":427,"contentsPage":8,"rect":[0.065,0.3655,0.862,0.016]},{"title":"18.3 Linear sequences","start":419,"target":429,"contentsPage":8,"rect":[0.065,0.3839,0.862,0.016]},{"title":"18.4 Finding the nth term T,, of a linear sequence","start":422,"target":432,"contentsPage":8,"rect":[0.065,0.4026,0.862,0.016]},{"title":"18.5 Sequences (linear) formed from shapes","start":424,"target":434,"contentsPage":8,"rect":[0.065,0.4217,0.862,0.016]},{"title":"18.6 Quadratic sequences","start":428,"target":438,"contentsPage":8,"rect":[0.065,0.4407,0.862,0.016]},{"title":"18.7 Graphing sequences","start":431,"target":441,"contentsPage":8,"rect":[0.065,0.4597,0.862,0.016]},{"title":"Test Yourself 18","start":438,"target":448,"contentsPage":8,"rect":[0.065,0.4781,0.862,0.016]},{"title":"Assignment","start":441,"target":451,"contentsPage":8,"rect":[0.065,0.4972,0.862,0.016]},{"title":"19 Functions","start":442,"target":452,"contentsPage":8,"rect":[0.065,0.523,0.882,0.016]},{"title":"19.1 Functions","start":442,"target":452,"contentsPage":8,"rect":[0.065,0.5449,0.862,0.016]},{"title":"19.2 Mapping diagrams","start":444,"target":454,"contentsPage":8,"rect":[0.065,0.5643,0.862,0.016]},{"title":"19.3 Notation for functions","start":449,"target":459,"contentsPage":8,"rect":[0.065,0.5826,0.862,0.016]},{"title":"19.4 Finding coefficients of functions","start":452,"target":462,"contentsPage":8,"rect":[0.065,0.6014,0.862,0.016]},{"title":"Test Yourself 19","start":458,"target":468,"contentsPage":8,"rect":[0.065,0.6204,0.862,0.016]},{"title":"Assignment","start":460,"target":470,"contentsPage":8,"rect":[0.065,0.6394,0.862,0.016]},{"title":"20. Drawing and Interpreting Real-life Graphs","start":461,"target":471,"contentsPage":8,"rect":[0.065,0.6649,0.882,0.016]},{"title":"20.1 Distance-time graphs","start":461,"target":471,"contentsPage":8,"rect":[0.065,0.6872,0.862,0.016]},{"title":"20.2 Directly proportional graphs","start":467,"target":477,"contentsPage":8,"rect":[0.065,0.7062,0.862,0.016]},{"title":"20.3 Real-life graphs","start":472,"target":482,"contentsPage":8,"rect":[0.065,0.7246,0.862,0.016]},{"title":"Assignment","start":477,"target":487,"contentsPage":8,"rect":[0.065,0.7436,0.862,0.016]},{"title":"21 Algebra 2","start":479,"target":489,"contentsPage":9,"rect":[0.065,0.0594,0.892,0.016]},{"title":"21.1 Adding algebraic fractions","start":479,"target":489,"contentsPage":9,"rect":[0.065,0.0807,0.882,0.016]},{"title":"21.2 Solving equations involving fractions","start":482,"target":492,"contentsPage":9,"rect":[0.065,0.0997,0.882,0.016]},{"title":"21.3 Solving problems involving fractions","start":484,"target":494,"contentsPage":9,"rect":[0.065,0.1188,0.882,0.016]},{"title":"21.4 Rearranging formulae","start":487,"target":497,"contentsPage":9,"rect":[0.065,0.1375,0.882,0.016]},{"title":"21.5 Evaluating and writing formulae","start":489,"target":499,"contentsPage":9,"rect":[0.065,0.1562,0.882,0.016]},{"title":"Test Yourself 21","start":493,"target":503,"contentsPage":9,"rect":[0.065,0.1752,0.882,0.016]},{"title":"Assignment","start":496,"target":506,"contentsPage":9,"rect":[0.065,0.1943,0.882,0.016]},{"title":"22 Trigonometry","start":497,"target":507,"contentsPage":9,"rect":[0.065,0.2204,0.892,0.016]},{"title":"22.1 The theorem of Pythagoras","start":497,"target":507,"contentsPage":9,"rect":[0.065,0.242,0.882,0.016]},{"title":"22.2 Sine, cosine and tangent ratios","start":501,"target":511,"contentsPage":9,"rect":[0.065,0.2607,0.882,0.016]},{"title":"22.3 Using a calculator to find ratios and angles","start":504,"target":514,"contentsPage":9,"rect":[0.065,0.2794,0.882,0.016]},{"title":"22.4 Solving right-angled triangles","start":507,"target":517,"contentsPage":9,"rect":[0.065,0.2985,0.882,0.016]},{"title":"22.5 Using trigonometry to solve problems","start":512,"target":522,"contentsPage":9,"rect":[0.065,0.3175,0.882,0.016]},{"title":"Test Yourself 22","start":518,"target":528,"contentsPage":9,"rect":[0.065,0.3362,0.882,0.016]},{"title":"Assignment","start":522,"target":532,"contentsPage":9,"rect":[0.065,0.3552,0.882,0.016]},{"title":"23 Graphing functions","start":523,"target":533,"contentsPage":9,"rect":[0.065,0.381,0.892,0.016]},{"title":"23.1 Graphing linear functions","start":523,"target":533,"contentsPage":9,"rect":[0.065,0.4026,0.882,0.016]},{"title":"23.2 Graphs of quadratic functions","start":528,"target":538,"contentsPage":9,"rect":[0.065,0.4217,0.882,0.016]},{"title":"23.3 Using quadratic graphs","start":532,"target":542,"contentsPage":9,"rect":[0.065,0.441,0.882,0.016]},{"title":"23.4 Quadratic graphs and real-life problems","start":541,"target":551,"contentsPage":9,"rect":[0.065,0.4594,0.882,0.016]},{"title":"23.5 Graphs of exponential functions","start":544,"target":554,"contentsPage":9,"rect":[0.065,0.4781,0.882,0.016]},{"title":"Test Yourself 23","start":548,"target":558,"contentsPage":9,"rect":[0.065,0.4972,0.882,0.016]},{"title":"Assignment","start":551,"target":561,"contentsPage":9,"rect":[0.065,0.5159,0.882,0.016]},{"title":"24. Geometry 3 - Transformations, Constructions","start":553,"target":563,"contentsPage":9,"rect":[0.065,0.5417,0.892,0.016]},{"title":"24.1 Transformation geometry","start":553,"target":563,"contentsPage":9,"rect":[0.065,0.5639,0.882,0.016]},{"title":"24.2 Symmetries","start":557,"target":567,"contentsPage":9,"rect":[0.065,0.583,0.882,0.016]},{"title":"24.3 Rotation","start":564,"target":574,"contentsPage":9,"rect":[0.065,0.6014,0.882,0.016]},{"title":"24.4 Constructions 1","start":568,"target":578,"contentsPage":9,"rect":[0.065,0.6204,0.882,0.016]},{"title":"24.5 Constructing triangles and rectangles","start":575,"target":585,"contentsPage":9,"rect":[0.065,0.6391,0.882,0.016]},{"title":"Test Yourself 24","start":581,"target":591,"contentsPage":9,"rect":[0.065,0.6581,0.882,0.016]},{"title":"Assignment","start":583,"target":593,"contentsPage":9,"rect":[0.065,0.6772,0.882,0.016]},{"title":"Answers","start":584,"target":594,"contentsPage":9,"rect":[0.065,0.703,0.892,0.016]}],"answers":[{"from":11,"to":12,"target":594},{"from":13,"to":15,"target":594},{"from":16,"to":17,"target":594},{"from":18,"to":19,"target":594},{"from":20,"to":22,"target":594},{"from":23,"to":24,"target":595},{"from":25,"to":28,"target":595},{"from":29,"to":31,"target":595},{"from":32,"to":33,"target":595},{"from":35,"to":36,"target":596},{"from":37,"to":38,"target":596},{"from":39,"to":41,"target":596},{"from":42,"to":44,"target":596},{"from":45,"to":45,"target":596},{"from":46,"to":46,"target":596},{"from":48,"to":52,"target":597},{"from":53,"to":55,"target":597},{"from":56,"to":61,"target":597},{"from":62,"to":67,"target":598},{"from":68,"to":70,"target":598},{"from":72,"to":76,"target":598},{"from":77,"to":79,"target":598},{"from":80,"to":86,"target":598},{"from":87,"to":89,"target":599},{"from":90,"to":96,"target":599},{"from":97,"to":99,"target":599},{"from":101,"to":109,"target":599},{"from":110,"to":113,"target":600},{"from":114,"to":115,"target":600},{"from":117,"to":120,"target":600},{"from":121,"to":123,"target":600},{"from":124,"to":131,"target":600},{"from":132,"to":138,"target":601},{"from":139,"to":143,"target":601},{"from":144,"to":147,"target":601},{"from":148,"to":150,"target":601},{"from":152,"to":155,"target":601},{"from":156,"to":158,"target":602},{"from":159,"to":161,"target":602},{"from":162,"to":168,"target":602},{"from":169,"to":171,"target":602},{"from":172,"to":173,"target":603},{"from":175,"to":177,"target":603},{"from":178,"to":182,"target":603},{"from":183,"to":186,"target":603},{"from":187,"to":193,"target":603},{"from":194,"to":200,"target":604},{"from":205,"to":207,"target":604},{"from":209,"to":212,"target":604},{"from":213,"to":215,"target":604},{"from":216,"to":221,"target":605},{"from":222,"to":224,"target":605},{"from":225,"to":231,"target":605},{"from":232,"to":234,"target":606},{"from":235,"to":238,"target":606},{"from":239,"to":243,"target":606},{"from":245,"to":247,"target":607},{"from":248,"to":253,"target":607},{"from":254,"to":255,"target":607},{"from":257,"to":260,"target":594},{"from":257,"to":260,"target":607},{"from":261,"to":266,"target":607},{"from":267,"to":269,"target":607},{"from":270,"to":273,"target":608},{"from":274,"to":275,"target":608},{"from":276,"to":279,"target":608},{"from":280,"to":281,"target":608},{"from":282,"to":285,"target":608},{"from":286,"to":289,"target":609},{"from":291,"to":296,"target":594},{"from":291,"to":296,"target":609},{"from":297,"to":299,"target":609},{"from":300,"to":303,"target":609},{"from":304,"to":305,"target":610},{"from":307,"to":311,"target":610},{"from":312,"to":315,"target":610},{"from":316,"to":319,"target":610},{"from":320,"to":326,"target":610},{"from":327,"to":329,"target":611},{"from":330,"to":333,"target":611},{"from":335,"to":337,"target":594},{"from":335,"to":337,"target":611},{"from":338,"to":339,"target":612},{"from":340,"to":342,"target":612},{"from":343,"to":346,"target":612},{"from":347,"to":350,"target":613},{"from":351,"to":353,"target":613},{"from":354,"to":356,"target":613},{"from":357,"to":358,"target":613},{"from":360,"to":363,"target":594},{"from":360,"to":363,"target":614},{"from":364,"to":365,"target":614},{"from":366,"to":368,"target":614},{"from":369,"to":370,"target":614},{"from":371,"to":372,"target":614},{"from":374,"to":380,"target":595},{"from":374,"to":380,"target":614},{"from":381,"to":386,"target":615},{"from":387,"to":395,"target":615},{"from":400,"to":403,"target":615},{"from":405,"to":408,"target":595},{"from":405,"to":408,"target":616},{"from":409,"to":414,"target":616},{"from":415,"to":416,"target":616},{"from":417,"to":420,"target":616},{"from":422,"to":426,"target":595},{"from":422,"to":426,"target":616},{"from":427,"to":428,"target":617},{"from":429,"to":431,"target":617},{"from":432,"to":433,"target":617},{"from":434,"to":437,"target":617},{"from":438,"to":440,"target":617},{"from":441,"to":447,"target":618},{"from":448,"to":450,"target":618},{"from":452,"to":453,"target":618},{"from":454,"to":458,"target":618},{"from":459,"to":461,"target":619},{"from":462,"to":467,"target":619},{"from":468,"to":469,"target":619},{"from":471,"to":476,"target":619},{"from":477,"to":481,"target":620},{"from":482,"to":486,"target":620},{"from":489,"to":491,"target":596},{"from":489,"to":491,"target":620},{"from":492,"to":493,"target":620},{"from":494,"to":496,"target":620},{"from":497,"to":498,"target":620},{"from":499,"to":502,"target":621},{"from":503,"to":505,"target":621},{"from":507,"to":510,"target":596},{"from":507,"to":510,"target":621},{"from":511,"to":513,"target":622},{"from":514,"to":516,"target":622},{"from":517,"to":521,"target":622},{"from":522,"to":527,"target":622},{"from":528,"to":531,"target":622},{"from":533,"to":537,"target":596},{"from":533,"to":537,"target":623},{"from":538,"to":541,"target":623},{"from":542,"to":550,"target":623},{"from":551,"to":553,"target":624},{"from":554,"to":557,"target":624},{"from":558,"to":560,"target":624},{"from":563,"to":566,"target":625},{"from":567,"to":573,"target":625},{"from":574,"to":577,"target":625},{"from":578,"to":584,"target":625},{"from":585,"to":590,"target":625},{"from":591,"to":592,"target":625}],"pageOffset":10,"footerCorners":true}
+{
+  "imageBase": "https://raw.githubusercontent.com/ronandownes/gallery/capture-tthl2-ef1d4e7423/webp/",
+  "contents": [
+    5,
+    6,
+    7,
+    8,
+    9
+  ],
+  "chapters": [
+    {
+      "title": "Algebra 1",
+      "start": 1,
+      "target": 11,
+      "contentsPage": 5,
+      "rect": [
+        0.065,
+        0.1497,
+        0.627,
+        0.016
+      ]
+    },
+    {
+      "title": "Factors",
+      "start": 25,
+      "target": 35,
+      "contentsPage": 5,
+      "rect": [
+        0.065,
+        0.3668,
+        0.912,
+        0.016
+      ]
+    },
+    {
+      "title": "Sets",
+      "start": 38,
+      "target": 48,
+      "contentsPage": 5,
+      "rect": [
+        0.065,
+        0.5278,
+        0.912,
+        0.016
+      ]
+    },
+    {
+      "title": "Applied Arithmetic",
+      "start": 62,
+      "target": 72,
+      "contentsPage": 5,
+      "rect": [
+        0.065,
+        0.6697,
+        0.912,
+        0.016
+      ]
+    },
+    {
+      "title": "Statistics 1 - Collecting Data",
+      "start": 91,
+      "target": 101,
+      "contentsPage": 5,
+      "rect": [
+        0.065,
+        0.8307,
+        0.912,
+        0.016
+      ]
+    },
+    {
+      "title": "Perimeter, Area, Volume",
+      "start": 107,
+      "target": 117,
+      "contentsPage": 6,
+      "rect": [
+        0.065,
+        0.0591,
+        0.882,
+        0.016
+      ]
+    },
+    {
+      "title": "Statistics 2 - Averages and Variability",
+      "start": 142,
+      "target": 152,
+      "contentsPage": 6,
+      "rect": [
+        0.065,
+        0.2388,
+        0.882,
+        0.016
+      ]
+    },
+    {
+      "title": "Geometry 1 - Triangles, Quadrilaterals, Theorems",
+      "start": 165,
+      "target": 175,
+      "contentsPage": 6,
+      "rect": [
+        0.065,
+        0.3997,
+        0.882,
+        0.016
+      ]
+    },
+    {
+      "title": "Probability",
+      "start": 199,
+      "target": 209,
+      "contentsPage": 6,
+      "rect": [
+        0.065,
+        0.5801,
+        0.882,
+        0.016
+      ]
+    },
+    {
+      "title": "10. Simultaneous Equations",
+      "start": 235,
+      "target": 245,
+      "contentsPage": 6,
+      "rect": [
+        0.065,
+        0.7778,
+        0.882,
+        0.016
+      ]
+    },
+    {
+      "title": "11 Coordinate Geometry - the Line",
+      "start": 247,
+      "target": 257,
+      "contentsPage": 7,
+      "rect": [
+        0.065,
+        0.0591,
+        0.892,
+        0.016
+      ]
+    },
+    {
+      "title": "12 Ratio, Time, Speed",
+      "start": 281,
+      "target": 291,
+      "contentsPage": 7,
+      "rect": [
+        0.065,
+        0.2768,
+        0.892,
+        0.016
+      ]
+    },
+    {
+      "title": "13. Statistics 3 - Presenting Data",
+      "start": 297,
+      "target": 307,
+      "contentsPage": 7,
+      "rect": [
+        0.065,
+        0.3997,
+        0.892,
+        0.016
+      ]
+    },
+    {
+      "title": "14 Indices - Standard form - Surds",
+      "start": 325,
+      "target": 335,
+      "contentsPage": 7,
+      "rect": [
+        0.065,
+        0.5604,
+        0.892,
+        0.016
+      ]
+    },
+    {
+      "title": "15 Quadratic Equations",
+      "start": 350,
+      "target": 360,
+      "contentsPage": 7,
+      "rect": [
+        0.065,
+        0.7591,
+        0.892,
+        0.016
+      ]
+    },
+    {
+      "title": "16 Geometry 2 - Similar Triangles, Circles, Theorems",
+      "start": 364,
+      "target": 374,
+      "contentsPage": 8,
+      "rect": [
+        0.065,
+        0.0591,
+        0.882,
+        0.016
+      ]
+    },
+    {
+      "title": "17 Cylinder, Sphere",
+      "start": 395,
+      "target": 405,
+      "contentsPage": 8,
+      "rect": [
+        0.065,
+        0.2014,
+        0.882,
+        0.016
+      ]
+    },
+    {
+      "title": "18 Patterns and Sequences",
+      "start": 412,
+      "target": 422,
+      "contentsPage": 8,
+      "rect": [
+        0.065,
+        0.3243,
+        0.882,
+        0.016
+      ]
+    },
+    {
+      "title": "19 Functions",
+      "start": 442,
+      "target": 452,
+      "contentsPage": 8,
+      "rect": [
+        0.065,
+        0.523,
+        0.882,
+        0.016
+      ]
+    },
+    {
+      "title": "20. Drawing and Interpreting Real-life Graphs",
+      "start": 461,
+      "target": 471,
+      "contentsPage": 8,
+      "rect": [
+        0.065,
+        0.6649,
+        0.882,
+        0.016
+      ]
+    },
+    {
+      "title": "21 Algebra 2",
+      "start": 479,
+      "target": 489,
+      "contentsPage": 9,
+      "rect": [
+        0.065,
+        0.0594,
+        0.892,
+        0.016
+      ]
+    },
+    {
+      "title": "22 Trigonometry",
+      "start": 497,
+      "target": 507,
+      "contentsPage": 9,
+      "rect": [
+        0.065,
+        0.2204,
+        0.892,
+        0.016
+      ]
+    },
+    {
+      "title": "23 Graphing functions",
+      "start": 523,
+      "target": 533,
+      "contentsPage": 9,
+      "rect": [
+        0.065,
+        0.381,
+        0.892,
+        0.016
+      ]
+    },
+    {
+      "title": "24. Geometry 3 - Transformations, Constructions",
+      "start": 553,
+      "target": 563,
+      "contentsPage": 9,
+      "rect": [
+        0.065,
+        0.5417,
+        0.892,
+        0.016
+      ]
+    },
+    {
+      "title": "Answers",
+      "start": 584,
+      "target": 594,
+      "contentsPage": 9,
+      "rect": [
+        0.065,
+        0.703,
+        0.892,
+        0.016
+      ]
+    }
+  ],
+  "entries": [
+    {
+      "title": "Algebra 1",
+      "start": 1,
+      "target": 11,
+      "contentsPage": 5,
+      "rect": [
+        0.065,
+        0.1497,
+        0.627,
+        0.016
+      ]
+    },
+    {
+      "title": "1.1 Simplifying expressions",
+      "start": 1,
+      "target": 11,
+      "contentsPage": 5,
+      "rect": [
+        0.065,
+        0.1714,
+        0.627,
+        0.016
+      ]
+    },
+    {
+      "title": "1.2 Removing brackets",
+      "start": 3,
+      "target": 13,
+      "contentsPage": 5,
+      "rect": [
+        0.065,
+        0.1904,
+        0.627,
+        0.016
+      ]
+    },
+    {
+      "title": "1.3 Evaluating expressions",
+      "start": 6,
+      "target": 16,
+      "contentsPage": 5,
+      "rect": [
+        0.065,
+        0.2094,
+        0.627,
+        0.016
+      ]
+    },
+    {
+      "title": "1.4 Solving linear equations",
+      "start": 8,
+      "target": 18,
+      "contentsPage": 5,
+      "rect": [
+        0.065,
+        0.2278,
+        0.627,
+        0.016
+      ]
+    },
+    {
+      "title": "1.5 Solving problems using linear equations",
+      "start": 10,
+      "target": 20,
+      "contentsPage": 5,
+      "rect": [
+        0.065,
+        0.2465,
+        0.892,
+        0.016
+      ]
+    },
+    {
+      "title": "1.6 Algebraic division",
+      "start": 13,
+      "target": 23,
+      "contentsPage": 5,
+      "rect": [
+        0.065,
+        0.2655,
+        0.892,
+        0.016
+      ]
+    },
+    {
+      "title": "17 Plotting numbers on the number line",
+      "start": 15,
+      "target": 25,
+      "contentsPage": 5,
+      "rect": [
+        0.065,
+        0.2846,
+        0.892,
+        0.016
+      ]
+    },
+    {
+      "title": "1.8 Solving inequalities",
+      "start": 19,
+      "target": 29,
+      "contentsPage": 5,
+      "rect": [
+        0.065,
+        0.3036,
+        0.892,
+        0.016
+      ]
+    },
+    {
+      "title": "Test Yourself 1",
+      "start": 22,
+      "target": 32,
+      "contentsPage": 5,
+      "rect": [
+        0.065,
+        0.322,
+        0.892,
+        0.016
+      ]
+    },
+    {
+      "title": "Assignment",
+      "start": 24,
+      "target": 34,
+      "contentsPage": 5,
+      "rect": [
+        0.065,
+        0.341,
+        0.892,
+        0.016
+      ]
+    },
+    {
+      "title": "Factors",
+      "start": 25,
+      "target": 35,
+      "contentsPage": 5,
+      "rect": [
+        0.065,
+        0.3668,
+        0.912,
+        0.016
+      ]
+    },
+    {
+      "title": "2.1 with factors",
+      "start": 25,
+      "target": 35,
+      "contentsPage": 5,
+      "rect": [
+        0.065,
+        0.3833,
+        0.892,
+        0.016
+      ]
+    },
+    {
+      "title": "2.2 Factorising by grouping terms",
+      "start": 27,
+      "target": 37,
+      "contentsPage": 5,
+      "rect": [
+        0.065,
+        0.4081,
+        0.892,
+        0.016
+      ]
+    },
+    {
+      "title": "2.3 Difference of two squares",
+      "start": 29,
+      "target": 39,
+      "contentsPage": 5,
+      "rect": [
+        0.065,
+        0.4265,
+        0.892,
+        0.016
+      ]
+    },
+    {
+      "title": "2.4 Factorising quadratic expressions",
+      "start": 32,
+      "target": 42,
+      "contentsPage": 5,
+      "rect": [
+        0.065,
+        0.4455,
+        0.892,
+        0.016
+      ]
+    },
+    {
+      "title": "2.5 Using factors to simplify algebraic fractions",
+      "start": 35,
+      "target": 45,
+      "contentsPage": 5,
+      "rect": [
+        0.065,
+        0.4639,
+        0.892,
+        0.016
+      ]
+    },
+    {
+      "title": "Test Yourself 2",
+      "start": 36,
+      "target": 46,
+      "contentsPage": 5,
+      "rect": [
+        0.065,
+        0.4833,
+        0.892,
+        0.016
+      ]
+    },
+    {
+      "title": "Assignment",
+      "start": 37,
+      "target": 47,
+      "contentsPage": 5,
+      "rect": [
+        0.065,
+        0.5023,
+        0.892,
+        0.016
+      ]
+    },
+    {
+      "title": "Sets",
+      "start": 38,
+      "target": 48,
+      "contentsPage": 5,
+      "rect": [
+        0.065,
+        0.5278,
+        0.912,
+        0.016
+      ]
+    },
+    {
+      "title": "3.1 Revision of sets terminology",
+      "start": 38,
+      "target": 48,
+      "contentsPage": 5,
+      "rect": [
+        0.065,
+        0.5497,
+        0.892,
+        0.016
+      ]
+    },
+    {
+      "title": "3.2 Set difference",
+      "start": 43,
+      "target": 53,
+      "contentsPage": 5,
+      "rect": [
+        0.065,
+        0.5685,
+        0.892,
+        0.016
+      ]
+    },
+    {
+      "title": "3.3 Venn diagrams involving three sets",
+      "start": 46,
+      "target": 56,
+      "contentsPage": 5,
+      "rect": [
+        0.065,
+        0.5875,
+        0.892,
+        0.016
+      ]
+    },
+    {
+      "title": "3.4 Solving problems using three sets",
+      "start": 52,
+      "target": 62,
+      "contentsPage": 5,
+      "rect": [
+        0.065,
+        0.6065,
+        0.892,
+        0.016
+      ]
+    },
+    {
+      "title": "Test Yourself 3",
+      "start": 58,
+      "target": 68,
+      "contentsPage": 5,
+      "rect": [
+        0.065,
+        0.6252,
+        0.892,
+        0.016
+      ]
+    },
+    {
+      "title": "Assignment",
+      "start": 61,
+      "target": 71,
+      "contentsPage": 5,
+      "rect": [
+        0.065,
+        0.6443,
+        0.892,
+        0.016
+      ]
+    },
+    {
+      "title": "Applied Arithmetic",
+      "start": 62,
+      "target": 72,
+      "contentsPage": 5,
+      "rect": [
+        0.065,
+        0.6697,
+        0.912,
+        0.016
+      ]
+    },
+    {
+      "title": "41 VAT - profit and loss",
+      "start": 62,
+      "target": 72,
+      "contentsPage": 5,
+      "rect": [
+        0.065,
+        0.6917,
+        0.892,
+        0.016
+      ]
+    },
+    {
+      "title": "4.2 Household bills",
+      "start": 67,
+      "target": 77,
+      "contentsPage": 5,
+      "rect": [
+        0.065,
+        0.7107,
+        0.892,
+        0.016
+      ]
+    },
+    {
+      "title": "43 Income tax",
+      "start": 70,
+      "target": 80,
+      "contentsPage": 5,
+      "rect": [
+        0.065,
+        0.7297,
+        0.892,
+        0.016
+      ]
+    },
+    {
+      "title": "44 Currency exchange",
+      "start": 77,
+      "target": 87,
+      "contentsPage": 5,
+      "rect": [
+        0.065,
+        0.7488,
+        0.892,
+        0.016
+      ]
+    },
+    {
+      "title": "45 Compound interest",
+      "start": 80,
+      "target": 90,
+      "contentsPage": 5,
+      "rect": [
+        0.065,
+        0.7675,
+        0.892,
+        0.016
+      ]
+    },
+    {
+      "title": "Test Yourself 4",
+      "start": 87,
+      "target": 97,
+      "contentsPage": 5,
+      "rect": [
+        0.065,
+        0.7859,
+        0.892,
+        0.016
+      ]
+    },
+    {
+      "title": "Assignment",
+      "start": 90,
+      "target": 100,
+      "contentsPage": 5,
+      "rect": [
+        0.065,
+        0.8052,
+        0.892,
+        0.016
+      ]
+    },
+    {
+      "title": "Statistics 1 - Collecting Data",
+      "start": 91,
+      "target": 101,
+      "contentsPage": 5,
+      "rect": [
+        0.065,
+        0.8307,
+        0.912,
+        0.016
+      ]
+    },
+    {
+      "title": "5.1 Statistical questions",
+      "start": 91,
+      "target": 101,
+      "contentsPage": 5,
+      "rect": [
+        0.065,
+        0.853,
+        0.892,
+        0.016
+      ]
+    },
+    {
+      "title": "5.2 Sampling",
+      "start": 100,
+      "target": 110,
+      "contentsPage": 5,
+      "rect": [
+        0.065,
+        0.872,
+        0.882,
+        0.016
+      ]
+    },
+    {
+      "title": "Test Yourself 5",
+      "start": 104,
+      "target": 114,
+      "contentsPage": 5,
+      "rect": [
+        0.065,
+        0.8904,
+        0.882,
+        0.016
+      ]
+    },
+    {
+      "title": "Assignment",
+      "start": 106,
+      "target": 116,
+      "contentsPage": 5,
+      "rect": [
+        0.065,
+        0.9094,
+        0.882,
+        0.016
+      ]
+    },
+    {
+      "title": "Perimeter, Area, Volume",
+      "start": 107,
+      "target": 117,
+      "contentsPage": 6,
+      "rect": [
+        0.065,
+        0.0591,
+        0.882,
+        0.016
+      ]
+    },
+    {
+      "title": "6.1 Review of perimeter and area",
+      "start": 107,
+      "target": 117,
+      "contentsPage": 6,
+      "rect": [
+        0.065,
+        0.0807,
+        0.862,
+        0.016
+      ]
+    },
+    {
+      "title": "6.2 Area of parallelogram",
+      "start": 111,
+      "target": 121,
+      "contentsPage": 6,
+      "rect": [
+        0.065,
+        0.0997,
+        0.862,
+        0.016
+      ]
+    },
+    {
+      "title": "6.3 Area and circumference of a circle",
+      "start": 114,
+      "target": 124,
+      "contentsPage": 6,
+      "rect": [
+        0.065,
+        0.1188,
+        0.862,
+        0.016
+      ]
+    },
+    {
+      "title": "6.4 Rectangular solids",
+      "start": 122,
+      "target": 132,
+      "contentsPage": 6,
+      "rect": [
+        0.065,
+        0.1375,
+        0.862,
+        0.016
+      ]
+    },
+    {
+      "title": "6.5 Prisms",
+      "start": 129,
+      "target": 139,
+      "contentsPage": 6,
+      "rect": [
+        0.065,
+        0.1562,
+        0.862,
+        0.016
+      ]
+    },
+    {
+      "title": "6.6 Scale drawing",
+      "start": 134,
+      "target": 144,
+      "contentsPage": 6,
+      "rect": [
+        0.065,
+        0.1752,
+        0.862,
+        0.016
+      ]
+    },
+    {
+      "title": "Test Yourself 6",
+      "start": 138,
+      "target": 148,
+      "contentsPage": 6,
+      "rect": [
+        0.065,
+        0.1943,
+        0.862,
+        0.016
+      ]
+    },
+    {
+      "title": "Assignment",
+      "start": 141,
+      "target": 151,
+      "contentsPage": 6,
+      "rect": [
+        0.065,
+        0.2133,
+        0.862,
+        0.016
+      ]
+    },
+    {
+      "title": "Statistics 2 - Averages and Variability",
+      "start": 142,
+      "target": 152,
+      "contentsPage": 6,
+      "rect": [
+        0.065,
+        0.2388,
+        0.882,
+        0.016
+      ]
+    },
+    {
+      "title": "7.1 Summary statistics",
+      "start": 142,
+      "target": 152,
+      "contentsPage": 6,
+      "rect": [
+        0.065,
+        0.2607,
+        0.862,
+        0.016
+      ]
+    },
+    {
+      "title": "7.2 The mean",
+      "start": 146,
+      "target": 156,
+      "contentsPage": 6,
+      "rect": [
+        0.065,
+        0.2794,
+        0.862,
+        0.016
+      ]
+    },
+    {
+      "title": "7.3 Which average to use?",
+      "start": 149,
+      "target": 159,
+      "contentsPage": 6,
+      "rect": [
+        0.065,
+        0.2985,
+        0.862,
+        0.016
+      ]
+    },
+    {
+      "title": "74 Frequency tables",
+      "start": 152,
+      "target": 162,
+      "contentsPage": 6,
+      "rect": [
+        0.065,
+        0.3175,
+        0.862,
+        0.016
+      ]
+    },
+    {
+      "title": "75 Range and variability",
+      "start": 159,
+      "target": 169,
+      "contentsPage": 6,
+      "rect": [
+        0.065,
+        0.3362,
+        0.862,
+        0.016
+      ]
+    },
+    {
+      "title": "Test Yourself 7",
+      "start": 162,
+      "target": 172,
+      "contentsPage": 6,
+      "rect": [
+        0.065,
+        0.3549,
+        0.862,
+        0.016
+      ]
+    },
+    {
+      "title": "Assignment",
+      "start": 164,
+      "target": 174,
+      "contentsPage": 6,
+      "rect": [
+        0.065,
+        0.3739,
+        0.862,
+        0.016
+      ]
+    },
+    {
+      "title": "Geometry 1 - Triangles, Quadrilaterals, Theorems",
+      "start": 165,
+      "target": 175,
+      "contentsPage": 6,
+      "rect": [
+        0.065,
+        0.3997,
+        0.882,
+        0.016
+      ]
+    },
+    {
+      "title": "8.1 Revision of lines and angles",
+      "start": 165,
+      "target": 175,
+      "contentsPage": 6,
+      "rect": [
+        0.065,
+        0.4217,
+        0.862,
+        0.016
+      ]
+    },
+    {
+      "title": "8.2 Angles of a triangle",
+      "start": 168,
+      "target": 178,
+      "contentsPage": 6,
+      "rect": [
+        0.065,
+        0.4407,
+        0.862,
+        0.016
+      ]
+    },
+    {
+      "title": "8.3 Quadrilaterals",
+      "start": 173,
+      "target": 183,
+      "contentsPage": 6,
+      "rect": [
+        0.065,
+        0.4594,
+        0.862,
+        0.016
+      ]
+    },
+    {
+      "title": "8.4 Congruent triangles",
+      "start": 177,
+      "target": 187,
+      "contentsPage": 6,
+      "rect": [
+        0.065,
+        0.4785,
+        0.862,
+        0.016
+      ]
+    },
+    {
+      "title": "8.5 The theorem of Pythagoras",
+      "start": 184,
+      "target": 194,
+      "contentsPage": 6,
+      "rect": [
+        0.065,
+        0.4972,
+        0.862,
+        0.016
+      ]
+    },
+    {
+      "title": "8.6 Understanding formal proofs of theorems 1, 2, 3, 5, 10, 13, 15",
+      "start": 191,
+      "target": 201,
+      "contentsPage": 6,
+      "rect": [
+        0.065,
+        0.5159,
+        0.862,
+        0.016
+      ]
+    },
+    {
+      "title": "Test Yourself 8",
+      "start": 195,
+      "target": 205,
+      "contentsPage": 6,
+      "rect": [
+        0.065,
+        0.5349,
+        0.862,
+        0.016
+      ]
+    },
+    {
+      "title": "Assignment",
+      "start": 198,
+      "target": 208,
+      "contentsPage": 6,
+      "rect": [
+        0.065,
+        0.5539,
+        0.862,
+        0.016
+      ]
+    },
+    {
+      "title": "Probability",
+      "start": 199,
+      "target": 209,
+      "contentsPage": 6,
+      "rect": [
+        0.065,
+        0.5801,
+        0.882,
+        0.016
+      ]
+    },
+    {
+      "title": "9.1 Revision of listing outcomes",
+      "start": 199,
+      "target": 209,
+      "contentsPage": 6,
+      "rect": [
+        0.065,
+        0.6014,
+        0.862,
+        0.016
+      ]
+    },
+    {
+      "title": "9.2 Chance and the probability scale",
+      "start": 203,
+      "target": 213,
+      "contentsPage": 6,
+      "rect": [
+        0.065,
+        0.6204,
+        0.862,
+        0.016
+      ]
+    },
+    {
+      "title": "9.3 Probability and equally likely outcomes",
+      "start": 206,
+      "target": 216,
+      "contentsPage": 6,
+      "rect": [
+        0.065,
+        0.6391,
+        0.862,
+        0.016
+      ]
+    },
+    {
+      "title": "9.4 Two events — use of sample spaces: tree diagrams/two-way tables",
+      "start": 212,
+      "target": 222,
+      "contentsPage": 6,
+      "rect": [
+        0.065,
+        0.6581,
+        0.862,
+        0.016
+      ]
+    },
+    {
+      "title": "9.5 Estimating probabilities from experiments",
+      "start": 215,
+      "target": 225,
+      "contentsPage": 6,
+      "rect": [
+        0.065,
+        0.6768,
+        0.862,
+        0.016
+      ]
+    },
+    {
+      "title": "9.6 Probability using Venn diagrams",
+      "start": 222,
+      "target": 232,
+      "contentsPage": 6,
+      "rect": [
+        0.065,
+        0.6955,
+        0.862,
+        0.016
+      ]
+    },
+    {
+      "title": "9.7 Tree diagrams - probability of multiple events",
+      "start": 225,
+      "target": 235,
+      "contentsPage": 6,
+      "rect": [
+        0.065,
+        0.7146,
+        0.862,
+        0.016
+      ]
+    },
+    {
+      "title": "Test Yourself 9",
+      "start": 229,
+      "target": 239,
+      "contentsPage": 6,
+      "rect": [
+        0.065,
+        0.7336,
+        0.862,
+        0.016
+      ]
+    },
+    {
+      "title": "Assignment",
+      "start": 234,
+      "target": 244,
+      "contentsPage": 6,
+      "rect": [
+        0.065,
+        0.7526,
+        0.862,
+        0.016
+      ]
+    },
+    {
+      "title": "10. Simultaneous Equations",
+      "start": 235,
+      "target": 245,
+      "contentsPage": 6,
+      "rect": [
+        0.065,
+        0.7778,
+        0.882,
+        0.016
+      ]
+    },
+    {
+      "title": "10.1 Solving simultaneous equations",
+      "start": 235,
+      "target": 245,
+      "contentsPage": 6,
+      "rect": [
+        0.065,
+        0.8001,
+        0.862,
+        0.016
+      ]
+    },
+    {
+      "title": "10.2 Solving simultaneous equations graphically",
+      "start": 238,
+      "target": 248,
+      "contentsPage": 6,
+      "rect": [
+        0.065,
+        0.8188,
+        0.862,
+        0.016
+      ]
+    },
+    {
+      "title": "Test Yourself 10",
+      "start": 244,
+      "target": 254,
+      "contentsPage": 6,
+      "rect": [
+        0.065,
+        0.8378,
+        0.862,
+        0.016
+      ]
+    },
+    {
+      "title": "Assignment",
+      "start": 246,
+      "target": 256,
+      "contentsPage": 6,
+      "rect": [
+        0.065,
+        0.8572,
+        0.862,
+        0.016
+      ]
+    },
+    {
+      "title": "11 Coordinate Geometry - the Line",
+      "start": 247,
+      "target": 257,
+      "contentsPage": 7,
+      "rect": [
+        0.065,
+        0.0591,
+        0.892,
+        0.016
+      ]
+    },
+    {
+      "title": "11.1 Distance and mid-point formulae",
+      "start": 247,
+      "target": 257,
+      "contentsPage": 7,
+      "rect": [
+        0.065,
+        0.0807,
+        0.882,
+        0.016
+      ]
+    },
+    {
+      "title": "11.2 The slope of a line",
+      "start": 251,
+      "target": 261,
+      "contentsPage": 7,
+      "rect": [
+        0.065,
+        0.0997,
+        0.882,
+        0.016
+      ]
+    },
+    {
+      "title": "11.3 The equation of a line",
+      "start": 257,
+      "target": 267,
+      "contentsPage": 7,
+      "rect": [
+        0.065,
+        0.1188,
+        0.882,
+        0.016
+      ]
+    },
+    {
+      "title": "11.4 The equation y= mx +c",
+      "start": 260,
+      "target": 270,
+      "contentsPage": 7,
+      "rect": [
+        0.065,
+        0.1375,
+        0.882,
+        0.016
+      ]
+    },
+    {
+      "title": "11.5 Parallel and perpendicular lines",
+      "start": 264,
+      "target": 274,
+      "contentsPage": 7,
+      "rect": [
+        0.065,
+        0.1562,
+        0.882,
+        0.016
+      ]
+    },
+    {
+      "title": "11.6 Graphing lines",
+      "start": 266,
+      "target": 276,
+      "contentsPage": 7,
+      "rect": [
+        0.065,
+        0.1752,
+        0.882,
+        0.016
+      ]
+    },
+    {
+      "title": "11.7 Intersection of two lines",
+      "start": 270,
+      "target": 280,
+      "contentsPage": 7,
+      "rect": [
+        0.065,
+        0.1939,
+        0.882,
+        0.016
+      ]
+    },
+    {
+      "title": "11.8 Rates of change",
+      "start": 272,
+      "target": 282,
+      "contentsPage": 7,
+      "rect": [
+        0.065,
+        0.213,
+        0.882,
+        0.016
+      ]
+    },
+    {
+      "title": "Test Yourself 11",
+      "start": 276,
+      "target": 286,
+      "contentsPage": 7,
+      "rect": [
+        0.065,
+        0.2317,
+        0.882,
+        0.016
+      ]
+    },
+    {
+      "title": "Assignment",
+      "start": 280,
+      "target": 290,
+      "contentsPage": 7,
+      "rect": [
+        0.065,
+        0.2507,
+        0.882,
+        0.016
+      ]
+    },
+    {
+      "title": "12 Ratio, Time, Speed",
+      "start": 281,
+      "target": 291,
+      "contentsPage": 7,
+      "rect": [
+        0.065,
+        0.2768,
+        0.892,
+        0.016
+      ]
+    },
+    {
+      "title": "12.1 Ratio and proportion",
+      "start": 281,
+      "target": 291,
+      "contentsPage": 7,
+      "rect": [
+        0.065,
+        0.2985,
+        0.882,
+        0.016
+      ]
+    },
+    {
+      "title": "12.2 Times and timetables",
+      "start": 287,
+      "target": 297,
+      "contentsPage": 7,
+      "rect": [
+        0.065,
+        0.3175,
+        0.882,
+        0.016
+      ]
+    },
+    {
+      "title": "12.3. Speed, distance, time",
+      "start": 290,
+      "target": 300,
+      "contentsPage": 7,
+      "rect": [
+        0.065,
+        0.3362,
+        0.882,
+        0.016
+      ]
+    },
+    {
+      "title": "Test Yourself 12",
+      "start": 294,
+      "target": 304,
+      "contentsPage": 7,
+      "rect": [
+        0.065,
+        0.3549,
+        0.882,
+        0.016
+      ]
+    },
+    {
+      "title": "Assignment",
+      "start": 296,
+      "target": 306,
+      "contentsPage": 7,
+      "rect": [
+        0.065,
+        0.3739,
+        0.882,
+        0.016
+      ]
+    },
+    {
+      "title": "13. Statistics 3 - Presenting Data",
+      "start": 297,
+      "target": 307,
+      "contentsPage": 7,
+      "rect": [
+        0.065,
+        0.3997,
+        0.892,
+        0.016
+      ]
+    },
+    {
+      "title": "13.1 Revision of line plots and bar charts",
+      "start": 297,
+      "target": 307,
+      "contentsPage": 7,
+      "rect": [
+        0.065,
+        0.4217,
+        0.882,
+        0.016
+      ]
+    },
+    {
+      "title": "13.2 Pie charts",
+      "start": 302,
+      "target": 312,
+      "contentsPage": 7,
+      "rect": [
+        0.065,
+        0.4407,
+        0.882,
+        0.016
+      ]
+    },
+    {
+      "title": "13.3 Histograms",
+      "start": 306,
+      "target": 316,
+      "contentsPage": 7,
+      "rect": [
+        0.065,
+        0.4597,
+        0.882,
+        0.016
+      ]
+    },
+    {
+      "title": "13.4 Stem and leaf plots",
+      "start": 310,
+      "target": 320,
+      "contentsPage": 7,
+      "rect": [
+        0.065,
+        0.4781,
+        0.882,
+        0.016
+      ]
+    },
+    {
+      "title": "13.5 Misleading graphs",
+      "start": 317,
+      "target": 327,
+      "contentsPage": 7,
+      "rect": [
+        0.065,
+        0.4972,
+        0.882,
+        0.016
+      ]
+    },
+    {
+      "title": "Test Yourself 13",
+      "start": 320,
+      "target": 330,
+      "contentsPage": 7,
+      "rect": [
+        0.065,
+        0.5159,
+        0.882,
+        0.016
+      ]
+    },
+    {
+      "title": "Assignment",
+      "start": 324,
+      "target": 334,
+      "contentsPage": 7,
+      "rect": [
+        0.065,
+        0.5352,
+        0.882,
+        0.016
+      ]
+    },
+    {
+      "title": "14 Indices - Standard form - Surds",
+      "start": 325,
+      "target": 335,
+      "contentsPage": 7,
+      "rect": [
+        0.065,
+        0.5604,
+        0.892,
+        0.016
+      ]
+    },
+    {
+      "title": "14.1 The law of indices",
+      "start": 325,
+      "target": 335,
+      "contentsPage": 7,
+      "rect": [
+        0.065,
+        0.5826,
+        0.882,
+        0.016
+      ]
+    },
+    {
+      "title": "14.2 Fractional indices",
+      "start": 328,
+      "target": 338,
+      "contentsPage": 7,
+      "rect": [
+        0.065,
+        0.6014,
+        0.882,
+        0.016
+      ]
+    },
+    {
+      "title": "14.3 Equations involving indices",
+      "start": 330,
+      "target": 340,
+      "contentsPage": 7,
+      "rect": [
+        0.065,
+        0.6204,
+        0.882,
+        0.016
+      ]
+    },
+    {
+      "title": "14.4 Irrational numbers - surds",
+      "start": 333,
+      "target": 343,
+      "contentsPage": 7,
+      "rect": [
+        0.065,
+        0.6391,
+        0.882,
+        0.016
+      ]
+    },
+    {
+      "title": "14.5 Numbers in standard form",
+      "start": 337,
+      "target": 347,
+      "contentsPage": 7,
+      "rect": [
+        0.065,
+        0.6581,
+        0.882,
+        0.016
+      ]
+    },
+    {
+      "title": "14.6 Significant numbers - approximation",
+      "start": 341,
+      "target": 351,
+      "contentsPage": 7,
+      "rect": [
+        0.065,
+        0.6768,
+        0.882,
+        0.016
+      ]
+    },
+    {
+      "title": "14.7 Using a calculator",
+      "start": 344,
+      "target": 354,
+      "contentsPage": 7,
+      "rect": [
+        0.065,
+        0.6955,
+        0.882,
+        0.016
+      ]
+    },
+    {
+      "title": "Test Yourself 14",
+      "start": 347,
+      "target": 357,
+      "contentsPage": 7,
+      "rect": [
+        0.065,
+        0.7146,
+        0.882,
+        0.016
+      ]
+    },
+    {
+      "title": "Assignment",
+      "start": 349,
+      "target": 359,
+      "contentsPage": 7,
+      "rect": [
+        0.065,
+        0.7339,
+        0.882,
+        0.016
+      ]
+    },
+    {
+      "title": "15 Quadratic Equations",
+      "start": 350,
+      "target": 360,
+      "contentsPage": 7,
+      "rect": [
+        0.065,
+        0.7591,
+        0.892,
+        0.016
+      ]
+    },
+    {
+      "title": "15.1 Solving quadratic equations using factors",
+      "start": 350,
+      "target": 360,
+      "contentsPage": 7,
+      "rect": [
+        0.065,
+        0.7814,
+        0.882,
+        0.016
+      ]
+    },
+    {
+      "title": "15.2 Using the quadratic formula",
+      "start": 354,
+      "target": 364,
+      "contentsPage": 7,
+      "rect": [
+        0.065,
+        0.8001,
+        0.882,
+        0.016
+      ]
+    },
+    {
+      "title": "15.3 Problems leading to quadratic equations",
+      "start": 356,
+      "target": 366,
+      "contentsPage": 7,
+      "rect": [
+        0.065,
+        0.8188,
+        0.882,
+        0.016
+      ]
+    },
+    {
+      "title": "15.4 Forming a quadratic equation given its roots",
+      "start": 359,
+      "target": 369,
+      "contentsPage": 7,
+      "rect": [
+        0.065,
+        0.8378,
+        0.882,
+        0.016
+      ]
+    },
+    {
+      "title": "Test Yourself 15",
+      "start": 361,
+      "target": 371,
+      "contentsPage": 7,
+      "rect": [
+        0.065,
+        0.8568,
+        0.882,
+        0.016
+      ]
+    },
+    {
+      "title": "Assignment",
+      "start": 363,
+      "target": 373,
+      "contentsPage": 7,
+      "rect": [
+        0.065,
+        0.8759,
+        0.882,
+        0.016
+      ]
+    },
+    {
+      "title": "16 Geometry 2 - Similar Triangles, Circles, Theorems",
+      "start": 364,
+      "target": 374,
+      "contentsPage": 8,
+      "rect": [
+        0.065,
+        0.0591,
+        0.882,
+        0.016
+      ]
+    },
+    {
+      "title": "16.1 Similar triangles",
+      "start": 364,
+      "target": 374,
+      "contentsPage": 8,
+      "rect": [
+        0.065,
+        0.081,
+        0.862,
+        0.016
+      ]
+    },
+    {
+      "title": "16.2 Transversals and triangles",
+      "start": 371,
+      "target": 381,
+      "contentsPage": 8,
+      "rect": [
+        0.065,
+        0.0997,
+        0.862,
+        0.016
+      ]
+    },
+    {
+      "title": "16.3 Angles and circles",
+      "start": 377,
+      "target": 387,
+      "contentsPage": 8,
+      "rect": [
+        0.065,
+        0.1188,
+        0.862,
+        0.016
+      ]
+    },
+    {
+      "title": "16.4 Understanding proofs of theorems 4, 6, 9, 14, 19",
+      "start": 386,
+      "target": 396,
+      "contentsPage": 8,
+      "rect": [
+        0.065,
+        0.1375,
+        0.862,
+        0.016
+      ]
+    },
+    {
+      "title": "Test Yourself 16",
+      "start": 390,
+      "target": 400,
+      "contentsPage": 8,
+      "rect": [
+        0.065,
+        0.1562,
+        0.862,
+        0.016
+      ]
+    },
+    {
+      "title": "Assignment",
+      "start": 394,
+      "target": 404,
+      "contentsPage": 8,
+      "rect": [
+        0.065,
+        0.1752,
+        0.862,
+        0.016
+      ]
+    },
+    {
+      "title": "17 Cylinder, Sphere",
+      "start": 395,
+      "target": 405,
+      "contentsPage": 8,
+      "rect": [
+        0.065,
+        0.2014,
+        0.882,
+        0.016
+      ]
+    },
+    {
+      "title": "17.1 The cylinder",
+      "start": 395,
+      "target": 405,
+      "contentsPage": 8,
+      "rect": [
+        0.065,
+        0.223,
+        0.862,
+        0.016
+      ]
+    },
+    {
+      "title": "17.2 The sphere and hemisphere",
+      "start": 399,
+      "target": 409,
+      "contentsPage": 8,
+      "rect": [
+        0.065,
+        0.242,
+        0.862,
+        0.016
+      ]
+    },
+    {
+      "title": "17.3 Rates of flow",
+      "start": 405,
+      "target": 415,
+      "contentsPage": 8,
+      "rect": [
+        0.065,
+        0.2607,
+        0.862,
+        0.016
+      ]
+    },
+    {
+      "title": "Test Yourself 17",
+      "start": 407,
+      "target": 417,
+      "contentsPage": 8,
+      "rect": [
+        0.065,
+        0.2794,
+        0.862,
+        0.016
+      ]
+    },
+    {
+      "title": "Assignment",
+      "start": 411,
+      "target": 421,
+      "contentsPage": 8,
+      "rect": [
+        0.065,
+        0.2985,
+        0.862,
+        0.016
+      ]
+    },
+    {
+      "title": "18 Patterns and Sequences",
+      "start": 412,
+      "target": 422,
+      "contentsPage": 8,
+      "rect": [
+        0.065,
+        0.3243,
+        0.882,
+        0.016
+      ]
+    },
+    {
+      "title": "18.1 Sequences",
+      "start": 412,
+      "target": 422,
+      "contentsPage": 8,
+      "rect": [
+        0.065,
+        0.3465,
+        0.862,
+        0.016
+      ]
+    },
+    {
+      "title": "18.2 Repeating patterns",
+      "start": 417,
+      "target": 427,
+      "contentsPage": 8,
+      "rect": [
+        0.065,
+        0.3655,
+        0.862,
+        0.016
+      ]
+    },
+    {
+      "title": "18.3 Linear sequences",
+      "start": 419,
+      "target": 429,
+      "contentsPage": 8,
+      "rect": [
+        0.065,
+        0.3839,
+        0.862,
+        0.016
+      ]
+    },
+    {
+      "title": "18.4 Finding the nth term T,, of a linear sequence",
+      "start": 422,
+      "target": 432,
+      "contentsPage": 8,
+      "rect": [
+        0.065,
+        0.4026,
+        0.862,
+        0.016
+      ]
+    },
+    {
+      "title": "18.5 Sequences (linear) formed from shapes",
+      "start": 424,
+      "target": 434,
+      "contentsPage": 8,
+      "rect": [
+        0.065,
+        0.4217,
+        0.862,
+        0.016
+      ]
+    },
+    {
+      "title": "18.6 Quadratic sequences",
+      "start": 428,
+      "target": 438,
+      "contentsPage": 8,
+      "rect": [
+        0.065,
+        0.4407,
+        0.862,
+        0.016
+      ]
+    },
+    {
+      "title": "18.7 Graphing sequences",
+      "start": 431,
+      "target": 441,
+      "contentsPage": 8,
+      "rect": [
+        0.065,
+        0.4597,
+        0.862,
+        0.016
+      ]
+    },
+    {
+      "title": "Test Yourself 18",
+      "start": 438,
+      "target": 448,
+      "contentsPage": 8,
+      "rect": [
+        0.065,
+        0.4781,
+        0.862,
+        0.016
+      ]
+    },
+    {
+      "title": "Assignment",
+      "start": 441,
+      "target": 451,
+      "contentsPage": 8,
+      "rect": [
+        0.065,
+        0.4972,
+        0.862,
+        0.016
+      ]
+    },
+    {
+      "title": "19 Functions",
+      "start": 442,
+      "target": 452,
+      "contentsPage": 8,
+      "rect": [
+        0.065,
+        0.523,
+        0.882,
+        0.016
+      ]
+    },
+    {
+      "title": "19.1 Functions",
+      "start": 442,
+      "target": 452,
+      "contentsPage": 8,
+      "rect": [
+        0.065,
+        0.5449,
+        0.862,
+        0.016
+      ]
+    },
+    {
+      "title": "19.2 Mapping diagrams",
+      "start": 444,
+      "target": 454,
+      "contentsPage": 8,
+      "rect": [
+        0.065,
+        0.5643,
+        0.862,
+        0.016
+      ]
+    },
+    {
+      "title": "19.3 Notation for functions",
+      "start": 449,
+      "target": 459,
+      "contentsPage": 8,
+      "rect": [
+        0.065,
+        0.5826,
+        0.862,
+        0.016
+      ]
+    },
+    {
+      "title": "19.4 Finding coefficients of functions",
+      "start": 452,
+      "target": 462,
+      "contentsPage": 8,
+      "rect": [
+        0.065,
+        0.6014,
+        0.862,
+        0.016
+      ]
+    },
+    {
+      "title": "Test Yourself 19",
+      "start": 458,
+      "target": 468,
+      "contentsPage": 8,
+      "rect": [
+        0.065,
+        0.6204,
+        0.862,
+        0.016
+      ]
+    },
+    {
+      "title": "Assignment",
+      "start": 460,
+      "target": 470,
+      "contentsPage": 8,
+      "rect": [
+        0.065,
+        0.6394,
+        0.862,
+        0.016
+      ]
+    },
+    {
+      "title": "20. Drawing and Interpreting Real-life Graphs",
+      "start": 461,
+      "target": 471,
+      "contentsPage": 8,
+      "rect": [
+        0.065,
+        0.6649,
+        0.882,
+        0.016
+      ]
+    },
+    {
+      "title": "20.1 Distance-time graphs",
+      "start": 461,
+      "target": 471,
+      "contentsPage": 8,
+      "rect": [
+        0.065,
+        0.6872,
+        0.862,
+        0.016
+      ]
+    },
+    {
+      "title": "20.2 Directly proportional graphs",
+      "start": 467,
+      "target": 477,
+      "contentsPage": 8,
+      "rect": [
+        0.065,
+        0.7062,
+        0.862,
+        0.016
+      ]
+    },
+    {
+      "title": "20.3 Real-life graphs",
+      "start": 472,
+      "target": 482,
+      "contentsPage": 8,
+      "rect": [
+        0.065,
+        0.7246,
+        0.862,
+        0.016
+      ]
+    },
+    {
+      "title": "Assignment",
+      "start": 477,
+      "target": 487,
+      "contentsPage": 8,
+      "rect": [
+        0.065,
+        0.7436,
+        0.862,
+        0.016
+      ]
+    },
+    {
+      "title": "21 Algebra 2",
+      "start": 479,
+      "target": 489,
+      "contentsPage": 9,
+      "rect": [
+        0.065,
+        0.0594,
+        0.892,
+        0.016
+      ]
+    },
+    {
+      "title": "21.1 Adding algebraic fractions",
+      "start": 479,
+      "target": 489,
+      "contentsPage": 9,
+      "rect": [
+        0.065,
+        0.0807,
+        0.882,
+        0.016
+      ]
+    },
+    {
+      "title": "21.2 Solving equations involving fractions",
+      "start": 482,
+      "target": 492,
+      "contentsPage": 9,
+      "rect": [
+        0.065,
+        0.0997,
+        0.882,
+        0.016
+      ]
+    },
+    {
+      "title": "21.3 Solving problems involving fractions",
+      "start": 484,
+      "target": 494,
+      "contentsPage": 9,
+      "rect": [
+        0.065,
+        0.1188,
+        0.882,
+        0.016
+      ]
+    },
+    {
+      "title": "21.4 Rearranging formulae",
+      "start": 487,
+      "target": 497,
+      "contentsPage": 9,
+      "rect": [
+        0.065,
+        0.1375,
+        0.882,
+        0.016
+      ]
+    },
+    {
+      "title": "21.5 Evaluating and writing formulae",
+      "start": 489,
+      "target": 499,
+      "contentsPage": 9,
+      "rect": [
+        0.065,
+        0.1562,
+        0.882,
+        0.016
+      ]
+    },
+    {
+      "title": "Test Yourself 21",
+      "start": 493,
+      "target": 503,
+      "contentsPage": 9,
+      "rect": [
+        0.065,
+        0.1752,
+        0.882,
+        0.016
+      ]
+    },
+    {
+      "title": "Assignment",
+      "start": 496,
+      "target": 506,
+      "contentsPage": 9,
+      "rect": [
+        0.065,
+        0.1943,
+        0.882,
+        0.016
+      ]
+    },
+    {
+      "title": "22 Trigonometry",
+      "start": 497,
+      "target": 507,
+      "contentsPage": 9,
+      "rect": [
+        0.065,
+        0.2204,
+        0.892,
+        0.016
+      ]
+    },
+    {
+      "title": "22.1 The theorem of Pythagoras",
+      "start": 497,
+      "target": 507,
+      "contentsPage": 9,
+      "rect": [
+        0.065,
+        0.242,
+        0.882,
+        0.016
+      ]
+    },
+    {
+      "title": "22.2 Sine, cosine and tangent ratios",
+      "start": 501,
+      "target": 511,
+      "contentsPage": 9,
+      "rect": [
+        0.065,
+        0.2607,
+        0.882,
+        0.016
+      ]
+    },
+    {
+      "title": "22.3 Using a calculator to find ratios and angles",
+      "start": 504,
+      "target": 514,
+      "contentsPage": 9,
+      "rect": [
+        0.065,
+        0.2794,
+        0.882,
+        0.016
+      ]
+    },
+    {
+      "title": "22.4 Solving right-angled triangles",
+      "start": 507,
+      "target": 517,
+      "contentsPage": 9,
+      "rect": [
+        0.065,
+        0.2985,
+        0.882,
+        0.016
+      ]
+    },
+    {
+      "title": "22.5 Using trigonometry to solve problems",
+      "start": 512,
+      "target": 522,
+      "contentsPage": 9,
+      "rect": [
+        0.065,
+        0.3175,
+        0.882,
+        0.016
+      ]
+    },
+    {
+      "title": "Test Yourself 22",
+      "start": 518,
+      "target": 528,
+      "contentsPage": 9,
+      "rect": [
+        0.065,
+        0.3362,
+        0.882,
+        0.016
+      ]
+    },
+    {
+      "title": "Assignment",
+      "start": 522,
+      "target": 532,
+      "contentsPage": 9,
+      "rect": [
+        0.065,
+        0.3552,
+        0.882,
+        0.016
+      ]
+    },
+    {
+      "title": "23 Graphing functions",
+      "start": 523,
+      "target": 533,
+      "contentsPage": 9,
+      "rect": [
+        0.065,
+        0.381,
+        0.892,
+        0.016
+      ]
+    },
+    {
+      "title": "23.1 Graphing linear functions",
+      "start": 523,
+      "target": 533,
+      "contentsPage": 9,
+      "rect": [
+        0.065,
+        0.4026,
+        0.882,
+        0.016
+      ]
+    },
+    {
+      "title": "23.2 Graphs of quadratic functions",
+      "start": 528,
+      "target": 538,
+      "contentsPage": 9,
+      "rect": [
+        0.065,
+        0.4217,
+        0.882,
+        0.016
+      ]
+    },
+    {
+      "title": "23.3 Using quadratic graphs",
+      "start": 532,
+      "target": 542,
+      "contentsPage": 9,
+      "rect": [
+        0.065,
+        0.441,
+        0.882,
+        0.016
+      ]
+    },
+    {
+      "title": "23.4 Quadratic graphs and real-life problems",
+      "start": 541,
+      "target": 551,
+      "contentsPage": 9,
+      "rect": [
+        0.065,
+        0.4594,
+        0.882,
+        0.016
+      ]
+    },
+    {
+      "title": "23.5 Graphs of exponential functions",
+      "start": 544,
+      "target": 554,
+      "contentsPage": 9,
+      "rect": [
+        0.065,
+        0.4781,
+        0.882,
+        0.016
+      ]
+    },
+    {
+      "title": "Test Yourself 23",
+      "start": 548,
+      "target": 558,
+      "contentsPage": 9,
+      "rect": [
+        0.065,
+        0.4972,
+        0.882,
+        0.016
+      ]
+    },
+    {
+      "title": "Assignment",
+      "start": 551,
+      "target": 561,
+      "contentsPage": 9,
+      "rect": [
+        0.065,
+        0.5159,
+        0.882,
+        0.016
+      ]
+    },
+    {
+      "title": "24. Geometry 3 - Transformations, Constructions",
+      "start": 553,
+      "target": 563,
+      "contentsPage": 9,
+      "rect": [
+        0.065,
+        0.5417,
+        0.892,
+        0.016
+      ]
+    },
+    {
+      "title": "24.1 Transformation geometry",
+      "start": 553,
+      "target": 563,
+      "contentsPage": 9,
+      "rect": [
+        0.065,
+        0.5639,
+        0.882,
+        0.016
+      ]
+    },
+    {
+      "title": "24.2 Symmetries",
+      "start": 557,
+      "target": 567,
+      "contentsPage": 9,
+      "rect": [
+        0.065,
+        0.583,
+        0.882,
+        0.016
+      ]
+    },
+    {
+      "title": "24.3 Rotation",
+      "start": 564,
+      "target": 574,
+      "contentsPage": 9,
+      "rect": [
+        0.065,
+        0.6014,
+        0.882,
+        0.016
+      ]
+    },
+    {
+      "title": "24.4 Constructions 1",
+      "start": 568,
+      "target": 578,
+      "contentsPage": 9,
+      "rect": [
+        0.065,
+        0.6204,
+        0.882,
+        0.016
+      ]
+    },
+    {
+      "title": "24.5 Constructing triangles and rectangles",
+      "start": 575,
+      "target": 585,
+      "contentsPage": 9,
+      "rect": [
+        0.065,
+        0.6391,
+        0.882,
+        0.016
+      ]
+    },
+    {
+      "title": "Test Yourself 24",
+      "start": 581,
+      "target": 591,
+      "contentsPage": 9,
+      "rect": [
+        0.065,
+        0.6581,
+        0.882,
+        0.016
+      ]
+    },
+    {
+      "title": "Assignment",
+      "start": 583,
+      "target": 593,
+      "contentsPage": 9,
+      "rect": [
+        0.065,
+        0.6772,
+        0.882,
+        0.016
+      ]
+    },
+    {
+      "title": "Answers",
+      "start": 584,
+      "target": 594,
+      "contentsPage": 9,
+      "rect": [
+        0.065,
+        0.703,
+        0.892,
+        0.016
+      ]
+    }
+  ],
+  "answers": [
+    {
+      "from": 11,
+      "to": 12,
+      "target": 594
+    },
+    {
+      "from": 13,
+      "to": 15,
+      "target": 594
+    },
+    {
+      "from": 16,
+      "to": 17,
+      "target": 594
+    },
+    {
+      "from": 18,
+      "to": 19,
+      "target": 594
+    },
+    {
+      "from": 20,
+      "to": 22,
+      "target": 594
+    },
+    {
+      "from": 23,
+      "to": 24,
+      "target": 595
+    },
+    {
+      "from": 25,
+      "to": 28,
+      "target": 595
+    },
+    {
+      "from": 29,
+      "to": 31,
+      "target": 595
+    },
+    {
+      "from": 32,
+      "to": 33,
+      "target": 595
+    },
+    {
+      "from": 35,
+      "to": 36,
+      "target": 596
+    },
+    {
+      "from": 37,
+      "to": 38,
+      "target": 596
+    },
+    {
+      "from": 39,
+      "to": 41,
+      "target": 596
+    },
+    {
+      "from": 42,
+      "to": 44,
+      "target": 596
+    },
+    {
+      "from": 45,
+      "to": 45,
+      "target": 596
+    },
+    {
+      "from": 46,
+      "to": 46,
+      "target": 596
+    },
+    {
+      "from": 48,
+      "to": 52,
+      "target": 597
+    },
+    {
+      "from": 53,
+      "to": 55,
+      "target": 597
+    },
+    {
+      "from": 56,
+      "to": 61,
+      "target": 597
+    },
+    {
+      "from": 62,
+      "to": 67,
+      "target": 598
+    },
+    {
+      "from": 68,
+      "to": 70,
+      "target": 598
+    },
+    {
+      "from": 72,
+      "to": 76,
+      "target": 598
+    },
+    {
+      "from": 77,
+      "to": 79,
+      "target": 598
+    },
+    {
+      "from": 80,
+      "to": 86,
+      "target": 598
+    },
+    {
+      "from": 87,
+      "to": 89,
+      "target": 599
+    },
+    {
+      "from": 90,
+      "to": 96,
+      "target": 599
+    },
+    {
+      "from": 97,
+      "to": 99,
+      "target": 599
+    },
+    {
+      "from": 101,
+      "to": 109,
+      "target": 599
+    },
+    {
+      "from": 110,
+      "to": 113,
+      "target": 600
+    },
+    {
+      "from": 114,
+      "to": 115,
+      "target": 600
+    },
+    {
+      "from": 117,
+      "to": 120,
+      "target": 600
+    },
+    {
+      "from": 121,
+      "to": 123,
+      "target": 600
+    },
+    {
+      "from": 124,
+      "to": 131,
+      "target": 600
+    },
+    {
+      "from": 132,
+      "to": 138,
+      "target": 601
+    },
+    {
+      "from": 139,
+      "to": 143,
+      "target": 601
+    },
+    {
+      "from": 144,
+      "to": 147,
+      "target": 601
+    },
+    {
+      "from": 148,
+      "to": 150,
+      "target": 601
+    },
+    {
+      "from": 152,
+      "to": 155,
+      "target": 601
+    },
+    {
+      "from": 156,
+      "to": 158,
+      "target": 602
+    },
+    {
+      "from": 159,
+      "to": 161,
+      "target": 602
+    },
+    {
+      "from": 162,
+      "to": 168,
+      "target": 602
+    },
+    {
+      "from": 169,
+      "to": 171,
+      "target": 602
+    },
+    {
+      "from": 172,
+      "to": 173,
+      "target": 603
+    },
+    {
+      "from": 175,
+      "to": 177,
+      "target": 603
+    },
+    {
+      "from": 178,
+      "to": 182,
+      "target": 603
+    },
+    {
+      "from": 183,
+      "to": 186,
+      "target": 603
+    },
+    {
+      "from": 187,
+      "to": 193,
+      "target": 603
+    },
+    {
+      "from": 194,
+      "to": 200,
+      "target": 604
+    },
+    {
+      "from": 205,
+      "to": 207,
+      "target": 604
+    },
+    {
+      "from": 209,
+      "to": 212,
+      "target": 604
+    },
+    {
+      "from": 213,
+      "to": 215,
+      "target": 604
+    },
+    {
+      "from": 216,
+      "to": 221,
+      "target": 605
+    },
+    {
+      "from": 222,
+      "to": 224,
+      "target": 605
+    },
+    {
+      "from": 225,
+      "to": 231,
+      "target": 605
+    },
+    {
+      "from": 232,
+      "to": 234,
+      "target": 606
+    },
+    {
+      "from": 235,
+      "to": 238,
+      "target": 606
+    },
+    {
+      "from": 239,
+      "to": 243,
+      "target": 606
+    },
+    {
+      "from": 245,
+      "to": 247,
+      "target": 607
+    },
+    {
+      "from": 248,
+      "to": 253,
+      "target": 607
+    },
+    {
+      "from": 254,
+      "to": 255,
+      "target": 607
+    },
+    {
+      "from": 257,
+      "to": 260,
+      "target": 607
+    },
+    {
+      "from": 261,
+      "to": 266,
+      "target": 607
+    },
+    {
+      "from": 267,
+      "to": 269,
+      "target": 607
+    },
+    {
+      "from": 270,
+      "to": 273,
+      "target": 608
+    },
+    {
+      "from": 274,
+      "to": 275,
+      "target": 608
+    },
+    {
+      "from": 276,
+      "to": 279,
+      "target": 608
+    },
+    {
+      "from": 280,
+      "to": 281,
+      "target": 608
+    },
+    {
+      "from": 282,
+      "to": 285,
+      "target": 608
+    },
+    {
+      "from": 286,
+      "to": 289,
+      "target": 609
+    },
+    {
+      "from": 291,
+      "to": 296,
+      "target": 609
+    },
+    {
+      "from": 297,
+      "to": 299,
+      "target": 609
+    },
+    {
+      "from": 300,
+      "to": 303,
+      "target": 609
+    },
+    {
+      "from": 304,
+      "to": 305,
+      "target": 610
+    },
+    {
+      "from": 307,
+      "to": 311,
+      "target": 610
+    },
+    {
+      "from": 312,
+      "to": 315,
+      "target": 610
+    },
+    {
+      "from": 316,
+      "to": 319,
+      "target": 610
+    },
+    {
+      "from": 320,
+      "to": 326,
+      "target": 610
+    },
+    {
+      "from": 327,
+      "to": 329,
+      "target": 611
+    },
+    {
+      "from": 330,
+      "to": 333,
+      "target": 611
+    },
+    {
+      "from": 335,
+      "to": 337,
+      "target": 611
+    },
+    {
+      "from": 338,
+      "to": 339,
+      "target": 612
+    },
+    {
+      "from": 340,
+      "to": 342,
+      "target": 612
+    },
+    {
+      "from": 343,
+      "to": 346,
+      "target": 612
+    },
+    {
+      "from": 347,
+      "to": 350,
+      "target": 613
+    },
+    {
+      "from": 351,
+      "to": 353,
+      "target": 613
+    },
+    {
+      "from": 354,
+      "to": 356,
+      "target": 613
+    },
+    {
+      "from": 357,
+      "to": 358,
+      "target": 613
+    },
+    {
+      "from": 360,
+      "to": 363,
+      "target": 614
+    },
+    {
+      "from": 364,
+      "to": 365,
+      "target": 614
+    },
+    {
+      "from": 366,
+      "to": 368,
+      "target": 614
+    },
+    {
+      "from": 369,
+      "to": 370,
+      "target": 614
+    },
+    {
+      "from": 371,
+      "to": 372,
+      "target": 614
+    },
+    {
+      "from": 374,
+      "to": 380,
+      "target": 614
+    },
+    {
+      "from": 381,
+      "to": 386,
+      "target": 615
+    },
+    {
+      "from": 387,
+      "to": 395,
+      "target": 615
+    },
+    {
+      "from": 400,
+      "to": 403,
+      "target": 615
+    },
+    {
+      "from": 405,
+      "to": 408,
+      "target": 616
+    },
+    {
+      "from": 409,
+      "to": 414,
+      "target": 616
+    },
+    {
+      "from": 415,
+      "to": 416,
+      "target": 616
+    },
+    {
+      "from": 417,
+      "to": 420,
+      "target": 616
+    },
+    {
+      "from": 422,
+      "to": 426,
+      "target": 616
+    },
+    {
+      "from": 427,
+      "to": 428,
+      "target": 617
+    },
+    {
+      "from": 429,
+      "to": 431,
+      "target": 617
+    },
+    {
+      "from": 432,
+      "to": 433,
+      "target": 617
+    },
+    {
+      "from": 434,
+      "to": 437,
+      "target": 617
+    },
+    {
+      "from": 438,
+      "to": 440,
+      "target": 617
+    },
+    {
+      "from": 441,
+      "to": 447,
+      "target": 618
+    },
+    {
+      "from": 448,
+      "to": 450,
+      "target": 618
+    },
+    {
+      "from": 452,
+      "to": 453,
+      "target": 618
+    },
+    {
+      "from": 454,
+      "to": 458,
+      "target": 618
+    },
+    {
+      "from": 459,
+      "to": 461,
+      "target": 619
+    },
+    {
+      "from": 462,
+      "to": 467,
+      "target": 619
+    },
+    {
+      "from": 468,
+      "to": 469,
+      "target": 619
+    },
+    {
+      "from": 471,
+      "to": 476,
+      "target": 619
+    },
+    {
+      "from": 477,
+      "to": 481,
+      "target": 620
+    },
+    {
+      "from": 482,
+      "to": 486,
+      "target": 620
+    },
+    {
+      "from": 489,
+      "to": 491,
+      "target": 620
+    },
+    {
+      "from": 492,
+      "to": 493,
+      "target": 620
+    },
+    {
+      "from": 494,
+      "to": 496,
+      "target": 620
+    },
+    {
+      "from": 497,
+      "to": 498,
+      "target": 620
+    },
+    {
+      "from": 499,
+      "to": 502,
+      "target": 621
+    },
+    {
+      "from": 503,
+      "to": 505,
+      "target": 621
+    },
+    {
+      "from": 507,
+      "to": 510,
+      "target": 621
+    },
+    {
+      "from": 511,
+      "to": 513,
+      "target": 622
+    },
+    {
+      "from": 514,
+      "to": 516,
+      "target": 622
+    },
+    {
+      "from": 517,
+      "to": 521,
+      "target": 622
+    },
+    {
+      "from": 522,
+      "to": 527,
+      "target": 622
+    },
+    {
+      "from": 528,
+      "to": 531,
+      "target": 622
+    },
+    {
+      "from": 533,
+      "to": 537,
+      "target": 623
+    },
+    {
+      "from": 538,
+      "to": 541,
+      "target": 623
+    },
+    {
+      "from": 542,
+      "to": 550,
+      "target": 623
+    },
+    {
+      "from": 551,
+      "to": 553,
+      "target": 624
+    },
+    {
+      "from": 554,
+      "to": 557,
+      "target": 624
+    },
+    {
+      "from": 558,
+      "to": 560,
+      "target": 624
+    },
+    {
+      "from": 563,
+      "to": 566,
+      "target": 625
+    },
+    {
+      "from": 567,
+      "to": 573,
+      "target": 625
+    },
+    {
+      "from": 574,
+      "to": 577,
+      "target": 625
+    },
+    {
+      "from": 578,
+      "to": 584,
+      "target": 625
+    },
+    {
+      "from": 585,
+      "to": 590,
+      "target": 625
+    },
+    {
+      "from": 591,
+      "to": 592,
+      "target": 625
+    }
+  ],
+  "pageOffset": 10,
+  "returnByEntry": true,
+  "footerRects": {
+    "odd": [
+      0.852,
+      0.926,
+      0.072,
+      0.061
+    ],
+    "even": [
+      0.084,
+      0.926,
+      0.073,
+      0.061
+    ]
+  }
+}

@@ -1,7 +1,6 @@
 {
   "imageBase": "https://raw.githubusercontent.com/ronandownes/gallery/capture-effectivemaths-1-620295754a/webp/",
   "pageOffset": 8,
-  "footerCorners": true,
   "contents": [
     7
   ],
@@ -258,5 +257,20 @@
         0.02846153846153846
       ]
     }
-  ]
+  ],
+  "returnByEntry": true,
+  "footerRects": {
+    "odd": [
+      0.918,
+      0.933,
+      0.072,
+      0.061
+    ],
+    "even": [
+      0.011,
+      0.933,
+      0.073,
+      0.061
+    ]
+  }
 }

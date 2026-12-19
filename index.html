@@ -57,6 +57,12 @@ main section h2{font-size:1.2rem;margin:0 0 .6rem}
 @media(prefers-reduced-motion:reduce){.card,.card:hover{transition:none;transform:none}}
 .card .pdf-download-link{border-top:1px solid #e8edf2;padding:10px 14px;color:#14549a;font-size:13px;font-weight:650}.card .pdf-download-link:hover{background:#e8f0fe}
 .card{display:flex;flex-direction:column}.card>a:first-child{height:auto;flex:1}.card .pdf-download-link{height:auto;flex:none}.capture-index{font-size:13px;color:var(--blue)}
+.book-actions{display:flex;align-items:stretch;flex-wrap:wrap;border-top:1px solid #e8edf2}
+.card .book-actions a{display:flex;flex:1 1 auto;align-items:center;justify-content:center;min-height:44px;height:auto;color:#14549a;font-size:13px;font-weight:650;padding:8px;line-height:1.3;text-align:center;border:0}
+.card .book-actions a:hover,.card .book-actions a:focus-visible{background:#e8f0fe}
+.card .book-actions .pdf-download-link{border-left:1px solid #e8edf2}
+.card .book-actions .toc-link{gap:6px}
+.toc-link::before{content:"";width:13px;height:2px;background:currentColor;box-shadow:0 4px currentColor,0 -4px currentColor}
 </style>
 </head>
 <body><header class="sitebar topbar"><a class="brand" href="https://ronandownes.github.io/" aria-label="Well Connected home"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 205 64" role="img" aria-label="Maths, four coloured dots"><g transform="translate(4 8)"><circle cx="10" cy="10" r="9" fill="#E63329"/><circle cx="34" cy="10" r="9" fill="#3FAE49"/><circle cx="10" cy="34" r="9" fill="#2D7DD2"/><circle cx="34" cy="34" r="9" fill="#1A1A1A"/></g><text x="63" y="38" font-family="Arial,Helvetica,sans-serif" font-size="33" font-weight="700" fill="#202124">Maths</text></svg></a><nav aria-label="Gallery navigation"><a href="https://ronandownes.github.io/">Home</a><a href="https://ronandownes.github.io/apps/">Apps</a><a href="index.html" class="active" aria-current="page">Gallery</a></nav></header><main><h1 class="sr-only">Maths gallery</h1>
@@ -108,8 +114,8 @@ main section h2{font-size:1.2rem;margin:0 0 .6rem}
   <a href="capture-library/reader.html?book=legacy-am4">
     <img class="card-thumb" decoding="async" src="am4/webp/001.webp" alt="">
     <div class="card-info">
-      <div class="card-title">AM 4</div>
-      <div class="card-meta">451 pages · 18 chapters</div>
+      <div class="card-title">Active Maths 4 · Book 1</div>
+      <div class="card-meta">Paper 1 · 15 chapters</div>
     </div>
   </a>
 </div>
@@ -117,8 +123,8 @@ main section h2{font-size:1.2rem;margin:0 0 .6rem}
   <a href="capture-library/reader.html?book=legacy-am42">
     <img class="card-thumb" decoding="async" src="am42/webp/001.webp" alt="">
     <div class="card-info">
-      <div class="card-title">AM 42</div>
-      <div class="card-meta">401 pages · 19 chapters</div>
+      <div class="card-title">Active Maths 4 · Book 2</div>
+      <div class="card-meta">Paper 2 · 12 chapters</div>
     </div>
   </a>
 </div>
@@ -130,7 +136,7 @@ main section h2{font-size:1.2rem;margin:0 0 .6rem}
     <img class="card-thumb" decoding="async" src="tt3/webp/001.webp" alt="">
     <div class="card-info">
       <div class="card-title">Text &amp; Tests 3</div>
-      <div class="card-meta">637 pages · 24 chapters</div>
+      <div class="card-meta">Earlier capture · 20 chapters</div>
     </div>
   </a>
 </div>
@@ -138,8 +144,8 @@ main section h2{font-size:1.2rem;margin:0 0 .6rem}
   <a href="capture-library/reader.html?book=legacy-am1">
     <img class="card-thumb" decoding="async" src="am1/webp/001.webp" alt="">
     <div class="card-info">
-      <div class="card-title">AM 1</div>
-      <div class="card-meta">627 pages · 45 chapters</div>
+      <div class="card-title">Active Maths 1</div>
+      <div class="card-meta">627 captured pages</div>
     </div>
   </a>
 </div>
@@ -147,8 +153,8 @@ main section h2{font-size:1.2rem;margin:0 0 .6rem}
   <a href="capture-library/reader.html?book=legacy-am1s">
     <img class="card-thumb" decoding="async" src="am1s/webp/001.webp" alt="">
     <div class="card-info">
-      <div class="card-title">am1s</div>
-      <div class="card-meta">290 pages</div>
+      <div class="card-title">Active Maths 1 Solutions</div>
+      <div class="card-meta">290 captured pages</div>
     </div>
   </a>
 </div>
@@ -156,8 +162,8 @@ main section h2{font-size:1.2rem;margin:0 0 .6rem}
   <a href="capture-library/reader.html?book=legacy-am2">
     <img class="card-thumb" decoding="async" src="am2/webp/001.webp" alt="">
     <div class="card-info">
-      <div class="card-title">am2</div>
-      <div class="card-meta">468 pages · 30 chapters</div>
+      <div class="card-title">Active Maths 2</div>
+      <div class="card-meta">468 captured pages</div>
     </div>
   </a>
 </div>
@@ -165,8 +171,8 @@ main section h2{font-size:1.2rem;margin:0 0 .6rem}
   <a href="capture-library/reader.html?book=legacy-am2s">
     <img class="card-thumb" decoding="async" src="am2s/webp/001.webp" alt="">
     <div class="card-info">
-      <div class="card-title">am2s</div>
-      <div class="card-meta">225 pages · 26 chapters</div>
+      <div class="card-title">Active Maths 2 Solutions</div>
+      <div class="card-meta">225 captured pages · pp. 45–59 missing</div>
     </div>
   </a>
 </div>
@@ -174,8 +180,8 @@ main section h2{font-size:1.2rem;margin:0 0 .6rem}
   <a href="capture-library/reader.html?book=legacy-am3">
     <img class="card-thumb" decoding="async" src="am3/webp/001.webp" alt="">
     <div class="card-info">
-      <div class="card-title">am3</div>
-      <div class="card-meta">540 pages · 25 chapters</div>
+      <div class="card-title">Active Maths 3</div>
+      <div class="card-meta">540 captured pages</div>
     </div>
   </a>
 </div>
@@ -183,8 +189,8 @@ main section h2{font-size:1.2rem;margin:0 0 .6rem}
   <a href="capture-library/reader.html?book=legacy-am3s">
     <img class="card-thumb" decoding="async" src="am3s/webp/001.webp" alt="">
     <div class="card-info">
-      <div class="card-title">am3s</div>
-      <div class="card-meta">256 pages · 20 chapters</div>
+      <div class="card-title">Active Maths 3 Solutions</div>
+      <div class="card-meta">256 captured pages</div>
     </div>
   </a>
 </div>
@@ -194,8 +200,8 @@ main section h2{font-size:1.2rem;margin:0 0 .6rem}
   <a href="capture-library/reader.html?book=legacy-fam">
     <img class="card-thumb" decoding="async" src="fam/webp/001.webp" alt="">
     <div class="card-info">
-      <div class="card-title">fam</div>
-      <div class="card-meta">335 pages · 19 chapters</div>
+      <div class="card-title">Fundamental Applied Maths</div>
+      <div class="card-meta">335 captured pages</div>
     </div>
   </a>
 </div>
@@ -203,8 +209,8 @@ main section h2{font-size:1.2rem;margin:0 0 .6rem}
   <a href="capture-library/reader.html?book=legacy-fams">
     <img class="card-thumb" decoding="async" src="fams/webp/001.webp" alt="">
     <div class="card-info">
-      <div class="card-title">fams</div>
-      <div class="card-meta">426 pages · 12 chapters</div>
+      <div class="card-title">Fundamental Applied Maths Solutions</div>
+      <div class="card-meta">426 captured pages</div>
     </div>
   </a>
 </div>
@@ -213,8 +219,8 @@ main section h2{font-size:1.2rem;margin:0 0 .6rem}
   <a href="capture-library/reader.html?book=legacy-lca1">
     <img class="card-thumb" decoding="async" src="lca1/webp/001.webp" alt="">
     <div class="card-info">
-      <div class="card-title">lca1</div>
-      <div class="card-meta">126 pages · 4 chapters</div>
+      <div class="card-title">LCA Maths 1</div>
+      <div class="card-meta">126 captured pages</div>
     </div>
   </a>
 </div>
@@ -222,8 +228,8 @@ main section h2{font-size:1.2rem;margin:0 0 .6rem}
   <a href="capture-library/reader.html?book=legacy-lca2">
     <img class="card-thumb" decoding="async" src="lca2/webp/001.webp" alt="">
     <div class="card-info">
-      <div class="card-title">lca2</div>
-      <div class="card-meta">140 pages · 4 chapters</div>
+      <div class="card-title">LCA Maths 2</div>
+      <div class="card-meta">140 captured pages</div>
     </div>
   </a>
 </div>
@@ -231,8 +237,8 @@ main section h2{font-size:1.2rem;margin:0 0 .6rem}
   <a href="capture-library/reader.html?book=legacy-lca3">
     <img class="card-thumb" decoding="async" src="lca3/webp/001.webp" alt="">
     <div class="card-info">
-      <div class="card-title">lca3</div>
-      <div class="card-meta">142 pages · 4 chapters</div>
+      <div class="card-title">LCA Maths 3</div>
+      <div class="card-meta">142 captured pages</div>
     </div>
   </a>
 </div>
@@ -240,8 +246,8 @@ main section h2{font-size:1.2rem;margin:0 0 .6rem}
   <a href="capture-library/reader.html?book=legacy-lca4">
     <img class="card-thumb" decoding="async" src="lca4/webp/001.webp" alt="">
     <div class="card-info">
-      <div class="card-title">lca4</div>
-      <div class="card-meta">144 pages · 5 chapters</div>
+      <div class="card-title">LCA Maths 4</div>
+      <div class="card-meta">144 captured pages</div>
     </div>
   </a>
 </div>
@@ -249,8 +255,8 @@ main section h2{font-size:1.2rem;margin:0 0 .6rem}
   <a href="capture-library/reader.html?book=legacy-ty">
     <img class="card-thumb" decoding="async" src="ty/webp/001.webp" alt="">
     <div class="card-info">
-      <div class="card-title">ty</div>
-      <div class="card-meta">124 pages · 13 chapters</div>
+      <div class="card-title">Transition Year Maths</div>
+      <div class="card-meta">124 captured pages</div>
     </div>
   </a>
 </div>
@@ -272,11 +278,26 @@ main section h2{font-size:1.2rem;margin:0 0 .6rem}
   const grid = document.getElementById('captured-book-grid');
   if (!grid) return;
   const legacy = {'effectivemaths-1':2,ttty:1};
-  const names = {tt1:'Text & Tests 1','effectivemaths-1':'Effective Maths 1',ttty:'Text & Tests for Transition Year'};
+  const names = {tt3:'Text & Tests 3',ttol2:'Text & Tests 2 – Ordinary Level',tthl2:'Text & Tests 2 – Higher Level',effectivemaths2:'Effective Maths 2',tt1:'Text & Tests 1','effectivemaths-1':'Effective Maths 1',ttty:'Text & Tests for Transition Year'};
   const el = (tag, cls, value) => {
     const node = document.createElement(tag); if (cls) node.className = cls;
     if (value !== undefined) node.textContent = value; return node;
   };
+  // A cover still opens at the beginning. Contents opens the book's own
+  // index directly. The reader chooses the correct sheet for this capture.
+  function addContents(card) {
+    const link=card.querySelector('a[href^="capture-library/reader.html?book="]');
+    if (!link || card.querySelector('.book-actions')) return;
+    const actions=el('div','book-actions');
+    const toc=el('a','toc-link','Contents');
+    toc.href=link.href+'#contents';
+    toc.setAttribute('aria-label','Contents for '+card.querySelector('.card-title').textContent);
+    actions.append(toc);
+    const pdf=card.querySelector('.pdf-download-link');
+    if(pdf)actions.append(pdf);
+    card.append(actions);
+  }
+  document.querySelectorAll('.card').forEach(addContents);
   const safeURL = (base, file, prefix) => {
     if (typeof base !== 'string' || typeof file !== 'string' || !base.startsWith(prefix) || !/^[a-zA-Z0-9._-]+$/.test(file)) return null;
     const url = new URL(file, base); return url.href.startsWith(prefix) ? url.href : null;
@@ -299,6 +320,7 @@ main section h2{font-size:1.2rem;margin:0 0 .6rem}
       body.append(el('div','card-title',title)); if (id!=='tt1') body.append(el('div','card-meta',Number.isInteger(m.captureCount) ? m.captureCount + ' captured pages' : 'Captured book')); link.append(body);card.append(link);
       const pdf = safeURL(m.downloadBase,m.fullPdf,'https://github.com/ronandownes/gallery/releases/download/capture-');
       if (pdf && id!=='tt1') {const download = el('a','pdf-download-link','Full book PDF ↓');download.href=pdf;card.append(download);}
+      addContents(card);
       return {id,card,order:Date.parse(m.publishedAt)||legacy[id]||Date.UTC(2026,11,19)};
     }));
     const ordered=results.filter(r=>r.status==='fulfilled'&&r.value).map(r=>r.value).sort((a,b)=>b.order-a.order||ids.indexOf(a.id)-ids.indexOf(b.id));

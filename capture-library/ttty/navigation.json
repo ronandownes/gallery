@@ -1,106 +1,871 @@
 {
   "imageBase": "https://raw.githubusercontent.com/ronandownes/gallery/capture-ttty-8125e0d377/webp/",
-  "pageOffset": 8,
-  "footerCorners": true,
   "contents": [
     5,
     6
   ],
+  "pageOffset": 8,
+  "returnByEntry": true,
+  "frontMatter": {
+    "5": {
+      "number": "iii",
+      "side": "right"
+    },
+    "6": {
+      "number": "iv",
+      "side": "left"
+    },
+    "7": {
+      "number": "v",
+      "side": "right"
+    }
+  },
+  "footerRects": {
+    "odd": [
+      0.864,
+      0.941,
+      0.068,
+      0.049
+    ],
+    "even": [
+      0.068,
+      0.941,
+      0.068,
+      0.049
+    ]
+  },
+  "footerCorners": true,
   "chapters": [
     {
-      "title": "Algebra through history",
+      "title": "Preface",
+      "start": "v",
+      "target": 7,
+      "contentsPage": 5,
+      "rect": [
+        0.093447,
+        0.164166,
+        0.813714,
+        0.026489
+      ]
+    },
+    {
+      "title": "1 · Algebra through history",
       "start": 1,
       "target": 9,
       "contentsPage": 5,
       "rect": [
-        0.09,
-        0.20384615384615384,
-        0.82,
-        0.023076923076923078
+        0.09466,
+        0.201457,
+        0.8125,
+        0.02949
+      ],
+      "sections": [
+        {
+          "title": "Part 1 · Working with equations",
+          "start": 2,
+          "target": 10,
+          "contentsPage": 5,
+          "rect": [
+            0.143811,
+            0.231033,
+            0.76335,
+            0.020489
+          ]
+        },
+        {
+          "title": "Part 2 · Manipulating and evaluating expressions",
+          "start": 3,
+          "target": 11,
+          "contentsPage": 5,
+          "rect": [
+            0.143811,
+            0.251607,
+            0.76335,
+            0.021346
+          ]
+        },
+        {
+          "title": "Part 3 · Linear equations",
+          "start": 6,
+          "target": 14,
+          "contentsPage": 5,
+          "rect": [
+            0.143811,
+            0.273039,
+            0.76335,
+            0.018345
+          ]
+        },
+        {
+          "title": "Part 4 · Simultaneous equations",
+          "start": 8,
+          "target": 16,
+          "contentsPage": 5,
+          "rect": [
+            0.143811,
+            0.29147,
+            0.76335,
+            0.019631
+          ]
+        },
+        {
+          "title": "Part 5 · Working in 3-Dimensions",
+          "start": 9,
+          "target": 17,
+          "contentsPage": 5,
+          "rect": [
+            0.143811,
+            0.311187,
+            0.76335,
+            0.019631
+          ]
+        },
+        {
+          "title": "Part 6 · Linear equations with one unknown",
+          "start": 11,
+          "target": 19,
+          "contentsPage": 5,
+          "rect": [
+            0.143811,
+            0.330904,
+            0.76335,
+            0.019203
+          ]
+        },
+        {
+          "title": "Part 7 · Problems involving rates",
+          "start": 13,
+          "target": 21,
+          "contentsPage": 5,
+          "rect": [
+            0.143811,
+            0.350193,
+            0.76335,
+            0.019631
+          ]
+        },
+        {
+          "title": "Part 8 · Problems with two unknowns",
+          "start": 14,
+          "target": 22,
+          "contentsPage": 5,
+          "rect": [
+            0.143811,
+            0.36991,
+            0.76335,
+            0.019631
+          ]
+        },
+        {
+          "title": "Part 9 · Solving word problems requiring 3 unknowns",
+          "start": 17,
+          "target": 25,
+          "contentsPage": 5,
+          "rect": [
+            0.143811,
+            0.389627,
+            0.76335,
+            0.020917
+          ]
+        },
+        {
+          "title": "Part 10 · Perfect squares / Completing the square",
+          "start": 19,
+          "target": 27,
+          "contentsPage": 5,
+          "rect": [
+            0.143811,
+            0.41063,
+            0.76335,
+            0.02006
+          ]
+        },
+        {
+          "title": "Algebra test",
+          "start": 22,
+          "target": 30,
+          "contentsPage": 5,
+          "rect": [
+            0.146238,
+            0.430776,
+            0.760922,
+            0.020489
+          ]
+        }
       ]
     },
     {
-      "title": "Geometry through history",
+      "title": "2 · Geometry through history",
       "start": 23,
       "target": 31,
       "contentsPage": 5,
       "rect": [
-        0.09,
-        0.4584615384615385,
-        0.82,
-        0.023076923076923078
+        0.09284,
+        0.456065,
+        0.81432,
+        0.029061
+      ],
+      "sections": [
+        {
+          "title": "Part 1 · Equation of a line",
+          "start": 24,
+          "target": 32,
+          "contentsPage": 5,
+          "rect": [
+            0.143811,
+            0.485212,
+            0.76335,
+            0.020917
+          ]
+        },
+        {
+          "title": "Part 2 · Parallel and perpendicular lines",
+          "start": 26,
+          "target": 34,
+          "contentsPage": 5,
+          "rect": [
+            0.143811,
+            0.506215,
+            0.76335,
+            0.019631
+          ]
+        },
+        {
+          "title": "Part 3 · Distance of a point from a line",
+          "start": 29,
+          "target": 37,
+          "contentsPage": 5,
+          "rect": [
+            0.143811,
+            0.525932,
+            0.76335,
+            0.019631
+          ]
+        },
+        {
+          "title": "Part 4 · The equation of a circle",
+          "start": 31,
+          "target": 39,
+          "contentsPage": 5,
+          "rect": [
+            0.143811,
+            0.545649,
+            0.76335,
+            0.019631
+          ]
+        },
+        {
+          "title": "Part 5 · Tangent to a circle",
+          "start": 33,
+          "target": 41,
+          "contentsPage": 5,
+          "rect": [
+            0.143811,
+            0.565366,
+            0.76335,
+            0.019631
+          ]
+        },
+        {
+          "title": "Part 6 · Plane geometry",
+          "start": 35,
+          "target": 43,
+          "contentsPage": 5,
+          "rect": [
+            0.143811,
+            0.585084,
+            0.76335,
+            0.019631
+          ]
+        },
+        {
+          "title": "Geometry test",
+          "start": 39,
+          "target": 47,
+          "contentsPage": 5,
+          "rect": [
+            0.146238,
+            0.604801,
+            0.760922,
+            0.021775
+          ]
+        }
       ]
     },
     {
-      "title": "Probability through history",
+      "title": "3 · Probability through history",
       "start": 40,
       "target": 48,
       "contentsPage": 5,
       "rect": [
-        0.09,
-        0.6338461538461538,
-        0.82,
-        0.023076923076923078
+        0.093447,
+        0.631376,
+        0.813714,
+        0.029061
+      ],
+      "sections": [
+        {
+          "title": "Part 1 · Elementary probability",
+          "start": 41,
+          "target": 49,
+          "contentsPage": 5,
+          "rect": [
+            0.143811,
+            0.660523,
+            0.76335,
+            0.022203
+          ]
+        },
+        {
+          "title": "Part 2 · Probability and sets",
+          "start": 44,
+          "target": 52,
+          "contentsPage": 5,
+          "rect": [
+            0.143811,
+            0.682812,
+            0.76335,
+            0.018345
+          ]
+        },
+        {
+          "title": "Part 3 · Mutually exclusive events (Or)",
+          "start": 46,
+          "target": 54,
+          "contentsPage": 5,
+          "rect": [
+            0.143811,
+            0.701243,
+            0.76335,
+            0.020489
+          ]
+        },
+        {
+          "title": "Part 4 · Independent events (And)",
+          "start": 49,
+          "target": 57,
+          "contentsPage": 5,
+          "rect": [
+            0.143811,
+            0.721817,
+            0.76335,
+            0.019631
+          ]
+        },
+        {
+          "title": "Probability test",
+          "start": 53,
+          "target": 61,
+          "contentsPage": 5,
+          "rect": [
+            0.146238,
+            0.741535,
+            0.760922,
+            0.021346
+          ]
+        }
       ]
     },
     {
-      "title": "Statistics through history",
+      "title": "4 · Statistics through history",
       "start": 54,
       "target": 62,
       "contentsPage": 5,
       "rect": [
-        0.09,
-        0.77,
-        0.82,
-        0.023076923076923078
+        0.092233,
+        0.767681,
+        0.814927,
+        0.027347
+      ],
+      "sections": [
+        {
+          "title": "Part 1 · Summary statistics",
+          "start": 55,
+          "target": 63,
+          "contentsPage": 5,
+          "rect": [
+            0.143811,
+            0.797257,
+            0.76335,
+            0.020489
+          ]
+        },
+        {
+          "title": "Part 2 · Mean, Median and Mode problems",
+          "start": 58,
+          "target": 66,
+          "contentsPage": 5,
+          "rect": [
+            0.143811,
+            0.817831,
+            0.76335,
+            0.02006
+          ]
+        },
+        {
+          "title": "Part 3 · Interquartile range",
+          "start": 60,
+          "target": 68,
+          "contentsPage": 5,
+          "rect": [
+            0.143811,
+            0.837977,
+            0.76335,
+            0.019203
+          ]
+        },
+        {
+          "title": "Part 4 · Standard deviation",
+          "start": 62,
+          "target": 70,
+          "contentsPage": 5,
+          "rect": [
+            0.143811,
+            0.857265,
+            0.76335,
+            0.019631
+          ]
+        },
+        {
+          "title": "Part 5 · The normal curve and standard deviation",
+          "start": 66,
+          "target": 74,
+          "contentsPage": 5,
+          "rect": [
+            0.143811,
+            0.876982,
+            0.76335,
+            0.02006
+          ]
+        },
+        {
+          "title": "Statistics test",
+          "start": 69,
+          "target": 77,
+          "contentsPage": 5,
+          "rect": [
+            0.146238,
+            0.897128,
+            0.760922,
+            0.021775
+          ]
+        }
       ]
     },
     {
-      "title": "Trigonometry through history",
+      "title": "5 · Trigonometry through history",
       "start": 70,
       "target": 78,
       "contentsPage": 6,
       "rect": [
-        0.09,
-        0.06692307692307692,
-        0.82,
-        0.023076923076923078
+        0.09284,
+        0.065152,
+        0.81432,
+        0.02949
+      ],
+      "sections": [
+        {
+          "title": "Part 1 · Pythagoras’s theorem",
+          "start": 71,
+          "target": 79,
+          "contentsPage": 6,
+          "rect": [
+            0.143811,
+            0.094728,
+            0.76335,
+            0.020917
+          ]
+        },
+        {
+          "title": "Part 2 · Trigonometric ratios",
+          "start": 76,
+          "target": 84,
+          "contentsPage": 6,
+          "rect": [
+            0.143811,
+            0.115731,
+            0.76335,
+            0.019631
+          ]
+        },
+        {
+          "title": "Part 3 · Surds",
+          "start": 79,
+          "target": 87,
+          "contentsPage": 6,
+          "rect": [
+            0.143811,
+            0.135448,
+            0.76335,
+            0.019631
+          ]
+        },
+        {
+          "title": "Part 4 · Inverse functions",
+          "start": 80,
+          "target": 88,
+          "contentsPage": 6,
+          "rect": [
+            0.143811,
+            0.155165,
+            0.76335,
+            0.019203
+          ]
+        },
+        {
+          "title": "Part 5 · Problem solving with trigonometry",
+          "start": 81,
+          "target": 89,
+          "contentsPage": 6,
+          "rect": [
+            0.143811,
+            0.174453,
+            0.76335,
+            0.021346
+          ]
+        },
+        {
+          "title": "Part 6 · Working in 3-Dimensions",
+          "start": 83,
+          "target": 91,
+          "contentsPage": 6,
+          "rect": [
+            0.143811,
+            0.195885,
+            0.76335,
+            0.018345
+          ]
+        },
+        {
+          "title": "Part 7 · Sine rule",
+          "start": 86,
+          "target": 94,
+          "contentsPage": 6,
+          "rect": [
+            0.143811,
+            0.214316,
+            0.76335,
+            0.019631
+          ]
+        },
+        {
+          "title": "Part 8 · Cosine rule",
+          "start": 89,
+          "target": 97,
+          "contentsPage": 6,
+          "rect": [
+            0.143811,
+            0.234033,
+            0.76335,
+            0.019631
+          ]
+        },
+        {
+          "title": "Part 9 · The area rule",
+          "start": 91,
+          "target": 99,
+          "contentsPage": 6,
+          "rect": [
+            0.143811,
+            0.253751,
+            0.76335,
+            0.02006
+          ]
+        },
+        {
+          "title": "Trigonometry test",
+          "start": 94,
+          "target": 102,
+          "contentsPage": 6,
+          "rect": [
+            0.146238,
+            0.273896,
+            0.760922,
+            0.021775
+          ]
+        }
       ]
     },
     {
-      "title": "Functions and Calculus through history",
+      "title": "6 · Functions and Calculus through history",
       "start": 95,
       "target": 103,
       "contentsPage": 6,
       "rect": [
-        0.09,
-        0.30230769230769233,
-        0.82,
-        0.023076923076923078
+        0.092233,
+        0.300043,
+        0.814927,
+        0.02949
+      ],
+      "sections": [
+        {
+          "title": "Part 1 · Functions",
+          "start": 96,
+          "target": 104,
+          "contentsPage": 6,
+          "rect": [
+            0.143811,
+            0.329619,
+            0.76335,
+            0.020489
+          ]
+        },
+        {
+          "title": "Part 2 · Types and properties of functions",
+          "start": 102,
+          "target": 110,
+          "contentsPage": 6,
+          "rect": [
+            0.143811,
+            0.350193,
+            0.76335,
+            0.020917
+          ]
+        },
+        {
+          "title": "Part 3 · Related graphs",
+          "start": 105,
+          "target": 113,
+          "contentsPage": 6,
+          "rect": [
+            0.143811,
+            0.371196,
+            0.76335,
+            0.018774
+          ]
+        },
+        {
+          "title": "Part 4 · Differential calculus",
+          "start": 108,
+          "target": 116,
+          "contentsPage": 6,
+          "rect": [
+            0.143811,
+            0.390056,
+            0.76335,
+            0.019631
+          ]
+        },
+        {
+          "title": "Part 5 · Calculus and turning points",
+          "start": 112,
+          "target": 120,
+          "contentsPage": 6,
+          "rect": [
+            0.143811,
+            0.409773,
+            0.76335,
+            0.02006
+          ]
+        },
+        {
+          "title": "Functions and Calculus test",
+          "start": 114,
+          "target": 122,
+          "contentsPage": 6,
+          "rect": [
+            0.146238,
+            0.429919,
+            0.760922,
+            0.021775
+          ]
+        }
       ]
     },
     {
-      "title": "Number – Patterns – Sequences through history",
+      "title": "7 · Number–Patterns–Sequences through history",
       "start": 115,
       "target": 123,
       "contentsPage": 6,
       "rect": [
-        0.09,
-        0.4576923076923077,
-        0.82,
-        0.023076923076923078
+        0.093447,
+        0.456065,
+        0.813714,
+        0.029061
+      ],
+      "sections": [
+        {
+          "title": "Part 1 · Number systems – Calculation",
+          "start": 116,
+          "target": 124,
+          "contentsPage": 6,
+          "rect": [
+            0.143811,
+            0.485212,
+            0.76335,
+            0.020917
+          ]
+        },
+        {
+          "title": "Part 2 · Patterns and sequences",
+          "start": 117,
+          "target": 125,
+          "contentsPage": 6,
+          "rect": [
+            0.143811,
+            0.506215,
+            0.76335,
+            0.019631
+          ]
+        },
+        {
+          "title": "Part 3 · Arithmetic sequences",
+          "start": 119,
+          "target": 127,
+          "contentsPage": 6,
+          "rect": [
+            0.143811,
+            0.525932,
+            0.76335,
+            0.02006
+          ]
+        },
+        {
+          "title": "Part 4 · Arithmetic series",
+          "start": 121,
+          "target": 129,
+          "contentsPage": 6,
+          "rect": [
+            0.143811,
+            0.546078,
+            0.76335,
+            0.019631
+          ]
+        },
+        {
+          "title": "Part 5 · Quadratic sequences",
+          "start": 124,
+          "target": 132,
+          "contentsPage": 6,
+          "rect": [
+            0.143811,
+            0.565795,
+            0.76335,
+            0.02006
+          ]
+        },
+        {
+          "title": "Number–Patterns–Sequences test",
+          "start": 127,
+          "target": 135,
+          "contentsPage": 6,
+          "rect": [
+            0.146238,
+            0.585941,
+            0.760922,
+            0.021346
+          ]
+        }
       ]
     },
     {
-      "title": "Complex Numbers through history",
+      "title": "8 · Complex Numbers through history",
       "start": 128,
       "target": 136,
       "contentsPage": 6,
       "rect": [
-        0.09,
-        0.6146153846153846,
-        0.82,
-        0.023076923076923078
+        0.09284,
+        0.612087,
+        0.81432,
+        0.029061
+      ],
+      "sections": [
+        {
+          "title": "Part 1 · Imaginary numbers",
+          "start": 129,
+          "target": 137,
+          "contentsPage": 6,
+          "rect": [
+            0.143811,
+            0.641234,
+            0.76335,
+            0.020917
+          ]
+        },
+        {
+          "title": "Part 2 · Complex numbers",
+          "start": 129,
+          "target": 137,
+          "contentsPage": 6,
+          "rect": [
+            0.143811,
+            0.662237,
+            0.76335,
+            0.02006
+          ]
+        },
+        {
+          "title": "Part 3 · Operations with complex numbers",
+          "start": 130,
+          "target": 138,
+          "contentsPage": 6,
+          "rect": [
+            0.143811,
+            0.682383,
+            0.76335,
+            0.019203
+          ]
+        },
+        {
+          "title": "Part 4 · Multiplying complex numbers",
+          "start": 131,
+          "target": 139,
+          "contentsPage": 6,
+          "rect": [
+            0.143811,
+            0.701672,
+            0.76335,
+            0.021346
+          ]
+        },
+        {
+          "title": "Part 5 · Dividing complex numbers",
+          "start": 133,
+          "target": 141,
+          "contentsPage": 6,
+          "rect": [
+            0.143811,
+            0.723103,
+            0.76335,
+            0.018345
+          ]
+        },
+        {
+          "title": "Part 6 · The Argand diagram",
+          "start": 134,
+          "target": 142,
+          "contentsPage": 6,
+          "rect": [
+            0.143811,
+            0.741535,
+            0.76335,
+            0.019203
+          ]
+        },
+        {
+          "title": "Part 7 · Complex numbers and transformations",
+          "start": 136,
+          "target": 144,
+          "contentsPage": 6,
+          "rect": [
+            0.143811,
+            0.760823,
+            0.76335,
+            0.02006
+          ]
+        },
+        {
+          "title": "Complex Numbers test",
+          "start": 140,
+          "target": 148,
+          "contentsPage": 6,
+          "rect": [
+            0.146238,
+            0.780969,
+            0.760922,
+            0.021775
+          ]
+        }
       ]
     },
     {
@@ -109,11 +874,950 @@
       "target": 149,
       "contentsPage": 6,
       "rect": [
-        0.09,
-        0.81,
-        0.82,
-        0.023076923076923078
+        0.09284,
+        0.808401,
+        0.81432,
+        0.026061
+      ],
+      "sections": [
+        {
+          "title": "1 · Algebra",
+          "start": 141,
+          "target": 149
+        },
+        {
+          "title": "2 · Geometry",
+          "start": 142,
+          "target": 150
+        },
+        {
+          "title": "3 · Probability",
+          "start": 143,
+          "target": 151
+        },
+        {
+          "title": "4 · Statistics",
+          "start": 145,
+          "target": 153
+        },
+        {
+          "title": "5 · Trigonometry",
+          "start": 146,
+          "target": 154
+        },
+        {
+          "title": "6 · Functions and Calculus",
+          "start": 147,
+          "target": 155
+        },
+        {
+          "title": "7 · Number–Patterns–Sequences",
+          "start": 150,
+          "target": 158
+        },
+        {
+          "title": "8 · Complex Numbers",
+          "start": 152,
+          "target": 160
+        }
       ]
+    }
+  ],
+  "entries": [
+    {
+      "title": "Preface",
+      "start": "v",
+      "target": 7,
+      "contentsPage": 5,
+      "rect": [
+        0.093447,
+        0.164166,
+        0.813714,
+        0.026489
+      ]
+    },
+    {
+      "title": "1 · Algebra through history",
+      "start": 1,
+      "target": 9,
+      "contentsPage": 5,
+      "rect": [
+        0.09466,
+        0.201457,
+        0.8125,
+        0.02949
+      ]
+    },
+    {
+      "title": "Part 1 · Working with equations",
+      "start": 2,
+      "target": 10,
+      "contentsPage": 5,
+      "rect": [
+        0.143811,
+        0.231033,
+        0.76335,
+        0.020489
+      ]
+    },
+    {
+      "title": "Part 2 · Manipulating and evaluating expressions",
+      "start": 3,
+      "target": 11,
+      "contentsPage": 5,
+      "rect": [
+        0.143811,
+        0.251607,
+        0.76335,
+        0.021346
+      ]
+    },
+    {
+      "title": "Part 3 · Linear equations",
+      "start": 6,
+      "target": 14,
+      "contentsPage": 5,
+      "rect": [
+        0.143811,
+        0.273039,
+        0.76335,
+        0.018345
+      ]
+    },
+    {
+      "title": "Part 4 · Simultaneous equations",
+      "start": 8,
+      "target": 16,
+      "contentsPage": 5,
+      "rect": [
+        0.143811,
+        0.29147,
+        0.76335,
+        0.019631
+      ]
+    },
+    {
+      "title": "Part 5 · Working in 3-Dimensions",
+      "start": 9,
+      "target": 17,
+      "contentsPage": 5,
+      "rect": [
+        0.143811,
+        0.311187,
+        0.76335,
+        0.019631
+      ]
+    },
+    {
+      "title": "Part 6 · Linear equations with one unknown",
+      "start": 11,
+      "target": 19,
+      "contentsPage": 5,
+      "rect": [
+        0.143811,
+        0.330904,
+        0.76335,
+        0.019203
+      ]
+    },
+    {
+      "title": "Part 7 · Problems involving rates",
+      "start": 13,
+      "target": 21,
+      "contentsPage": 5,
+      "rect": [
+        0.143811,
+        0.350193,
+        0.76335,
+        0.019631
+      ]
+    },
+    {
+      "title": "Part 8 · Problems with two unknowns",
+      "start": 14,
+      "target": 22,
+      "contentsPage": 5,
+      "rect": [
+        0.143811,
+        0.36991,
+        0.76335,
+        0.019631
+      ]
+    },
+    {
+      "title": "Part 9 · Solving word problems requiring 3 unknowns",
+      "start": 17,
+      "target": 25,
+      "contentsPage": 5,
+      "rect": [
+        0.143811,
+        0.389627,
+        0.76335,
+        0.020917
+      ]
+    },
+    {
+      "title": "Part 10 · Perfect squares / Completing the square",
+      "start": 19,
+      "target": 27,
+      "contentsPage": 5,
+      "rect": [
+        0.143811,
+        0.41063,
+        0.76335,
+        0.02006
+      ]
+    },
+    {
+      "title": "Algebra test",
+      "start": 22,
+      "target": 30,
+      "contentsPage": 5,
+      "rect": [
+        0.146238,
+        0.430776,
+        0.760922,
+        0.020489
+      ]
+    },
+    {
+      "title": "2 · Geometry through history",
+      "start": 23,
+      "target": 31,
+      "contentsPage": 5,
+      "rect": [
+        0.09284,
+        0.456065,
+        0.81432,
+        0.029061
+      ]
+    },
+    {
+      "title": "Part 1 · Equation of a line",
+      "start": 24,
+      "target": 32,
+      "contentsPage": 5,
+      "rect": [
+        0.143811,
+        0.485212,
+        0.76335,
+        0.020917
+      ]
+    },
+    {
+      "title": "Part 2 · Parallel and perpendicular lines",
+      "start": 26,
+      "target": 34,
+      "contentsPage": 5,
+      "rect": [
+        0.143811,
+        0.506215,
+        0.76335,
+        0.019631
+      ]
+    },
+    {
+      "title": "Part 3 · Distance of a point from a line",
+      "start": 29,
+      "target": 37,
+      "contentsPage": 5,
+      "rect": [
+        0.143811,
+        0.525932,
+        0.76335,
+        0.019631
+      ]
+    },
+    {
+      "title": "Part 4 · The equation of a circle",
+      "start": 31,
+      "target": 39,
+      "contentsPage": 5,
+      "rect": [
+        0.143811,
+        0.545649,
+        0.76335,
+        0.019631
+      ]
+    },
+    {
+      "title": "Part 5 · Tangent to a circle",
+      "start": 33,
+      "target": 41,
+      "contentsPage": 5,
+      "rect": [
+        0.143811,
+        0.565366,
+        0.76335,
+        0.019631
+      ]
+    },
+    {
+      "title": "Part 6 · Plane geometry",
+      "start": 35,
+      "target": 43,
+      "contentsPage": 5,
+      "rect": [
+        0.143811,
+        0.585084,
+        0.76335,
+        0.019631
+      ]
+    },
+    {
+      "title": "Geometry test",
+      "start": 39,
+      "target": 47,
+      "contentsPage": 5,
+      "rect": [
+        0.146238,
+        0.604801,
+        0.760922,
+        0.021775
+      ]
+    },
+    {
+      "title": "3 · Probability through history",
+      "start": 40,
+      "target": 48,
+      "contentsPage": 5,
+      "rect": [
+        0.093447,
+        0.631376,
+        0.813714,
+        0.029061
+      ]
+    },
+    {
+      "title": "Part 1 · Elementary probability",
+      "start": 41,
+      "target": 49,
+      "contentsPage": 5,
+      "rect": [
+        0.143811,
+        0.660523,
+        0.76335,
+        0.022203
+      ]
+    },
+    {
+      "title": "Part 2 · Probability and sets",
+      "start": 44,
+      "target": 52,
+      "contentsPage": 5,
+      "rect": [
+        0.143811,
+        0.682812,
+        0.76335,
+        0.018345
+      ]
+    },
+    {
+      "title": "Part 3 · Mutually exclusive events (Or)",
+      "start": 46,
+      "target": 54,
+      "contentsPage": 5,
+      "rect": [
+        0.143811,
+        0.701243,
+        0.76335,
+        0.020489
+      ]
+    },
+    {
+      "title": "Part 4 · Independent events (And)",
+      "start": 49,
+      "target": 57,
+      "contentsPage": 5,
+      "rect": [
+        0.143811,
+        0.721817,
+        0.76335,
+        0.019631
+      ]
+    },
+    {
+      "title": "Probability test",
+      "start": 53,
+      "target": 61,
+      "contentsPage": 5,
+      "rect": [
+        0.146238,
+        0.741535,
+        0.760922,
+        0.021346
+      ]
+    },
+    {
+      "title": "4 · Statistics through history",
+      "start": 54,
+      "target": 62,
+      "contentsPage": 5,
+      "rect": [
+        0.092233,
+        0.767681,
+        0.814927,
+        0.027347
+      ]
+    },
+    {
+      "title": "Part 1 · Summary statistics",
+      "start": 55,
+      "target": 63,
+      "contentsPage": 5,
+      "rect": [
+        0.143811,
+        0.797257,
+        0.76335,
+        0.020489
+      ]
+    },
+    {
+      "title": "Part 2 · Mean, Median and Mode problems",
+      "start": 58,
+      "target": 66,
+      "contentsPage": 5,
+      "rect": [
+        0.143811,
+        0.817831,
+        0.76335,
+        0.02006
+      ]
+    },
+    {
+      "title": "Part 3 · Interquartile range",
+      "start": 60,
+      "target": 68,
+      "contentsPage": 5,
+      "rect": [
+        0.143811,
+        0.837977,
+        0.76335,
+        0.019203
+      ]
+    },
+    {
+      "title": "Part 4 · Standard deviation",
+      "start": 62,
+      "target": 70,
+      "contentsPage": 5,
+      "rect": [
+        0.143811,
+        0.857265,
+        0.76335,
+        0.019631
+      ]
+    },
+    {
+      "title": "Part 5 · The normal curve and standard deviation",
+      "start": 66,
+      "target": 74,
+      "contentsPage": 5,
+      "rect": [
+        0.143811,
+        0.876982,
+        0.76335,
+        0.02006
+      ]
+    },
+    {
+      "title": "Statistics test",
+      "start": 69,
+      "target": 77,
+      "contentsPage": 5,
+      "rect": [
+        0.146238,
+        0.897128,
+        0.760922,
+        0.021775
+      ]
+    },
+    {
+      "title": "5 · Trigonometry through history",
+      "start": 70,
+      "target": 78,
+      "contentsPage": 6,
+      "rect": [
+        0.09284,
+        0.065152,
+        0.81432,
+        0.02949
+      ]
+    },
+    {
+      "title": "Part 1 · Pythagoras’s theorem",
+      "start": 71,
+      "target": 79,
+      "contentsPage": 6,
+      "rect": [
+        0.143811,
+        0.094728,
+        0.76335,
+        0.020917
+      ]
+    },
+    {
+      "title": "Part 2 · Trigonometric ratios",
+      "start": 76,
+      "target": 84,
+      "contentsPage": 6,
+      "rect": [
+        0.143811,
+        0.115731,
+        0.76335,
+        0.019631
+      ]
+    },
+    {
+      "title": "Part 3 · Surds",
+      "start": 79,
+      "target": 87,
+      "contentsPage": 6,
+      "rect": [
+        0.143811,
+        0.135448,
+        0.76335,
+        0.019631
+      ]
+    },
+    {
+      "title": "Part 4 · Inverse functions",
+      "start": 80,
+      "target": 88,
+      "contentsPage": 6,
+      "rect": [
+        0.143811,
+        0.155165,
+        0.76335,
+        0.019203
+      ]
+    },
+    {
+      "title": "Part 5 · Problem solving with trigonometry",
+      "start": 81,
+      "target": 89,
+      "contentsPage": 6,
+      "rect": [
+        0.143811,
+        0.174453,
+        0.76335,
+        0.021346
+      ]
+    },
+    {
+      "title": "Part 6 · Working in 3-Dimensions",
+      "start": 83,
+      "target": 91,
+      "contentsPage": 6,
+      "rect": [
+        0.143811,
+        0.195885,
+        0.76335,
+        0.018345
+      ]
+    },
+    {
+      "title": "Part 7 · Sine rule",
+      "start": 86,
+      "target": 94,
+      "contentsPage": 6,
+      "rect": [
+        0.143811,
+        0.214316,
+        0.76335,
+        0.019631
+      ]
+    },
+    {
+      "title": "Part 8 · Cosine rule",
+      "start": 89,
+      "target": 97,
+      "contentsPage": 6,
+      "rect": [
+        0.143811,
+        0.234033,
+        0.76335,
+        0.019631
+      ]
+    },
+    {
+      "title": "Part 9 · The area rule",
+      "start": 91,
+      "target": 99,
+      "contentsPage": 6,
+      "rect": [
+        0.143811,
+        0.253751,
+        0.76335,
+        0.02006
+      ]
+    },
+    {
+      "title": "Trigonometry test",
+      "start": 94,
+      "target": 102,
+      "contentsPage": 6,
+      "rect": [
+        0.146238,
+        0.273896,
+        0.760922,
+        0.021775
+      ]
+    },
+    {
+      "title": "6 · Functions and Calculus through history",
+      "start": 95,
+      "target": 103,
+      "contentsPage": 6,
+      "rect": [
+        0.092233,
+        0.300043,
+        0.814927,
+        0.02949
+      ]
+    },
+    {
+      "title": "Part 1 · Functions",
+      "start": 96,
+      "target": 104,
+      "contentsPage": 6,
+      "rect": [
+        0.143811,
+        0.329619,
+        0.76335,
+        0.020489
+      ]
+    },
+    {
+      "title": "Part 2 · Types and properties of functions",
+      "start": 102,
+      "target": 110,
+      "contentsPage": 6,
+      "rect": [
+        0.143811,
+        0.350193,
+        0.76335,
+        0.020917
+      ]
+    },
+    {
+      "title": "Part 3 · Related graphs",
+      "start": 105,
+      "target": 113,
+      "contentsPage": 6,
+      "rect": [
+        0.143811,
+        0.371196,
+        0.76335,
+        0.018774
+      ]
+    },
+    {
+      "title": "Part 4 · Differential calculus",
+      "start": 108,
+      "target": 116,
+      "contentsPage": 6,
+      "rect": [
+        0.143811,
+        0.390056,
+        0.76335,
+        0.019631
+      ]
+    },
+    {
+      "title": "Part 5 · Calculus and turning points",
+      "start": 112,
+      "target": 120,
+      "contentsPage": 6,
+      "rect": [
+        0.143811,
+        0.409773,
+        0.76335,
+        0.02006
+      ]
+    },
+    {
+      "title": "Functions and Calculus test",
+      "start": 114,
+      "target": 122,
+      "contentsPage": 6,
+      "rect": [
+        0.146238,
+        0.429919,
+        0.760922,
+        0.021775
+      ]
+    },
+    {
+      "title": "7 · Number–Patterns–Sequences through history",
+      "start": 115,
+      "target": 123,
+      "contentsPage": 6,
+      "rect": [
+        0.093447,
+        0.456065,
+        0.813714,
+        0.029061
+      ]
+    },
+    {
+      "title": "Part 1 · Number systems – Calculation",
+      "start": 116,
+      "target": 124,
+      "contentsPage": 6,
+      "rect": [
+        0.143811,
+        0.485212,
+        0.76335,
+        0.020917
+      ]
+    },
+    {
+      "title": "Part 2 · Patterns and sequences",
+      "start": 117,
+      "target": 125,
+      "contentsPage": 6,
+      "rect": [
+        0.143811,
+        0.506215,
+        0.76335,
+        0.019631
+      ]
+    },
+    {
+      "title": "Part 3 · Arithmetic sequences",
+      "start": 119,
+      "target": 127,
+      "contentsPage": 6,
+      "rect": [
+        0.143811,
+        0.525932,
+        0.76335,
+        0.02006
+      ]
+    },
+    {
+      "title": "Part 4 · Arithmetic series",
+      "start": 121,
+      "target": 129,
+      "contentsPage": 6,
+      "rect": [
+        0.143811,
+        0.546078,
+        0.76335,
+        0.019631
+      ]
+    },
+    {
+      "title": "Part 5 · Quadratic sequences",
+      "start": 124,
+      "target": 132,
+      "contentsPage": 6,
+      "rect": [
+        0.143811,
+        0.565795,
+        0.76335,
+        0.02006
+      ]
+    },
+    {
+      "title": "Number–Patterns–Sequences test",
+      "start": 127,
+      "target": 135,
+      "contentsPage": 6,
+      "rect": [
+        0.146238,
+        0.585941,
+        0.760922,
+        0.021346
+      ]
+    },
+    {
+      "title": "8 · Complex Numbers through history",
+      "start": 128,
+      "target": 136,
+      "contentsPage": 6,
+      "rect": [
+        0.09284,
+        0.612087,
+        0.81432,
+        0.029061
+      ]
+    },
+    {
+      "title": "Part 1 · Imaginary numbers",
+      "start": 129,
+      "target": 137,
+      "contentsPage": 6,
+      "rect": [
+        0.143811,
+        0.641234,
+        0.76335,
+        0.020917
+      ]
+    },
+    {
+      "title": "Part 2 · Complex numbers",
+      "start": 129,
+      "target": 137,
+      "contentsPage": 6,
+      "rect": [
+        0.143811,
+        0.662237,
+        0.76335,
+        0.02006
+      ]
+    },
+    {
+      "title": "Part 3 · Operations with complex numbers",
+      "start": 130,
+      "target": 138,
+      "contentsPage": 6,
+      "rect": [
+        0.143811,
+        0.682383,
+        0.76335,
+        0.019203
+      ]
+    },
+    {
+      "title": "Part 4 · Multiplying complex numbers",
+      "start": 131,
+      "target": 139,
+      "contentsPage": 6,
+      "rect": [
+        0.143811,
+        0.701672,
+        0.76335,
+        0.021346
+      ]
+    },
+    {
+      "title": "Part 5 · Dividing complex numbers",
+      "start": 133,
+      "target": 141,
+      "contentsPage": 6,
+      "rect": [
+        0.143811,
+        0.723103,
+        0.76335,
+        0.018345
+      ]
+    },
+    {
+      "title": "Part 6 · The Argand diagram",
+      "start": 134,
+      "target": 142,
+      "contentsPage": 6,
+      "rect": [
+        0.143811,
+        0.741535,
+        0.76335,
+        0.019203
+      ]
+    },
+    {
+      "title": "Part 7 · Complex numbers and transformations",
+      "start": 136,
+      "target": 144,
+      "contentsPage": 6,
+      "rect": [
+        0.143811,
+        0.760823,
+        0.76335,
+        0.02006
+      ]
+    },
+    {
+      "title": "Complex Numbers test",
+      "start": 140,
+      "target": 148,
+      "contentsPage": 6,
+      "rect": [
+        0.146238,
+        0.780969,
+        0.760922,
+        0.021775
+      ]
+    },
+    {
+      "title": "Answers",
+      "start": 141,
+      "target": 149,
+      "contentsPage": 6,
+      "rect": [
+        0.09284,
+        0.808401,
+        0.81432,
+        0.026061
+      ]
+    }
+  ],
+  "answers": [
+    {
+      "from": 9,
+      "to": 22,
+      "target": 149
+    },
+    {
+      "from": 23,
+      "to": 36,
+      "target": 150
+    },
+    {
+      "from": 37,
+      "to": 51,
+      "target": 151
+    },
+    {
+      "from": 52,
+      "to": 61,
+      "target": 152
+    },
+    {
+      "from": 62,
+      "to": 76,
+      "target": 153
+    },
+    {
+      "from": 77,
+      "to": 101,
+      "target": 154
+    },
+    {
+      "from": 102,
+      "to": 109,
+      "target": 155
+    },
+    {
+      "from": 110,
+      "to": 115,
+      "target": 157
+    },
+    {
+      "from": 116,
+      "to": 127,
+      "target": 158
+    },
+    {
+      "from": 128,
+      "to": 134,
+      "target": 159
+    },
+    {
+      "from": 135,
+      "to": 142,
+      "target": 160
+    },
+    {
+      "from": 143,
+      "to": 143,
+      "target": 161
+    },
+    {
+      "from": 144,
+      "to": 148,
+      "target": 162
     }
   ]
 }

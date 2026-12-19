@@ -1,8 +1,6 @@
 {
   "imageBase": "https://raw.githubusercontent.com/ronandownes/gallery/capture-tt3-24f9aea646/webp/",
   "pageOffset": 10,
-  "footerZone": true,
-  "footerCorners": false,
   "contents": [
     5,
     6,
@@ -4020,5 +4018,20 @@
       "label": "Enlargements, Transformations and Constructions",
       "kind": "chapter"
     }
-  ]
+  ],
+  "returnByEntry": true,
+  "footerRects": {
+    "odd": [
+      0.852,
+      0.925,
+      0.072,
+      0.061
+    ],
+    "even": [
+      0.084,
+      0.925,
+      0.073,
+      0.061
+    ]
+  }
 }

@@ -1,7 +1,6 @@
 {
   "imageBase": "https://raw.githubusercontent.com/ronandownes/gallery/capture-effectivemaths2-2a6193b8f8/webp/",
   "pageOffset": 8,
-  "footerCorners": true,
   "frontMatter": {
     "5": {
       "number": "iii",
@@ -25,147 +24,267 @@
       "start": 1,
       "target": 9,
       "contentsPage": 7,
-      "rect": [0.11, 0.19144, 0.835, 0.035]
+      "rect": [
+        0.11,
+        0.19144,
+        0.835,
+        0.035
+      ]
     },
     {
       "title": "22. Introduction to Probability",
       "start": 15,
       "target": 23,
       "contentsPage": 7,
-      "rect": [0.11, 0.22711, 0.835, 0.035]
+      "rect": [
+        0.11,
+        0.22711,
+        0.835,
+        0.035
+      ]
     },
     {
       "title": "23. Rules of Probability",
       "start": 31,
       "target": 39,
       "contentsPage": 7,
-      "rect": [0.11, 0.26278, 0.835, 0.035]
+      "rect": [
+        0.11,
+        0.26278,
+        0.835,
+        0.035
+      ]
     },
     {
       "title": "24. Expected Value and Games",
       "start": 54,
       "target": 62,
       "contentsPage": 7,
-      "rect": [0.11, 0.29845, 0.835, 0.035]
+      "rect": [
+        0.11,
+        0.29845,
+        0.835,
+        0.035
+      ]
     },
     {
       "title": "25. Introduction to Differentiation",
       "start": 65,
       "target": 73,
       "contentsPage": 7,
-      "rect": [0.11, 0.33412, 0.835, 0.035]
+      "rect": [
+        0.11,
+        0.33412,
+        0.835,
+        0.035
+      ]
     },
     {
       "title": "26. Differentiation by Rule",
       "start": 84,
       "target": 92,
       "contentsPage": 7,
-      "rect": [0.11, 0.36979, 0.835, 0.035]
+      "rect": [
+        0.11,
+        0.36979,
+        0.835,
+        0.035
+      ]
     },
     {
       "title": "27. Curve Sketching",
       "start": 111,
       "target": 119,
       "contentsPage": 7,
-      "rect": [0.11, 0.40546, 0.835, 0.035]
+      "rect": [
+        0.11,
+        0.40546,
+        0.835,
+        0.035
+      ]
     },
     {
       "title": "28. Applications of Differentiation",
       "start": 141,
       "target": 149,
       "contentsPage": 7,
-      "rect": [0.11, 0.44114, 0.835, 0.035]
+      "rect": [
+        0.11,
+        0.44114,
+        0.835,
+        0.035
+      ]
     },
     {
       "title": "29. Sequences and Series",
       "start": 157,
       "target": 165,
       "contentsPage": 7,
-      "rect": [0.11, 0.47681, 0.835, 0.035]
+      "rect": [
+        0.11,
+        0.47681,
+        0.835,
+        0.035
+      ]
     },
     {
       "title": "30. Arithmetic and Money",
       "start": 182,
       "target": 190,
       "contentsPage": 7,
-      "rect": [0.11, 0.51248, 0.835, 0.035]
+      "rect": [
+        0.11,
+        0.51248,
+        0.835,
+        0.035
+      ]
     },
     {
       "title": "31. Financial Maths",
       "start": 210,
       "target": 218,
       "contentsPage": 7,
-      "rect": [0.11, 0.54815, 0.835, 0.035]
+      "rect": [
+        0.11,
+        0.54815,
+        0.835,
+        0.035
+      ]
     },
     {
       "title": "32. Proof by Induction",
       "start": 243,
       "target": 251,
       "contentsPage": 7,
-      "rect": [0.11, 0.58382, 0.835, 0.035]
+      "rect": [
+        0.11,
+        0.58382,
+        0.835,
+        0.035
+      ]
     },
     {
       "title": "33. Complex Numbers 1",
       "start": 255,
       "target": 263,
       "contentsPage": 7,
-      "rect": [0.11, 0.61949, 0.835, 0.035]
+      "rect": [
+        0.11,
+        0.61949,
+        0.835,
+        0.035
+      ]
     },
     {
       "title": "34. Complex Numbers 2",
       "start": 280,
       "target": 288,
       "contentsPage": 7,
-      "rect": [0.11, 0.65516, 0.835, 0.035]
+      "rect": [
+        0.11,
+        0.65516,
+        0.835,
+        0.035
+      ]
     },
     {
       "title": "35. Integration",
       "start": 302,
       "target": 310,
       "contentsPage": 7,
-      "rect": [0.11, 0.69083, 0.835, 0.035]
+      "rect": [
+        0.11,
+        0.69083,
+        0.835,
+        0.035
+      ]
     },
     {
       "title": "36. Introduction to Statistics",
       "start": 330,
       "target": 338,
       "contentsPage": 7,
-      "rect": [0.11, 0.7265, 0.835, 0.035]
+      "rect": [
+        0.11,
+        0.7265,
+        0.835,
+        0.035
+      ]
     },
     {
       "title": "37. Representing and Analysing Data",
       "start": 354,
       "target": 362,
       "contentsPage": 7,
-      "rect": [0.11, 0.76217, 0.835, 0.035]
+      "rect": [
+        0.11,
+        0.76217,
+        0.835,
+        0.035
+      ]
     },
     {
       "title": "38. Correlation",
       "start": 388,
       "target": 396,
       "contentsPage": 7,
-      "rect": [0.11, 0.79784, 0.835, 0.035]
+      "rect": [
+        0.11,
+        0.79784,
+        0.835,
+        0.035
+      ]
     },
     {
       "title": "39. Normal Distributions",
       "start": 410,
       "target": 418,
       "contentsPage": 7,
-      "rect": [0.11, 0.83351, 0.835, 0.035]
+      "rect": [
+        0.11,
+        0.83351,
+        0.835,
+        0.035
+      ]
     },
     {
       "title": "40. Inferential Statistics",
       "start": 429,
       "target": 437,
       "contentsPage": 7,
-      "rect": [0.11, 0.86918, 0.835, 0.035]
+      "rect": [
+        0.11,
+        0.86918,
+        0.835,
+        0.035
+      ]
     },
     {
       "title": "Answers to Questions",
       "start": 456,
       "target": 464,
       "contentsPage": 7,
-      "rect": [0.11, 0.90485, 0.835, 0.035]
+      "rect": [
+        0.11,
+        0.90485,
+        0.835,
+        0.035
+      ]
     }
-  ]
+  ],
+  "returnByEntry": true,
+  "footerRects": {
+    "odd": [
+      0.924,
+      0.938,
+      0.072,
+      0.061
+    ],
+    "even": [
+      0.011,
+      0.938,
+      0.073,
+      0.061
+    ]
+  }
 }

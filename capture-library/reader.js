@@ -1,25 +1,37 @@
 'use strict';
 (async()=>{
 const $=id=>document.getElementById(id);
-const id=new URLSearchParams(location.search).get('book');
+const requested=new URLSearchParams(location.search).get('book');
+if(requested==='activescience'){location.replace('../index.html');return;}
+const id=['physicsbook','thephysicsbook'].includes(requested)?'the-physics-book':requested;
+if(id!==requested)history.replaceState(null,'','?book='+id+location.hash);
 if(!id||!/^[a-z0-9-]+$/.test(id))throw Error('Invalid book');
 const get=async path=>{const r=await fetch(path,{cache:'no-cache'});if(!r.ok)throw Error('Book data unavailable');return r.json()};
 const m=await get(id+'/index.json');const n=m.pages.length;
-const title=({'tt1':'Text & Tests 1','ttty':'Text & Tests for Transition Year','effectivemaths-1':'Effective Maths 1','effectivemaths2':'Effective Maths 2','tt3':'Text & Tests 3','ttol2':'Text & Tests 2 – Ordinary Level','tthl2':'Text & Tests 2 – Higher Level','physicsbook':'The Physics Book','activescience':'Active Science'})[id]||m.title;
+const title=({'tt1':'Text & Tests 1','ttty':'Text & Tests for Transition Year','effectivemaths-1':'Effective Maths 1','effectivemaths2':'Effective Maths 2','tt3':'Text & Tests 3','ttol2':'Text & Tests 2 – Ordinary Level','tthl2':'Text & Tests 2 – Higher Level'})[id]||m.title;
 document.title=$('title').textContent=title;
 const same=(v,min,max)=>Number.isInteger(v)&&v>=min&&v<=max;
 let nav=await get(id+'/navigation.json').catch(()=>null);
 if(nav?.imageBase!==m.imageBase)nav=null;
 if(!nav&&m.navigation)nav={...m.navigation,imageBase:m.imageBase};
 const contents=(nav?.contents||m.contents||[]).filter(p=>same(p,1,n));
-const offset=Number.isInteger(nav?.pageOffset)?nav.pageOffset:(Number.isInteger(m.pageOffset)&&(m.legacy||m.chapters?.length)?m.pageOffset:null);
+const offset=nav?.useCaptureNumbers?null:Number.isInteger(nav?.pageOffset)?nav.pageOffset:(Number.isInteger(m.pageOffset)&&(m.legacy||m.chapters?.length)?m.pageOffset:null);
+// Some captures skip a range of printed pages. Use the same correspondence
+// for the number field, labels, links and left/right page-number position.
+const lastPage=same(nav?.lastNumberedCapture,1,n)?nav.lastNumberedCapture:n;
+const spans=(nav?.pageOffsets||[]).filter(s=>same(s.from,1,n)&&Number.isInteger(s.offset)).sort((a,b)=>b.from-a.from);
+const printed=p=>p-(spans.find(s=>p>=s.from)?.offset??offset??0);
+const pageIndex=new Map();
+for(let p=1;p<=lastPage;p++)if(printed(p)>0&&!nav?.frontMatter?.[p])pageIndex.set(printed(p),p);
 const valid=c=>same(c.target,1,n)&&contents.includes(c.contentsPage)&&Array.isArray(c.rect)&&c.rect.length===4&&c.rect.every(v=>Number.isFinite(v)&&v>=0&&v<=1);
 const mapped=(nav?.chapters||[]).filter(valid).sort((a,b)=>a.target-b.target);
 const entries=(nav?.entries||mapped).filter(valid);
-const chapters=mapped.length?mapped:(m.legacyToc||m.chapters||[]).map(c=>({...c,target:c.target??c.start+m.pageOffset})).filter(c=>same(c.target,1,n));
+const menu=(nav?.menu||[]).filter(c=>same(c.target,1,n));
+const chapters=menu.length?menu:mapped.length?mapped:(m.legacyToc||m.chapters||[]).map(c=>({...c,target:c.target??pageIndex.get(c.start)})).filter(c=>same(c.target,1,n));
 let current=1,lastReading=0,returnContents=0,returnAssociation=0,answerReturn=null;
-const answerStart=chapters.find(c=>/^answers(?:\s|$)/i.test(c.title))?.target||0;
-const answerEnd=answerStart?(chapters.find(c=>c.target>answerStart)?.target||n+1)-1:0;
+const answerChapters=mapped.length?mapped:chapters;
+const answerStart=answerChapters.find(c=>/^answers(?:\s|$)/i.test(c.title))?.target||0;
+const answerEnd=answerStart?(answerChapters.find(c=>c.target>answerStart)?.target||n+1)-1:0;
 const inAnswers=p=>Boolean(answerStart&&p>=answerStart&&p<=answerEnd);
 const answerLinks=(nav?.answers||[]).filter?.(a=>same(a.from,1,n)&&same(a.target,answerStart,answerEnd))||[];
 const pairSpotValid=s=>same(s?.page,1,n)&&Array.isArray(s.rect)&&s.rect.length===4&&s.rect.every(v=>Number.isFinite(v)&&v>=0&&v<=1)&&s.rect[2]>0&&s.rect[3]>0&&s.rect[0]+s.rect[2]<=1&&s.rect[1]+s.rect[3]<=1;
@@ -35,34 +47,66 @@ function answerJump(){if(!answerStart)return;if(inAnswers(current)&&answerReturn
 function addspot(rect,label,action,isToc=false){const e=document.createElement('button');e.type='button';e.className='spot'+(isToc?' toc':'');e.style.left=rect[0]*100+'%';e.style.top=rect[1]*100+'%';e.style.width=rect[2]*100+'%';e.style.height=rect[3]*100+'%';e.title=label;e.setAttribute('aria-label',label);e.onclick=action;$('spots').append(e);return e}
 const returnEntries=nav?.returnByEntry?[...entries].sort((a,b)=>a.target-b.target||a.contentsPage-b.contentsPage):mapped;
 function relevant(p){return [...returnEntries].reverse().find(c=>c.target<=p)?.contentsPage||contents[0]}
-function toContents(){if(!contents.length){if(chapters.length){$('chapters').focus();try{$('chapters').showPicker?.()}catch{}}return;}if(contents.includes(current))return;lastReading=current;go(returnContents||relevant(current))}
-function returnOrContents(){if(contents.includes(current)&&lastReading)go(lastReading);else toContents()}
+// In solutions books without a scanned contents sheet, offer the same
+// Contents action on every device, including ones without select.showPicker.
+const directory=$('directory');
+function openDirectory(){
+  const list=$('topics');
+  list.replaceChildren();
+  $('directory-note').textContent=nav?.captureNote||'';
+  const nearby=[...chapters].reverse().find(c=>c.target<=current);
+  let selected;
+  function link(c,sub){
+    const button=document.createElement('button'),number=document.createElement('span');
+    button.type='button';button.className=sub?'subtopic':'heading';
+    button.textContent=c.title;number.textContent=label(c.target);button.append(number);
+    if(c===nearby){selected=button;button.setAttribute('aria-current','location');}
+    button.onclick=()=>{directory.close();go(c.target);};
+    list.append(button);
+  }
+  for(const c of chapters){
+    link(c,false);
+    for(const s of c.sections||[])if(same(s.target,1,n))link(s,true);
+  }
+  directory.showModal();
+  if(selected)selected.scrollIntoView({block:'nearest'});
+}
+$('close-directory').onclick=()=>directory.close();
+function toContents(){
+  if(!contents.length){if(chapters.length)openDirectory();return;}
+  if(nestedReturn){leaveList();return;}
+  if(contents.includes(current))return;
+  lastReading=current;go(returnContents||relevant(current));
+}
+function returnOrContents(){if(nestedReturn)leaveList();else if(contents.includes(current)&&lastReading)go(lastReading);else toContents()}
 function label(p){
   const front=nav?.frontMatter?.[p];
   if(front) return 'Page '+front.number;
-  return offset!==null&&p>offset?'Page '+(p-offset):'Capture '+p;
+  return offset!==null&&p<=lastPage&&printed(p)>0?'Page '+printed(p):'Capture '+p;
 }
 function addPageReturn(p){
-  if(!contents.length||offset===null||contents.includes(p))return;
+  if((!contents.length&&!menu.length)||offset===null||p>lastPage)return;
   const front=nav?.frontMatter?.[p];
-  if(p<=offset&&!front)return;
-  if(nav?.footerRects&&!front){
-    const rect=nav.footerRects[(p-offset)%2===1?'odd':'even'];
-    if(Array.isArray(rect)&&rect.length===4)addspot(rect,'Return to contents',toContents);
-  }else if(nav?.footerCorners){
-    const right=front ? front.side==='right' : (p-offset)%2===1;
-    addspot([right ? .88 : 0,.90,.12,.10],'Return to contents',toContents);
-  }else if(nav?.footerZone||m.footerZone){
-    addspot([0,.92,1,.08],'Return to contents',toContents);
-  }
+  if(printed(p)<=0&&!front)return;
+  const right=front?front.side==='right':printed(p)%2===1;
+  const rect=nav?.footerRects?.[right?'odd':'even'];
+  // No whole-width footer: only the printed page number is a return link.
+  const nested=contents.includes(p)&&contents.includes(nestedReturn);
+  if(contents.includes(p)&&!nested)return;
+  if(Array.isArray(rect)&&rect.length===4)addspot(rect,'Return to contents',nested?leaveList:toContents);
 }
+let nestedReturn=0;
+function leaveList(){const p=nestedReturn;nestedReturn=0;go(p);}
 function go(p,hash=true,fromContents=null,selectPair=null,selectSide=null){if(!same(p,1,n))return;if(activeStroke){activeStroke=null;saveInk()}current=p;loadInk(p);const isContents=contents.includes(p);const ci=contents.indexOf(p);
+nestedReturn=isContents&&contents.includes(fromContents)&&fromContents!==p?fromContents:0;
 if(!isContents){const assoc=relevant(p);if(contents.includes(fromContents)){returnContents=fromContents;returnAssociation=assoc;}else if(!returnContents||returnAssociation!==assoc){returnContents=assoc||0;returnAssociation=assoc;}}
 if(layout==='blank')setLayout('none');
 $('page').src=new URL(m.pages[p-1].file,m.imageBase).href;$('page').alt=title+' — '+label(p);
-$('number').textContent=isContents?'Contents '+(ci+1)+'/'+contents.length:label(p);$('number').disabled=!contents.length&&!chapters.length;$('number').title=isContents&&lastReading?'Back to reading page':'Return to relevant contents page';
-$('jump').value=offset===null?p:(p>offset?p-offset:'');$('jump').title=offset!==null?'Enter printed page number':'Enter capture number';$('jump').max=n-(offset||0);
-$('prev').disabled=$('edge-prev').disabled=p===1;$('next').disabled=$('edge-next').disabled=p===n;$('contents').disabled=!contents.length&&!chapters.length;$('tocPrev').hidden=!isContents||ci===0;$('tocNext').hidden=!isContents||ci===contents.length-1;$('back').hidden=!isContents||!lastReading;
+$('number').textContent=isContents?'Contents '+(ci+1)+'/'+contents.length:label(p);$('number').disabled=!contents.length&&!chapters.length;$('number').title=isContents&&(lastReading||nestedReturn)?'Back to previous page':'Return to relevant contents page';
+$('jump').value=pageIndex.get(printed(p))===p?printed(p):'';
+$('jump').title=offset!==null?'Enter printed page number':'Enter capture number';$('jump').setAttribute('aria-label',$('jump').title);$('jump').max=printed(lastPage);
+$('jump').setCustomValidity('');
+$('prev').disabled=$('edge-prev').disabled=p===1;$('next').disabled=$('edge-next').disabled=p===n;$('contents').disabled=!contents.length&&!chapters.length;$('tocPrev').hidden=!isContents||ci===0;$('tocNext').hidden=!isContents||ci===contents.length-1;$('back').hidden=!isContents||!(lastReading||nestedReturn);
 $('chapters').value='';$('spots').replaceChildren();$('answers').hidden=!answerStart;$('answers').textContent=inAnswers(p)&&answerReturn?'Back to question':!inAnswers(p)&&!answerFor(p)?'Answers section':'Answers';$('answers').disabled=inAnswers(p)&&!answerReturn;$('answers').title=inAnswers(p)?'Return to the exact question page':answerFor(p)?'Jump to the associated answers':'Open the answers section; use Back to question to return';
 for(const c of entries.filter(c=>c.contentsPage===p))addspot(c.rect,'Jump to '+c.title+' — page '+c.start,()=>{lastReading=0;go(c.target,true,c.contentsPage)},true);
 addPageReturn(p);
@@ -78,9 +122,11 @@ for(const pair of questionPairs)for(const side of ['question','answer']){
     selectedSpot=spot;
   }
 }
-$('status').textContent=(nav?.captureNote&&isContents&&entries.length===0)?nav.captureNote:isContents?(entries.some(c=>c.contentsPage===p)?'Click any contents entry to open its page. Click the printed page number to return here.':'Use the chapter and section menu to jump to a topic.'):contents.length?'':chapters.length?'Use the chapter menu. Original contents mapping is not yet available.':'Original contents mapping pending; use the arrows or page field.';
+$('status').textContent=nav?.pageNotes?.[p]||(
+  isContents?'Select a topic to open it. Click its printed page number to come back.':
+  contents.length?'':chapters.length?'Choose Contents to find a chapter or exercise.':'Use the arrows or the page field to turn pages.');
 $('status').hidden=!$('status').textContent;
-if(hash){const fragment=new URLSearchParams({page:String(p)});if(!isContents&&contents.includes(returnContents))fragment.set('contents',String(returnContents));if(selectedSpot)fragment.set('pair',selectPair);history.replaceState(null,'','#'+fragment);$('page-pane').scrollTop=0;$('page-pane').scrollLeft=0;}
+if(hash){const fragment=new URLSearchParams({page:String(p)});if(nestedReturn)fragment.set('contents',String(nestedReturn));else if(!isContents&&contents.includes(returnContents))fragment.set('contents',String(returnContents));if(selectedSpot)fragment.set('pair',selectPair);history.replaceState(null,'','#'+fragment);$('page-pane').scrollTop=0;$('page-pane').scrollLeft=0;}
 if(selectedSpot){
   const spot=selectedSpot, present=()=>requestAnimationFrame(()=>{
     if(spot.isConnected&&current===p){spot.focus({preventScroll:true});spot.scrollIntoView({block:'center',inline:'nearest'});}
@@ -91,12 +137,18 @@ if(selectedSpot){
 }
 }
 for(const c of chapters){const opt=document.createElement('option');opt.value=c.target;opt.textContent=c.title;$('chapters').append(opt);for(const section of c.sections||[]){if(!same(section.target,1,n))continue;const sub=document.createElement('option');sub.value=section.target;sub.textContent='  '+section.title;$('chapters').append(sub)}}
-$('chapters').hidden=!chapters.length;$('chapters').onchange=()=>{const p=Number($('chapters').value);if(p)go(p,true,contents.includes(current)?current:null)};
-$('prev').onclick=$('edge-prev').onclick=()=>go(current-1);$('next').onclick=$('edge-next').onclick=()=>go(current+1);for(const button of [$('edge-prev'),$('edge-next')])button.addEventListener('keydown',e=>{if(e.code==='Space')e.stopPropagation()});$('number').onclick=returnOrContents;$('contents').onclick=toContents;$('answers').onclick=answerJump;$('back').onclick=()=>go(lastReading);
+$('chapters').hidden=!chapters.length;$('chapters').onchange=()=>{const p=Number($('chapters').value);if(p)go(p,true,contents.includes(p)?null:relevant(p))};
+$('prev').onclick=$('edge-prev').onclick=()=>go(current-1);$('next').onclick=$('edge-next').onclick=()=>go(current+1);for(const button of [$('edge-prev'),$('edge-next')])button.addEventListener('keydown',e=>{if(e.code==='Space')e.stopPropagation()});$('number').onclick=returnOrContents;$('contents').onclick=toContents;$('answers').onclick=answerJump;$('back').onclick=()=>nestedReturn?leaveList():go(lastReading);
 $('tocPrev').onclick=()=>go(contents[contents.indexOf(current)-1]);$('tocNext').onclick=()=>go(contents[contents.indexOf(current)+1]);
+$('jump').oninput=()=>$('jump').setCustomValidity('');
 $('jump').onchange=()=>{
   const number=Number($('jump').value);
-  if(same(number,1,n-(offset||0)))go(number+(offset||0));
+  const target=pageIndex.get(number);
+  if(target)go(target,true,relevant(target));
+  else{
+    $('jump').setCustomValidity('This page is missing from this capture. Choose another page.');
+    $('jump').reportValidity();
+  }
 };
 // Fit and zoom alter only display dimensions, never the active capture.
 let fit='height',magnification=1,gesture=null;
@@ -327,7 +379,7 @@ if(typeof ResizeObserver!=='undefined'){
 setLayout(layout,false);updateFullLayout();
 window.addEventListener('orientationchange',()=>{gesture=null;updateFullLayout()});
 if(window.visualViewport)window.visualViewport.addEventListener('resize',()=>{gesture=null;updateFullLayout()});
-document.addEventListener('keydown',e=>{if(['INPUT','SELECT','TEXTAREA'].includes(e.target.tagName)||e.ctrlKey||e.altKey||e.metaKey)return;if(e.code==='Space'){if(e.target.tagName==='BUTTON')return;e.preventDefault();if(!spacePan){spacePan=true;updatePan()}return}if(e.key.toLowerCase()==='p'&&!e.repeat){setPen(!penOn);return}if(e.key.toLowerCase()==='r'&&!e.repeat){setRuler(!rulerOn);return}if(e.key.toLowerCase()==='f'&&!e.repeat){e.preventDefault();toggleFull();return}if(e.key==='+'||e.key==='='){e.preventDefault();setSize(fit,magnification*1.2);return}if(e.key==='-'){e.preventDefault();setSize(fit,magnification/1.2);return}if(layout==='blank'||isPanning())return;if(e.key==='ArrowRight'){e.preventDefault();go(current+1)}if(e.key==='ArrowLeft'){e.preventDefault();go(current-1)}});
+document.addEventListener('keydown',e=>{if(directory.open)return;if(['INPUT','SELECT','TEXTAREA'].includes(e.target.tagName)||e.ctrlKey||e.altKey||e.metaKey)return;if(e.code==='Space'){if(e.target.tagName==='BUTTON')return;e.preventDefault();if(!spacePan){spacePan=true;updatePan()}return}if(e.key.toLowerCase()==='p'&&!e.repeat){setPen(!penOn);return}if(e.key.toLowerCase()==='r'&&!e.repeat){setRuler(!rulerOn);return}if(e.key.toLowerCase()==='f'&&!e.repeat){e.preventDefault();toggleFull();return}if(e.key==='+'||e.key==='='){e.preventDefault();setSize(fit,magnification*1.2);return}if(e.key==='-'){e.preventDefault();setSize(fit,magnification/1.2);return}if(layout==='blank'||isPanning())return;if(e.key==='ArrowRight'){e.preventDefault();go(current+1)}if(e.key==='ArrowLeft'){e.preventDefault();go(current-1)}});
 $('sheet').addEventListener('touchstart',e=>{
   gesture=null;
   if(penOn||isPanning()||e.touches.length!==1||e.target.closest?.('button,#ruler')||pane.scrollWidth>pane.clientWidth+2)return;
@@ -345,5 +397,10 @@ function pdf(name,label){if(!name||!/^[a-zA-Z0-9._-]+$/.test(name)||!m.downloadB
 if(m.classicUrl){const a=document.createElement('a');a.textContent='Previous viewer / specialist tools';a.href=m.classicUrl;const li=document.createElement('li');li.append(a);$('pdflist').append(li);$('downloads').hidden=false;}
 if(m.downloadsPage){const a=$('pdf');a.href=m.downloadsPage;a.textContent='PDF downloads';a.hidden=false;}
 const full=id==='tt1'&&m.fullPdf&&/^[a-zA-Z0-9._-]+$/.test(m.fullPdf)&&m.downloadBase?new URL(m.fullPdf,m.downloadBase).href:pdf(m.fullPdf,'Full book PDF');if(full){$('pdf').href=full;$('pdf').hidden=false}for(const c of m.chapters||[])pdf(c.file,c.title);
-const initialParams=new URLSearchParams(location.hash.slice(1));let initial=Number(initialParams.get('page'));go(same(initial,1,n)?initial:1,false,Number(initialParams.get('contents')),initialParams.get('pair'));updateFullLayout();
+const directContents=location.hash==='#contents';
+const initialParams=new URLSearchParams(location.hash.slice(1));
+const initial=directContents?contents[0]:Number(initialParams.get('page'));
+go(same(initial,1,n)?initial:1,false,Number(initialParams.get('contents')),initialParams.get('pair'));
+if(directContents&&!contents.length&&chapters.length)openDirectory();
+updateFullLayout();
 })().catch(err=>{document.getElementById('status').textContent=err.message;console.error(err)});
