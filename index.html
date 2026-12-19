@@ -56,14 +56,15 @@ main section h2{font-size:1.2rem;margin:0 0 .6rem}
 @media(max-width:650px){main{padding:12px}.grid,#class-resources + .grid{grid-template-columns:repeat(2,minmax(0,1fr))}.card-info{padding:9px}.card-title{font-size:15px}.card-meta{font-size:12px}.sitebar.topbar .brand{flex-basis:94px}.sitebar.topbar .brand svg{width:90px}#open-pretext ~ .grid,#booklet + .grid{grid-template-columns:1fr}}
 @media(prefers-reduced-motion:reduce){.card,.card:hover{transition:none;transform:none}}
 .card .pdf-download-link{border-top:1px solid #e8edf2;padding:10px 14px;color:#14549a;font-size:13px;font-weight:650}.card .pdf-download-link:hover{background:#e8f0fe}
-.capture-heading{display:flex;align-items:baseline;justify-content:space-between;gap:12px;flex-wrap:wrap;margin-bottom:8px}.capture-heading h2{margin:0}.capture-heading a{color:var(--blue);font-size:14px}#captured-book-grid .card a{height:auto}#captured-book-grid{grid-template-columns:repeat(auto-fill,minmax(170px,220px))}#captured-book-grid .card-title{text-transform:none}@media(max-width:650px){#captured-book-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.card{display:flex;flex-direction:column}.card>a:first-child{height:auto;flex:1}.card .pdf-download-link{height:auto;flex:none}.capture-index{font-size:13px;color:var(--blue)}
 </style>
 </head>
 <body><header class="sitebar topbar"><a class="brand" href="https://ronandownes.github.io/" aria-label="Well Connected home"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 205 64" role="img" aria-label="Maths, four coloured dots"><g transform="translate(4 8)"><circle cx="10" cy="10" r="9" fill="#E63329"/><circle cx="34" cy="10" r="9" fill="#3FAE49"/><circle cx="10" cy="34" r="9" fill="#2D7DD2"/><circle cx="34" cy="34" r="9" fill="#1A1A1A"/></g><text x="63" y="38" font-family="Arial,Helvetica,sans-serif" font-size="33" font-weight="700" fill="#202124">Maths</text></svg></a><nav aria-label="Gallery navigation"><a href="https://ronandownes.github.io/">Home</a><a href="https://ronandownes.github.io/apps/">Apps</a><a href="index.html" class="active" aria-current="page">Gallery</a></nav></header><main><h1 class="sr-only">Maths gallery</h1>
-<section aria-labelledby="captured-books"><div class="capture-heading"><h2 id="captured-books">Recently captured books</h2><a href="capture-library/index.html">Captured books and PDF downloads</a></div><div class="grid" id="captured-book-grid"><article class="card" data-capture-id="effectivemaths-1"><a class="capture-main" href="capture-library/effectivemaths-1/index.html"><img class="card-thumb" decoding="async" src="https://raw.githubusercontent.com/ronandownes/gallery/capture-effectivemaths-1-620295754a/webp/000001.webp" alt=""><div class="card-info"><div class="card-title">EffectiveMaths 1</div><div class="card-meta">418 captured pages</div></div></a><a class="pdf-download-link" href="https://github.com/ronandownes/gallery/releases/download/capture-effectivemaths-1-620295754a-pdfs/effectivemaths-1-full.pdf">Full book PDF ↓</a></article>
-<article class="card" data-capture-id="ttty"><a class="capture-main" href="capture-library/ttty/index.html"><img class="card-thumb" decoding="async" src="https://raw.githubusercontent.com/ronandownes/gallery/capture-ttty-8125e0d377/webp/000001.webp" alt=""><div class="card-info"><div class="card-title">ttty</div><div class="card-meta">162 captured pages</div></div></a><a class="pdf-download-link" href="https://github.com/ronandownes/gallery/releases/download/capture-ttty-8125e0d377-pdfs/ttty-full.pdf">Full book PDF ↓</a></article></div></section>
+
 <section aria-labelledby="class-resources"><h2 class="sr-only" id="class-resources">Higher Level Maths and log tables</h2>
-<div class="grid">
+<div class="grid" id="captured-book-grid">
+<article class="card" data-capture-id="effectivemaths-1"><a class="capture-main" href="capture-library/reader.html?book=effectivemaths-1"><img class="card-thumb" decoding="async" src="https://raw.githubusercontent.com/ronandownes/gallery/capture-effectivemaths-1-620295754a/webp/000001.webp" alt=""><div class="card-info"><div class="card-title">Effective Maths 1</div><div class="card-meta">418 captured pages</div></div></a><a class="pdf-download-link" href="https://github.com/ronandownes/gallery/releases/download/capture-effectivemaths-1-620295754a-pdfs/effectivemaths-1-full.pdf">Full book PDF ↓</a></article>
+<article class="card" data-capture-id="ttty"><a class="capture-main" href="capture-library/reader.html?book=ttty"><img class="card-thumb" decoding="async" src="https://raw.githubusercontent.com/ronandownes/gallery/capture-ttty-8125e0d377/webp/000001.webp" alt=""><div class="card-info"><div class="card-title">Text &amp; Tests for Transition Year</div><div class="card-meta">162 captured pages</div></div></a><a class="pdf-download-link" href="https://github.com/ronandownes/gallery/releases/download/capture-ttty-8125e0d377-pdfs/ttty-full.pdf">Full book PDF ↓</a></article>
 <div class="card">
   <a href="tt4/viewer.html">
     <img class="card-thumb" decoding="async" src="tt4/cover.webp" alt="Text &amp; Tests 4 Higher Level Maths" loading="eager">
@@ -264,12 +265,14 @@ main section h2{font-size:1.2rem;margin:0 0 .6rem}
 <article class="card reference-card"><a href="https://stats.optimabooks.org/"><span class="reference-kicker">OPTIMA · Statistics</span><div class="card-title">OPTIMA Statistics</div><div class="card-meta">Another set of explanations, examples and student solutions.</div></a></article>
 </div></section>
 
+<p><a class="capture-index" href="capture-library/index.html">Captured books and PDF downloads</a></p>
 </main>
 <script>
 (async () => {
   const grid = document.getElementById('captured-book-grid');
   if (!grid) return;
-  const known = new Set([...grid.querySelectorAll('[data-capture-id]')].map(e => e.dataset.captureId));
+  const legacy = {'effectivemaths-1':2,ttty:1};
+  const names = {'effectivemaths-1':'Effective Maths 1',ttty:'Text & Tests for Transition Year'};
   const el = (tag, cls, value) => {
     const node = document.createElement(tag); if (cls) node.className = cls;
     if (value !== undefined) node.textContent = value; return node;
@@ -283,22 +286,24 @@ main section h2{font-size:1.2rem;margin:0 0 .6rem}
     if (!list.ok) return;
     const doc = new DOMParser().parseFromString(await list.text(), 'text/html');
     const ids = [...new Set([...doc.querySelectorAll('ul li a[href]')].map(a => a.getAttribute('href')).filter(p => /^[a-z0-9-]+\/index\.html$/.test(p)).map(p => p.split('/')[0]))];
-    await Promise.allSettled(ids.map(async id => {
+    const results = await Promise.allSettled(ids.map(async id => {
       const res = await fetch('capture-library/' + id + '/index.json', {cache:'no-cache'});
       if (!res.ok) return;
       const m = await res.json();
       const card = el('article','card'); card.dataset.captureId = id;
-      const link = el('a','capture-main'); link.href = 'capture-library/' + id + '/index.html';
+      const link = el('a','capture-main'); link.href = 'capture-library/reader.html?book=' + encodeURIComponent(id);
       const cover = safeURL(m.imageBase,m.pages?.[0]?.file,'https://raw.githubusercontent.com/ronandownes/gallery/capture-');
       if (cover) { const image = el('img','card-thumb'); image.src = cover; image.alt = ''; image.loading = 'lazy'; image.decoding='async'; link.append(image); }
       const body = el('div','card-info');
-      const title = String(m.title || id).replace(/_/g,' ');
+      const title = String(names[id] || m.title || id).replace(/_/g,' ');
       body.append(el('div','card-title',title),el('div','card-meta',Number.isInteger(m.captureCount) ? m.captureCount + ' captured pages' : 'Captured book')); link.append(body);card.append(link);
       const pdf = safeURL(m.downloadBase,m.fullPdf,'https://github.com/ronandownes/gallery/releases/download/capture-');
       if (pdf) {const download = el('a','pdf-download-link','Full book PDF ↓');download.href=pdf;card.append(download);}
-      const old = grid.querySelector('[data-capture-id="'+id+'"]');
-      if (old) old.replaceWith(card); else grid.append(card);
+      return {id,card,order:Date.parse(m.publishedAt)||legacy[id]||Date.UTC(2026,11,19)};
     }));
+    const ordered=results.filter(r=>r.status==='fulfilled'&&r.value).map(r=>r.value).sort((a,b)=>b.order-a.order||ids.indexOf(a.id)-ids.indexOf(b.id));
+    for (const {id} of ordered) grid.querySelector('[data-capture-id="'+id+'"]')?.remove();
+    grid.prepend(...ordered.map(r=>r.card));
   } catch (error) { console.warn('Captured books list unavailable; listed books remain accessible.',error); }
 })();
 </script>

@@ -1,0 +1,262 @@
+{
+  "imageBase": "https://raw.githubusercontent.com/ronandownes/gallery/capture-effectivemaths-1-620295754a/webp/",
+  "pageOffset": 8,
+  "footerCorners": true,
+  "contents": [
+    7
+  ],
+  "chapters": [
+    {
+      "title": "Number Systems",
+      "start": 1,
+      "target": 9,
+      "contentsPage": 7,
+      "rect": [
+        0.09,
+        0.1973076923076923,
+        0.82,
+        0.02846153846153846
+      ]
+    },
+    {
+      "title": "Algebra 1",
+      "start": 15,
+      "target": 23,
+      "contentsPage": 7,
+      "rect": [
+        0.09,
+        0.23252307692307692,
+        0.82,
+        0.02846153846153846
+      ]
+    },
+    {
+      "title": "Functions",
+      "start": 38,
+      "target": 46,
+      "contentsPage": 7,
+      "rect": [
+        0.09,
+        0.26773846153846154,
+        0.82,
+        0.02846153846153846
+      ]
+    },
+    {
+      "title": "Linear Equations",
+      "start": 58,
+      "target": 66,
+      "contentsPage": 7,
+      "rect": [
+        0.09,
+        0.3029538461538462,
+        0.82,
+        0.02846153846153846
+      ]
+    },
+    {
+      "title": "Quadratic Equations",
+      "start": 73,
+      "target": 81,
+      "contentsPage": 7,
+      "rect": [
+        0.09,
+        0.3381692307692308,
+        0.82,
+        0.02846153846153846
+      ]
+    },
+    {
+      "title": "Polynomials",
+      "start": 99,
+      "target": 107,
+      "contentsPage": 7,
+      "rect": [
+        0.09,
+        0.37338461538461537,
+        0.82,
+        0.02846153846153846
+      ]
+    },
+    {
+      "title": "Inequalities",
+      "start": 120,
+      "target": 128,
+      "contentsPage": 7,
+      "rect": [
+        0.09,
+        0.4086000000000001,
+        0.82,
+        0.02846153846153846
+      ]
+    },
+    {
+      "title": "Powers and Logs",
+      "start": 139,
+      "target": 147,
+      "contentsPage": 7,
+      "rect": [
+        0.09,
+        0.44381538461538467,
+        0.82,
+        0.02846153846153846
+      ]
+    },
+    {
+      "title": "Introduction to Geometry",
+      "start": 167,
+      "target": 175,
+      "contentsPage": 7,
+      "rect": [
+        0.09,
+        0.47903076923076926,
+        0.82,
+        0.02846153846153846
+      ]
+    },
+    {
+      "title": "Parallelograms and Triangles",
+      "start": 189,
+      "target": 197,
+      "contentsPage": 7,
+      "rect": [
+        0.09,
+        0.5142461538461538,
+        0.82,
+        0.02846153846153846
+      ]
+    },
+    {
+      "title": "Circle Theorems",
+      "start": 210,
+      "target": 218,
+      "contentsPage": 7,
+      "rect": [
+        0.09,
+        0.5494615384615384,
+        0.82,
+        0.02846153846153846
+      ]
+    },
+    {
+      "title": "Geometric Constructions",
+      "start": 225,
+      "target": 233,
+      "contentsPage": 7,
+      "rect": [
+        0.09,
+        0.5846769230769231,
+        0.82,
+        0.02846153846153846
+      ]
+    },
+    {
+      "title": "Enlargements",
+      "start": 244,
+      "target": 252,
+      "contentsPage": 7,
+      "rect": [
+        0.09,
+        0.6198923076923077,
+        0.82,
+        0.02846153846153846
+      ]
+    },
+    {
+      "title": "Trigonometric Ratios and Functions",
+      "start": 257,
+      "target": 265,
+      "contentsPage": 7,
+      "rect": [
+        0.09,
+        0.6551076923076923,
+        0.82,
+        0.02846153846153846
+      ]
+    },
+    {
+      "title": "Trigonometric Graphs",
+      "start": 272,
+      "target": 280,
+      "contentsPage": 7,
+      "rect": [
+        0.09,
+        0.6903230769230769,
+        0.82,
+        0.02846153846153846
+      ]
+    },
+    {
+      "title": "Trigonometry of Triangle and Circle",
+      "start": 290,
+      "target": 298,
+      "contentsPage": 7,
+      "rect": [
+        0.09,
+        0.7255384615384616,
+        0.82,
+        0.02846153846153846
+      ]
+    },
+    {
+      "title": "Trigonometric Identities and Equations",
+      "start": 312,
+      "target": 320,
+      "contentsPage": 7,
+      "rect": [
+        0.09,
+        0.7607538461538461,
+        0.82,
+        0.02846153846153846
+      ]
+    },
+    {
+      "title": "Lengths, Areas and Volumes",
+      "start": 331,
+      "target": 339,
+      "contentsPage": 7,
+      "rect": [
+        0.09,
+        0.7959692307692308,
+        0.82,
+        0.02846153846153846
+      ]
+    },
+    {
+      "title": "Co-ordinate Geometry: The Line",
+      "start": 353,
+      "target": 361,
+      "contentsPage": 7,
+      "rect": [
+        0.09,
+        0.8311846153846154,
+        0.82,
+        0.02846153846153846
+      ]
+    },
+    {
+      "title": "Co-ordinate Geometry: The Circle",
+      "start": 376,
+      "target": 384,
+      "contentsPage": 7,
+      "rect": [
+        0.09,
+        0.8664000000000002,
+        0.82,
+        0.02846153846153846
+      ]
+    },
+    {
+      "title": "Answers to Questions",
+      "start": 401,
+      "target": 409,
+      "contentsPage": 7,
+      "rect": [
+        0.09,
+        0.9016153846153846,
+        0.82,
+        0.02846153846153846
+      ]
+    }
+  ]
+}

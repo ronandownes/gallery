@@ -1,0 +1,119 @@
+{
+  "imageBase": "https://raw.githubusercontent.com/ronandownes/gallery/capture-ttty-8125e0d377/webp/",
+  "pageOffset": 8,
+  "footerCorners": true,
+  "contents": [
+    5,
+    6
+  ],
+  "chapters": [
+    {
+      "title": "Algebra through history",
+      "start": 1,
+      "target": 9,
+      "contentsPage": 5,
+      "rect": [
+        0.09,
+        0.20384615384615384,
+        0.82,
+        0.023076923076923078
+      ]
+    },
+    {
+      "title": "Geometry through history",
+      "start": 23,
+      "target": 31,
+      "contentsPage": 5,
+      "rect": [
+        0.09,
+        0.4584615384615385,
+        0.82,
+        0.023076923076923078
+      ]
+    },
+    {
+      "title": "Probability through history",
+      "start": 40,
+      "target": 48,
+      "contentsPage": 5,
+      "rect": [
+        0.09,
+        0.6338461538461538,
+        0.82,
+        0.023076923076923078
+      ]
+    },
+    {
+      "title": "Statistics through history",
+      "start": 54,
+      "target": 62,
+      "contentsPage": 5,
+      "rect": [
+        0.09,
+        0.77,
+        0.82,
+        0.023076923076923078
+      ]
+    },
+    {
+      "title": "Trigonometry through history",
+      "start": 70,
+      "target": 78,
+      "contentsPage": 6,
+      "rect": [
+        0.09,
+        0.06692307692307692,
+        0.82,
+        0.023076923076923078
+      ]
+    },
+    {
+      "title": "Functions and Calculus through history",
+      "start": 95,
+      "target": 103,
+      "contentsPage": 6,
+      "rect": [
+        0.09,
+        0.30230769230769233,
+        0.82,
+        0.023076923076923078
+      ]
+    },
+    {
+      "title": "Number – Patterns – Sequences through history",
+      "start": 115,
+      "target": 123,
+      "contentsPage": 6,
+      "rect": [
+        0.09,
+        0.4576923076923077,
+        0.82,
+        0.023076923076923078
+      ]
+    },
+    {
+      "title": "Complex Numbers through history",
+      "start": 128,
+      "target": 136,
+      "contentsPage": 6,
+      "rect": [
+        0.09,
+        0.6146153846153846,
+        0.82,
+        0.023076923076923078
+      ]
+    },
+    {
+      "title": "Answers",
+      "start": 141,
+      "target": 149,
+      "contentsPage": 6,
+      "rect": [
+        0.09,
+        0.81,
+        0.82,
+        0.023076923076923078
+      ]
+    }
+  ]
+}
