@@ -144,8 +144,20 @@ function isPanning(){return panLocked||spacePan}
 function updatePan(){document.body.classList.toggle('pan-on',isPanning());$('pan').setAttribute('aria-pressed',String(isPanning()));$('pen').setAttribute('aria-pressed',String(penOn&&!isPanning()));gesture=null;if(!isPanning())panDrag=null}
 $('pan').onclick=()=>{panLocked=!panLocked;if(panLocked)setPen(false);else updatePan()};
 const pane=$('page-pane');
-pane.addEventListener('pointerdown',e=>{if(!isPanning()||e.button!==0||!e.isPrimary)return;e.preventDefault();panDrag={id:e.pointerId,x:e.clientX,y:e.clientY,left:pane.scrollLeft,top:pane.scrollTop};pane.setPointerCapture(e.pointerId)});
-pane.addEventListener('pointermove',e=>{if(panDrag?.id!==e.pointerId)return;e.preventDefault();pane.scrollLeft=panDrag.left-(e.clientX-panDrag.x);pane.scrollTop=panDrag.top-(e.clientY-panDrag.y)});
+// A navigation hotspot must remain a genuine click target, even with Pan on.
+pane.addEventListener('pointerdown',e=>{
+  if(!isPanning()||e.button!==0||!e.isPrimary)return;
+  const onLink=Boolean(e.target.closest?.('#spots .spot'));
+  panDrag={id:e.pointerId,x:e.clientX,y:e.clientY,left:pane.scrollLeft,top:pane.scrollTop,pendingLink:onLink};
+  if(!onLink){e.preventDefault();pane.setPointerCapture(e.pointerId);}
+});
+pane.addEventListener('pointermove',e=>{
+  if(panDrag?.id!==e.pointerId)return;
+  const dx=e.clientX-panDrag.x,dy=e.clientY-panDrag.y;
+  // A small tap activates the link; an intentional drag takes over for panning.
+  if(panDrag.pendingLink){if(Math.hypot(dx,dy)<8)return;panDrag.pendingLink=false;pane.setPointerCapture(e.pointerId);}
+  e.preventDefault();pane.scrollLeft=panDrag.left-dx;pane.scrollTop=panDrag.top-dy;
+});
 for(const event of ['pointerup','pointercancel','lostpointercapture'])pane.addEventListener(event,()=>panDrag=null);
 document.addEventListener('keyup',e=>{if(e.code==='Space'&&spacePan){e.preventDefault();spacePan=false;updatePan()}});
 window.addEventListener('blur',()=>{spacePan=false;panDrag=null;updatePan()});
