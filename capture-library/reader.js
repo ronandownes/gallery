@@ -5,7 +5,7 @@ const id=new URLSearchParams(location.search).get('book');
 if(!id||!/^[a-z0-9-]+$/.test(id))throw Error('Invalid book');
 const get=async path=>{const r=await fetch(path,{cache:'no-cache'});if(!r.ok)throw Error('Book data unavailable');return r.json()};
 const m=await get(id+'/index.json');const n=m.pages.length;
-const title=({'ttty':'Text & Tests for Transition Year','effectivemaths-1':'Effective Maths 1','effectivemaths2':'Effective Maths 2'})[id]||m.title;
+const title=({'ttty':'Text & Tests for Transition Year','effectivemaths-1':'Effective Maths 1','effectivemaths2':'Effective Maths 2','tt3':'Text & Tests 3'})[id]||m.title;
 document.title=$('title').textContent=title;
 const same=(v,min,max)=>Number.isInteger(v)&&v>=min&&v<=max;
 let nav=await get(id+'/navigation.json').catch(()=>null);
@@ -13,7 +13,9 @@ if(nav?.imageBase!==m.imageBase)nav=null;
 if(!nav&&m.navigation)nav={...m.navigation,imageBase:m.imageBase};
 const contents=(nav?.contents||[]).filter(p=>same(p,1,n));
 const offset=Number.isInteger(nav?.pageOffset)?nav.pageOffset:(m.chapters?.length?m.pageOffset:null);
-const mapped=(nav?.chapters||[]).filter(c=>same(c.target,1,n)&&contents.includes(c.contentsPage)&&Array.isArray(c.rect)&&c.rect.length===4&&c.rect.every(v=>Number.isFinite(v)&&v>=0&&v<=1)).sort((a,b)=>a.target-b.target);
+const valid=c=>same(c.target,1,n)&&contents.includes(c.contentsPage)&&Array.isArray(c.rect)&&c.rect.length===4&&c.rect.every(v=>Number.isFinite(v)&&v>=0&&v<=1);
+const mapped=(nav?.chapters||[]).filter(valid).sort((a,b)=>a.target-b.target);
+const entries=(nav?.entries||mapped).filter(valid);
 const chapters=mapped.length?mapped:(m.chapters||[]).map(c=>({...c,target:c.start+m.pageOffset})).filter(c=>same(c.target,1,n));
 let current=1,lastReading=0;
 function addspot(rect,label,action,isToc=false){const e=document.createElement('button');e.type='button';e.className='spot'+(isToc?' toc':'');e.style.left=rect[0]*100+'%';e.style.top=rect[1]*100+'%';e.style.width=rect[2]*100+'%';e.style.height=rect[3]*100+'%';e.title=label;e.setAttribute('aria-label',label);e.onclick=action;$('spots').append(e)}
@@ -42,9 +44,9 @@ $('number').textContent=isContents?'Contents '+(ci+1)+'/'+contents.length:label(
 $('jump').value=offset===null?p:(p>offset?p-offset:'');$('jump').title=offset!==null?'Enter printed page number':'Enter capture number';$('jump').max=n-(offset||0);
 $('prev').disabled=p===1;$('next').disabled=p===n;$('contents').disabled=!contents.length;$('tocPrev').hidden=!isContents||ci===0;$('tocNext').hidden=!isContents||ci===contents.length-1;$('back').hidden=!isContents||!lastReading;
 $('chapters').value='';$('spots').replaceChildren();
-for(const c of mapped.filter(c=>c.contentsPage===p))addspot(c.rect,'Jump to '+c.title+' — page '+c.start,()=>{lastReading=0;go(c.target)},true);
+for(const c of entries.filter(c=>c.contentsPage===p))addspot(c.rect,'Jump to '+c.title+' — page '+c.start,()=>{lastReading=0;go(c.target)},true);
 addPageReturn(p);
-$('status').textContent=isContents?'Click a chapter to open it. Click the printed page number to return here.':contents.length?'':chapters.length?'Use the chapter menu. Original contents mapping is not yet available.':'Original contents mapping pending; use the arrows or page field.';
+$('status').textContent=isContents?'Click any contents entry to open its page. Click the printed page number to return here.':contents.length?'':chapters.length?'Use the chapter menu. Original contents mapping is not yet available.':'Original contents mapping pending; use the arrows or page field.';
 $('status').hidden=!$('status').textContent;
 if(hash)history.replaceState(null,'','#page='+p);
 }
