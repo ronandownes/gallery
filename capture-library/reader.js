@@ -22,9 +22,17 @@ const answerStart=chapters.find(c=>/^answers(?:\s|$)/i.test(c.title))?.target||0
 const answerEnd=answerStart?(chapters.find(c=>c.target>answerStart)?.target||n+1)-1:0;
 const inAnswers=p=>Boolean(answerStart&&p>=answerStart&&p<=answerEnd);
 const answerLinks=(nav?.answers||[]).filter?.(a=>same(a.from,1,n)&&same(a.target,answerStart,answerEnd))||[];
+const pairSpotValid=s=>same(s?.page,1,n)&&Array.isArray(s.rect)&&s.rect.length===4&&s.rect.every(v=>Number.isFinite(v)&&v>=0&&v<=1)&&s.rect[2]>0&&s.rect[3]>0&&s.rect[0]+s.rect[2]<=1&&s.rect[1]+s.rect[3]<=1;
+const questionPairs=(nav?.questionPairs||[]).filter(pair=>typeof pair.id==='string'&&/^[a-z0-9-]+$/.test(pair.id)&&typeof pair.label==='string'&&pairSpotValid(pair.question)&&pairSpotValid(pair.answer));
+function followQuestionPair(pair, side){
+  const next=side==='question'?'answer':'question';
+  if(next==='answer')answerReturn={page:pair.question.page,contents:returnContents,pair:pair.id};
+  else answerReturn=null;
+  go(pair[next].page,true,returnContents,pair.id,next);
+}
 const answerFor=p=>[...answerLinks].sort((a,b)=>b.from-a.from).find(a=>a.from<=p&&(!a.to||p<=a.to));
-function answerJump(){if(!answerStart)return;if(inAnswers(current)&&answerReturn){const back=answerReturn;answerReturn=null;go(back.page,true,back.contents);return;}if(inAnswers(current))return;answerReturn={page:current,contents:returnContents};const link=answerFor(current);go(link?.target||answerStart);}
-function addspot(rect,label,action,isToc=false){const e=document.createElement('button');e.type='button';e.className='spot'+(isToc?' toc':'');e.style.left=rect[0]*100+'%';e.style.top=rect[1]*100+'%';e.style.width=rect[2]*100+'%';e.style.height=rect[3]*100+'%';e.title=label;e.setAttribute('aria-label',label);e.onclick=action;$('spots').append(e)}
+function answerJump(){if(!answerStart)return;if(inAnswers(current)&&answerReturn){const back=answerReturn;answerReturn=null;go(back.page,true,back.contents,back.pair,back.pair?'question':null);return;}if(inAnswers(current))return;answerReturn={page:current,contents:returnContents};const link=answerFor(current);go(link?.target||answerStart);}
+function addspot(rect,label,action,isToc=false){const e=document.createElement('button');e.type='button';e.className='spot'+(isToc?' toc':'');e.style.left=rect[0]*100+'%';e.style.top=rect[1]*100+'%';e.style.width=rect[2]*100+'%';e.style.height=rect[3]*100+'%';e.title=label;e.setAttribute('aria-label',label);e.onclick=action;$('spots').append(e);return e}
 const returnEntries=nav?.returnByEntry?[...entries].sort((a,b)=>a.target-b.target||a.contentsPage-b.contentsPage):mapped;
 function relevant(p){return [...returnEntries].reverse().find(c=>c.target<=p)?.contentsPage||contents[0]}
 function toContents(){if(!contents.length){if(chapters.length){$('chapters').focus();try{$('chapters').showPicker?.()}catch{}}return;}if(contents.includes(current))return;lastReading=current;go(returnContents||relevant(current))}
@@ -48,7 +56,7 @@ function addPageReturn(p){
     addspot([0,.92,1,.08],'Return to contents',toContents);
   }
 }
-function go(p,hash=true,fromContents=null){if(!same(p,1,n))return;if(activeStroke){activeStroke=null;saveInk()}current=p;loadInk(p);const isContents=contents.includes(p);const ci=contents.indexOf(p);
+function go(p,hash=true,fromContents=null,selectPair=null,selectSide=null){if(!same(p,1,n))return;if(activeStroke){activeStroke=null;saveInk()}current=p;loadInk(p);const isContents=contents.includes(p);const ci=contents.indexOf(p);
 if(!isContents){const assoc=relevant(p);if(contents.includes(fromContents)){returnContents=fromContents;returnAssociation=assoc;}else if(!returnContents||returnAssociation!==assoc){returnContents=assoc||0;returnAssociation=assoc;}}
 if(layout==='blank')setLayout('none');
 $('page').src=new URL(m.pages[p-1].file,m.imageBase).href;$('page').alt=title+' — '+label(p);
@@ -58,9 +66,29 @@ $('prev').disabled=$('edge-prev').disabled=p===1;$('next').disabled=$('edge-next
 $('chapters').value='';$('spots').replaceChildren();$('answers').hidden=!answerStart;$('answers').textContent=inAnswers(p)&&answerReturn?'Back to question':!inAnswers(p)&&!answerFor(p)?'Answers section':'Answers';$('answers').disabled=inAnswers(p)&&!answerReturn;$('answers').title=inAnswers(p)?'Return to the exact question page':answerFor(p)?'Jump to the associated answers':'Open the answers section; use Back to question to return';
 for(const c of entries.filter(c=>c.contentsPage===p))addspot(c.rect,'Jump to '+c.title+' — page '+c.start,()=>{lastReading=0;go(c.target,true,c.contentsPage)},true);
 addPageReturn(p);
+let selectedSpot=null;
+for(const pair of questionPairs)for(const side of ['question','answer']){
+  const item=pair[side];
+  if(item.page!==p)continue;
+  const action=side==='question'?'Go to answer: ':'Back to question: ';
+  const spot=addspot(item.rect,action+pair.label,()=>followQuestionPair(pair,side));
+  spot.classList.add('question-spot');
+  if(selectPair===pair.id&&(!selectSide||selectSide===side)){
+    spot.classList.add('qa-target');
+    selectedSpot=spot;
+  }
+}
 $('status').textContent=(nav?.captureNote&&isContents&&entries.length===0)?nav.captureNote:isContents?(entries.some(c=>c.contentsPage===p)?'Click any contents entry to open its page. Click the printed page number to return here.':'Use the chapter and section menu to jump to a topic.'):contents.length?'':chapters.length?'Use the chapter menu. Original contents mapping is not yet available.':'Original contents mapping pending; use the arrows or page field.';
 $('status').hidden=!$('status').textContent;
-if(hash){const fragment=new URLSearchParams({page:String(p)});if(!isContents&&contents.includes(returnContents))fragment.set('contents',String(returnContents));history.replaceState(null,'','#'+fragment);$('page-pane').scrollTop=0;$('page-pane').scrollLeft=0;}
+if(hash){const fragment=new URLSearchParams({page:String(p)});if(!isContents&&contents.includes(returnContents))fragment.set('contents',String(returnContents));if(selectedSpot)fragment.set('pair',selectPair);history.replaceState(null,'','#'+fragment);$('page-pane').scrollTop=0;$('page-pane').scrollLeft=0;}
+if(selectedSpot){
+  const spot=selectedSpot, present=()=>requestAnimationFrame(()=>{
+    if(spot.isConnected&&current===p){spot.focus({preventScroll:true});spot.scrollIntoView({block:'center',inline:'nearest'});}
+  });
+  const image=$('page');
+  if(image.complete&&image.naturalWidth)present();
+  else image.addEventListener('load',present,{once:true});
+}
 }
 for(const c of chapters){const opt=document.createElement('option');opt.value=c.target;opt.textContent=c.title;$('chapters').append(opt);for(const section of c.sections||[]){if(!same(section.target,1,n))continue;const sub=document.createElement('option');sub.value=section.target;sub.textContent='  '+section.title;$('chapters').append(sub)}}
 $('chapters').hidden=!chapters.length;$('chapters').onchange=()=>{const p=Number($('chapters').value);if(p)go(p,true,contents.includes(current)?current:null)};
@@ -316,6 +344,6 @@ $('page').onerror=()=>{$('status').hidden=false;$('status').textContent='Page co
 function pdf(name,label){if(!name||!/^[a-zA-Z0-9._-]+$/.test(name)||!m.downloadBase)return;const a=document.createElement('a');a.href=new URL(name,m.downloadBase);a.textContent=label;const li=document.createElement('li');li.append(a);$('pdflist').append(li);$('downloads').hidden=false;return a.href}
 if(m.classicUrl){const a=document.createElement('a');a.textContent='Previous viewer / specialist tools';a.href=m.classicUrl;const li=document.createElement('li');li.append(a);$('pdflist').append(li);$('downloads').hidden=false;}
 if(m.downloadsPage){const a=$('pdf');a.href=m.downloadsPage;a.textContent='PDF downloads';a.hidden=false;}
-const full=pdf(m.fullPdf,'Full book PDF');if(full){$('pdf').href=full;$('pdf').hidden=false}for(const c of m.chapters||[])pdf(c.file,c.title);
-const initialParams=new URLSearchParams(location.hash.slice(1));let initial=Number(initialParams.get('page'));go(same(initial,1,n)?initial:1,false,Number(initialParams.get('contents')));updateFullLayout();
+const full=id==='tt1'&&m.fullPdf&&/^[a-zA-Z0-9._-]+$/.test(m.fullPdf)&&m.downloadBase?new URL(m.fullPdf,m.downloadBase).href:pdf(m.fullPdf,'Full book PDF');if(full){$('pdf').href=full;$('pdf').hidden=false}for(const c of m.chapters||[])pdf(c.file,c.title);
+const initialParams=new URLSearchParams(location.hash.slice(1));let initial=Number(initialParams.get('page'));go(same(initial,1,n)?initial:1,false,Number(initialParams.get('contents')),initialParams.get('pair'));updateFullLayout();
 })().catch(err=>{document.getElementById('status').textContent=err.message;console.error(err)});

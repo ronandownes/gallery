@@ -272,7 +272,7 @@ main section h2{font-size:1.2rem;margin:0 0 .6rem}
   const grid = document.getElementById('captured-book-grid');
   if (!grid) return;
   const legacy = {'effectivemaths-1':2,ttty:1};
-  const names = {'effectivemaths-1':'Effective Maths 1',ttty:'Text & Tests for Transition Year'};
+  const names = {tt1:'Text & Tests 1','effectivemaths-1':'Effective Maths 1',ttty:'Text & Tests for Transition Year'};
   const el = (tag, cls, value) => {
     const node = document.createElement(tag); if (cls) node.className = cls;
     if (value !== undefined) node.textContent = value; return node;
@@ -296,9 +296,9 @@ main section h2{font-size:1.2rem;margin:0 0 .6rem}
       if (cover) { const image = el('img','card-thumb'); image.src = cover; image.alt = ''; image.loading = 'lazy'; image.decoding='async'; link.append(image); }
       const body = el('div','card-info');
       const title = String(names[id] || m.title || id).replace(/_/g,' ');
-      body.append(el('div','card-title',title),el('div','card-meta',Number.isInteger(m.captureCount) ? m.captureCount + ' captured pages' : 'Captured book')); link.append(body);card.append(link);
+      body.append(el('div','card-title',title)); if (id!=='tt1') body.append(el('div','card-meta',Number.isInteger(m.captureCount) ? m.captureCount + ' captured pages' : 'Captured book')); link.append(body);card.append(link);
       const pdf = safeURL(m.downloadBase,m.fullPdf,'https://github.com/ronandownes/gallery/releases/download/capture-');
-      if (pdf) {const download = el('a','pdf-download-link','Full book PDF ↓');download.href=pdf;card.append(download);}
+      if (pdf && id!=='tt1') {const download = el('a','pdf-download-link','Full book PDF ↓');download.href=pdf;card.append(download);}
       return {id,card,order:Date.parse(m.publishedAt)||legacy[id]||Date.UTC(2026,11,19)};
     }));
     const ordered=results.filter(r=>r.status==='fulfilled'&&r.value).map(r=>r.value).sort((a,b)=>b.order-a.order||ids.indexOf(a.id)-ids.indexOf(b.id));
