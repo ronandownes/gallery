@@ -70,14 +70,29 @@ main section h2{font-size:1.2rem;margin:0 0 .6rem}
 #captured-book-grid .card-info{padding:7px 8px;border-top:0}
 #captured-book-grid .card-title{font-size:.875rem;text-transform:none;margin:0}
 #captured-book-grid .book-actions a{padding:4px 8px}
+
+main .book-grid,#class-resources + .book-grid,#captured-book-grid{grid-template-columns:repeat(6,minmax(0,1fr));gap:10px}
+main .book-grid .card-thumb,#captured-book-grid .card-thumb{width:100%;height:clamp(94px,12vw,134px);aspect-ratio:auto;padding:6px;object-fit:contain}
+main .book-grid .card-info{position:absolute;width:1px;height:1px;margin:-1px;padding:0!important;overflow:hidden;clip-path:inset(50%);white-space:nowrap;border:0}
+main .book-grid .book-actions a{min-height:36px;padding:3px 6px}
+@media(max-width:999px){main .book-grid,#class-resources + .book-grid,#captured-book-grid{grid-template-columns:repeat(4,minmax(0,1fr))}}
+@media(max-width:650px){main .book-grid,#class-resources + .book-grid,#captured-book-grid{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media(max-width:350px){main .book-grid,#class-resources + .book-grid,#captured-book-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
 </style>
 </head>
 <body><header class="sitebar topbar"><a class="brand" href="https://ronandownes.github.io/" aria-label="Well Connected home"><img src="/well-connected-mark.svg?v=bowtie2" alt="" width="34" height="34"><span>Well Connected</span></a><nav aria-label="Gallery navigation"><a href="https://ronandownes.github.io/">Home</a><a href="https://ronandownes.github.io/apps/">Apps</a><a href="index.html" class="active" aria-current="page">Gallery</a></nav></header><main><h1 class="sr-only">Maths gallery</h1>
 
-<section aria-labelledby="class-resources"><h2 class="sr-only" id="class-resources">Higher Level Maths and log tables</h2>
-<div class="grid" id="captured-book-grid">
+<section aria-labelledby="class-resources"><h2 id="class-resources">Higher Level Maths</h2><div class="grid book-grid" id="higher-book-grid">
+<div class="card">
+  <a href="tt5/inferential-solutions.html">
+    <img class="card-thumb" decoding="async" src="tt5/webp/321.webp" alt="Text &amp; Tests 5 chapter 10, Inferential statistics" loading="lazy">
+    <div class="card-info">
+      <div class="card-title">TT5 — Inferential Statistics Solutions</div>
+      
+    </div>
+  </a>
+</div>
 <article class="card" data-capture-id="effectivemaths-1"><a class="capture-main" href="capture-library/reader.html?book=effectivemaths-1"><img class="card-thumb" decoding="async" src="https://raw.githubusercontent.com/ronandownes/gallery/capture-effectivemaths-1-620295754a/webp/000001.webp" alt=""><div class="card-info"><div class="card-title">Effective Maths 1</div></div></a></article>
-<article class="card" data-capture-id="ttty"><a class="capture-main" href="capture-library/reader.html?book=ttty"><img class="card-thumb" decoding="async" src="https://raw.githubusercontent.com/ronandownes/gallery/capture-ttty-8125e0d377/webp/000001.webp" alt=""><div class="card-info"><div class="card-title">Text &amp; Tests for Transition Year</div></div></a></article>
 <div class="card">
   <a href="capture-library/reader.html?book=legacy-tt4">
     <img class="card-thumb" decoding="async" src="tt4/cover.webp" alt="Text &amp; Tests 4 Higher Level Maths" loading="eager">
@@ -99,25 +114,6 @@ main section h2{font-size:1.2rem;margin:0 0 .6rem}
   
 </div>
 <div class="card">
-  <a href="tt5/inferential-solutions.html">
-    <img class="card-thumb" decoding="async" src="tt5/webp/321.webp" alt="Text &amp; Tests 5 chapter 10, Inferential statistics" loading="lazy">
-    <div class="card-info">
-      <div class="card-title">TT5 — Inferential Statistics Solutions</div>
-      
-    </div>
-  </a>
-</div>
-<div class="card">
-  <a href="capture-library/reader.html?book=legacy-ft">
-    <img class="card-thumb" decoding="async" src="ft/webp/001.webp" alt="">
-    <div class="card-info">
-      <div class="card-title">Formulae &amp; Tables</div>
-      
-    </div>
-  </a>
-</div>
-
-<div class="card">
   <a href="capture-library/reader.html?book=legacy-am4">
     <img class="card-thumb" decoding="async" src="am4/webp/001.webp" alt="">
     <div class="card-info">
@@ -136,14 +132,23 @@ main section h2{font-size:1.2rem;margin:0 0 .6rem}
   </a>
 </div>
 </div></section>
-<section aria-labelledby="more-books"><h2 class="sr-only" id="more-books">More books</h2>
-<div class="grid">
+<section aria-labelledby="more-books"><h2 id="more-books">Other maths books</h2><div class="grid book-grid" id="captured-book-grid">
+<article class="card" data-capture-id="ttty"><a class="capture-main" href="capture-library/reader.html?book=ttty"><img class="card-thumb" decoding="async" src="https://raw.githubusercontent.com/ronandownes/gallery/capture-ttty-8125e0d377/webp/000001.webp" alt=""><div class="card-info"><div class="card-title">Text &amp; Tests for Transition Year</div></div></a></article>
+<div class="card">
+  <a href="capture-library/reader.html?book=legacy-ft">
+    <img class="card-thumb" decoding="async" src="ft/webp/001.webp" alt="">
+    <div class="card-info">
+      <div class="card-title">Formulae &amp; Tables</div>
+      
+    </div>
+  </a>
+</div>
 <div class="card">
   <a href="capture-library/reader.html?book=legacy-tt3">
     <img class="card-thumb" decoding="async" src="tt3/webp/001.webp" alt="">
     <div class="card-info">
       <div class="card-title">Text &amp; Tests 3</div>
-      <div class="card-meta">Earlier capture · 20 chapters</div>
+      
     </div>
   </a>
 </div>
@@ -152,7 +157,7 @@ main section h2{font-size:1.2rem;margin:0 0 .6rem}
     <img class="card-thumb" decoding="async" src="am1/webp/001.webp" alt="">
     <div class="card-info">
       <div class="card-title">Active Maths 1</div>
-      <div class="card-meta">627 captured pages</div>
+      
     </div>
   </a>
 </div>
@@ -161,7 +166,7 @@ main section h2{font-size:1.2rem;margin:0 0 .6rem}
     <img class="card-thumb" decoding="async" src="am1s/webp/001.webp" alt="">
     <div class="card-info">
       <div class="card-title">Active Maths 1 Solutions</div>
-      <div class="card-meta">290 captured pages</div>
+      
     </div>
   </a>
 </div>
@@ -170,7 +175,7 @@ main section h2{font-size:1.2rem;margin:0 0 .6rem}
     <img class="card-thumb" decoding="async" src="am2/webp/001.webp" alt="">
     <div class="card-info">
       <div class="card-title">Active Maths 2</div>
-      <div class="card-meta">468 captured pages</div>
+      
     </div>
   </a>
 </div>
@@ -179,7 +184,7 @@ main section h2{font-size:1.2rem;margin:0 0 .6rem}
     <img class="card-thumb" decoding="async" src="am2s/webp/001.webp" alt="">
     <div class="card-info">
       <div class="card-title">Active Maths 2 Solutions</div>
-      <div class="card-meta">225 captured pages · pp. 45–59 missing</div>
+      
     </div>
   </a>
 </div>
@@ -188,7 +193,7 @@ main section h2{font-size:1.2rem;margin:0 0 .6rem}
     <img class="card-thumb" decoding="async" src="am3/webp/001.webp" alt="">
     <div class="card-info">
       <div class="card-title">Active Maths 3</div>
-      <div class="card-meta">540 captured pages</div>
+      
     </div>
   </a>
 </div>
@@ -197,18 +202,16 @@ main section h2{font-size:1.2rem;margin:0 0 .6rem}
     <img class="card-thumb" decoding="async" src="am3s/webp/001.webp" alt="">
     <div class="card-info">
       <div class="card-title">Active Maths 3 Solutions</div>
-      <div class="card-meta">256 captured pages</div>
+      
     </div>
   </a>
 </div>
-
-
 <div class="card">
   <a href="capture-library/reader.html?book=legacy-fam">
     <img class="card-thumb" decoding="async" src="fam/webp/001.webp" alt="">
     <div class="card-info">
       <div class="card-title">Fundamental Applied Maths</div>
-      <div class="card-meta">335 captured pages</div>
+      
     </div>
   </a>
 </div>
@@ -217,17 +220,16 @@ main section h2{font-size:1.2rem;margin:0 0 .6rem}
     <img class="card-thumb" decoding="async" src="fams/webp/001.webp" alt="">
     <div class="card-info">
       <div class="card-title">Fundamental Applied Maths Solutions</div>
-      <div class="card-meta">426 captured pages</div>
+      
     </div>
   </a>
 </div>
-
 <div class="card">
   <a href="capture-library/reader.html?book=legacy-lca1">
     <img class="card-thumb" decoding="async" src="lca1/webp/001.webp" alt="">
     <div class="card-info">
       <div class="card-title">LCA Maths 1</div>
-      <div class="card-meta">126 captured pages</div>
+      
     </div>
   </a>
 </div>
@@ -236,7 +238,7 @@ main section h2{font-size:1.2rem;margin:0 0 .6rem}
     <img class="card-thumb" decoding="async" src="lca2/webp/001.webp" alt="">
     <div class="card-info">
       <div class="card-title">LCA Maths 2</div>
-      <div class="card-meta">140 captured pages</div>
+      
     </div>
   </a>
 </div>
@@ -245,7 +247,7 @@ main section h2{font-size:1.2rem;margin:0 0 .6rem}
     <img class="card-thumb" decoding="async" src="lca3/webp/001.webp" alt="">
     <div class="card-info">
       <div class="card-title">LCA Maths 3</div>
-      <div class="card-meta">142 captured pages</div>
+      
     </div>
   </a>
 </div>
@@ -254,7 +256,7 @@ main section h2{font-size:1.2rem;margin:0 0 .6rem}
     <img class="card-thumb" decoding="async" src="lca4/webp/001.webp" alt="">
     <div class="card-info">
       <div class="card-title">LCA Maths 4</div>
-      <div class="card-meta">144 captured pages</div>
+      
     </div>
   </a>
 </div>
@@ -263,7 +265,7 @@ main section h2{font-size:1.2rem;margin:0 0 .6rem}
     <img class="card-thumb" decoding="async" src="ty/webp/001.webp" alt="">
     <div class="card-info">
       <div class="card-title">Transition Year Maths</div>
-      <div class="card-meta">124 captured pages</div>
+      
     </div>
   </a>
 </div>
@@ -278,6 +280,9 @@ main section h2{font-size:1.2rem;margin:0 0 .6rem}
 <article class="card reference-card"><a href="https://stats.optimabooks.org/"><span class="reference-kicker">OPTIMA · Statistics</span><div class="card-title">OPTIMA Statistics</div><div class="card-meta">Another set of explanations, examples and student solutions.</div></a></article>
 </div></section>
 
+<section aria-labelledby="physics-books"><h2 id="physics-books">Physics</h2><div class="grid book-grid" id="physics-book-grid">
+
+</div></section>
 <p><a class="capture-index" href="capture-library/index.html">Capture library</a></p>
 </main>
 <script>
@@ -327,8 +332,15 @@ main section h2{font-size:1.2rem;margin:0 0 .6rem}
       return {id,card,order:Date.parse(m.publishedAt)||legacy[id]||Date.UTC(2026,11,19)};
     }));
     const ordered=results.filter(r=>r.status==='fulfilled'&&r.value).map(r=>r.value).sort((a,b)=>b.order-a.order||ids.indexOf(a.id)-ids.indexOf(b.id));
-    for (const {id} of ordered) grid.querySelector('[data-capture-id="'+id+'"]')?.remove();
-    grid.prepend(...ordered.map(r=>r.card));
+    const higher=document.getElementById('higher-book-grid'),physics=document.getElementById('physics-book-grid');
+    const higherIds=new Set(['tthl2','effectivemaths-1','effectivemaths2']);
+    for (const {id} of ordered) document.querySelector('[data-capture-id="'+id+'"]')?.remove();
+    const isPhysics=r=>r.id.includes('physics');
+    const infer=higher.querySelector('a[href="tt5/inferential-solutions.html"]')?.closest('.card');
+    const hl=ordered.filter(r=>!isPhysics(r)&&higherIds.has(r.id)).map(r=>r.card);
+    if(infer)infer.after(...hl);else higher.prepend(...hl);
+    grid.prepend(...ordered.filter(r=>!isPhysics(r)&&!higherIds.has(r.id)).map(r=>r.card));
+    physics.append(...ordered.filter(isPhysics).map(r=>r.card));
   } catch (error) { console.warn('Captured books list unavailable; listed books remain accessible.',error); }
 })();
 </script>
