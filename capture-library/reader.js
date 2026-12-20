@@ -107,7 +107,7 @@ $('jump').value=pageIndex.get(printed(p))===p?printed(p):'';
 $('jump').title=offset!==null?'Enter printed page number':'Enter capture number';$('jump').setAttribute('aria-label',$('jump').title);$('jump').max=printed(lastPage);
 $('jump').setCustomValidity('');
 $('prev').disabled=$('edge-prev').disabled=p===1;$('next').disabled=$('edge-next').disabled=p===n;$('contents').disabled=!contents.length&&!chapters.length;$('tocPrev').hidden=!isContents||ci===0;$('tocNext').hidden=!isContents||ci===contents.length-1;$('back').hidden=!isContents||!(lastReading||nestedReturn);
-$('chapters').value='';$('spots').replaceChildren();$('answers').hidden=!answerStart;$('answers').textContent=inAnswers(p)&&answerReturn?'Back to question':!inAnswers(p)&&!answerFor(p)?'Answers section':'Answers';$('answers').disabled=inAnswers(p)&&!answerReturn;$('answers').title=inAnswers(p)?'Return to the exact question page':answerFor(p)?'Jump to the associated answers':'Open the answers section; use Back to question to return';
+refreshBookNavigation(p);$('spots').replaceChildren();$('answers').hidden=!answerStart;$('answers').textContent=inAnswers(p)&&answerReturn?'Back to question':!inAnswers(p)&&!answerFor(p)?'Answers section':'Answers';$('answers').disabled=inAnswers(p)&&!answerReturn;$('answers').title=inAnswers(p)?'Return to the exact question page':answerFor(p)?'Jump to the associated answers':'Open the answers section; use Back to question to return';
 for(const c of entries.filter(c=>c.contentsPage===p))addspot(c.rect,'Jump to '+c.title+' — page '+c.start,()=>{lastReading=0;go(c.target,true,c.contentsPage)},true);
 addPageReturn(p);
 let selectedSpot=null;
@@ -124,7 +124,7 @@ for(const pair of questionPairs)for(const side of ['question','answer']){
 }
 $('status').textContent=nav?.pageNotes?.[p]||(
   isContents?'Select a topic to open it. Click its printed page number to come back.':
-  contents.length?'':chapters.length?'Choose Contents to find a chapter or exercise.':'Use the arrows or the page field to turn pages.');
+  contents.length?'':chapters.length?'Use the book menu to find a chapter or exercise.':'Use the arrows or the page field to turn pages.');
 $('status').hidden=!$('status').textContent;
 if(hash){const fragment=new URLSearchParams({page:String(p)});if(nestedReturn)fragment.set('contents',String(nestedReturn));else if(!isContents&&contents.includes(returnContents))fragment.set('contents',String(returnContents));if(selectedSpot)fragment.set('pair',selectPair);history.replaceState(null,'','#'+fragment);$('page-pane').scrollTop=0;$('page-pane').scrollLeft=0;}
 if(selectedSpot){
@@ -136,8 +136,98 @@ if(selectedSpot){
   else image.addEventListener('load',present,{once:true});
 }
 }
-for(const c of chapters){const opt=document.createElement('option');opt.value=c.target;opt.textContent=c.title;$('chapters').append(opt);for(const section of c.sections||[]){if(!same(section.target,1,n))continue;const sub=document.createElement('option');sub.value=section.target;sub.textContent='  '+section.title;$('chapters').append(sub)}}
-$('chapters').hidden=!chapters.length;$('chapters').onchange=()=>{const p=Number($('chapters').value);if(p)go(p,true,contents.includes(p)?null:relevant(p))};
+// Build the compact navigator from this edition's own verified page map.
+function buildBookNavigation({chapters,entries,contents,answerStart,n,id,printed,lastPage}){
+  const extra=/^(?:introduction|preface|foreword|user['’]s guide|acknowledg[e]?ments|glossary|index|appendix|formulae?(?:\s+and\s+tables)?|answers)(?:\s|:|$)/i;
+  const isChapter=c=>typeof c.title==='string'&&c.target!==answerStart&&!extra.test(c.title.trim());
+  const ordered=[...chapters].sort((a,b)=>a.target-b.target);
+  const primary=ordered.filter(isChapter);
+  const folio=c=>c.start??(c.target<=lastPage&&printed(c.target)>0?printed(c.target):'');
+  const chapterNum=(c,i)=>{
+    const explicit=c.title.match(/^(\d+)(?:\s*[·:–—-]\s*|\.\s+|\s+(?!\d))/);
+    return explicit?Number(explicit[1]):i+1;
+  };
+  const main=primary.map((c,i)=>{
+    const num=chapterNum(c,i),stop=ordered.find(x=>x.target>c.target)?.target??(n+1);
+    const listed=(c.sections?.length?c.sections:entries.filter(e=>e.target>=c.target&&e.target<stop&&!ordered.some(head=>head.target===e.target&&head.title===e.title&&head.contentsPage===e.contentsPage)));
+    const seen=new Set(),sections=listed.filter(s=>{
+      const key=s.target+'|'+s.title;
+      if(!Number.isInteger(s.target)||s.target<1||s.target>n||!s.title||seen.has(key))return false;
+      seen.add(key);return true;
+    }).map(s=>({...s,folio:folio(s)}));
+    const label=(/^\d+(?:\s*[·:–—-]\s*|\.\s+|\s+(?!\d))/.test(c.title)?c.title:num+' · '+c.title);
+    return {...c,num,stop,label,folio:folio(c),sections};
+  });
+  const scans=contents.map((target,i)=>{
+    const nums=main.filter(c=>c.contentsPage===target).map(c=>c.num);
+    const endsInAnswers=answerStart&&ordered.some(c=>c.target===answerStart&&c.contentsPage===target);
+    const first=nums[0],last=nums.at(-1);
+    const range=first!=null?(endsInAnswers?first+'–Answers':first===last?String(first):first+'–'+last):endsInAnswers?'Answers':'page '+(i+1);
+    return {target,label:contents.length===1?'Contents':'Contents '+range};
+  });
+  return {main,scans};
+}
+const bookNavigation=buildBookNavigation({chapters,entries,contents,answerStart,n,id,printed,lastPage});
+const chapterPicker=$('chapters');
+chapterPicker.setAttribute('aria-label','Cover, contents and chapters');
+const sectionPicker=document.createElement('select');
+sectionPicker.id='sections';
+sectionPicker.setAttribute('aria-label','Sections in this chapter');
+chapterPicker.after(sectionPicker);
+const addOption=(parent,value,label)=>{
+  const o=document.createElement('option');o.value=value;o.textContent=label;parent.append(o);return o;
+};
+const clearPicker=(picker,label)=>{picker.replaceChildren();addOption(picker,'',label).disabled=true;};
+const group=(label)=>{
+  const g=document.createElement('optgroup');g.label=label;chapterPicker.append(g);return g;
+};
+const showFolio=(title,number)=>number!==''&&number!=null?title+' — '+number:title;
+clearPicker(chapterPicker,'Go to…');
+const front=group('Book');
+addOption(front,'cover','Cover');
+for(const c of bookNavigation.scans)addOption(front,'contents:'+c.target,c.label);
+if(bookNavigation.main.length){
+  const heading=group('Chapters');
+  for(const [i,c] of bookNavigation.main.entries())addOption(heading,'chapter:'+i,showFolio(c.label,c.folio));
+}
+if(answerStart)addOption(group('Answers'),'answers',showFolio('Answers',label(answerStart).replace(/^(Page|Capture) /,'')));
+chapterPicker.hidden=false;
+$('contents').hidden=true;
+let visibleSectionChapter=null;
+clearPicker(sectionPicker,'Sections…');
+sectionPicker.disabled=true;
+sectionPicker.onchange=()=>{
+  const section=visibleSectionChapter?.sections[Number(sectionPicker.value)];
+  if(section&&sectionPicker.value!=='')go(section.target,true,section.contentsPage??relevant(section.target));
+};
+chapterPicker.onchange=()=>{
+  const [kind,choice]=chapterPicker.value.split(':');
+  if(kind==='cover')go(1);
+  if(kind==='contents'){
+    const p=Number(choice);
+    if(!contents.includes(p))return;
+    if(!contents.includes(current))lastReading=current;
+    go(p);
+  }
+  if(kind==='chapter'){
+    const c=bookNavigation.main[Number(choice)];
+    if(c)go(c.target,true,c.contentsPage??relevant(c.target));
+  }
+  if(kind==='answers')go(answerStart);
+};
+function refreshBookNavigation(p){
+  const index=bookNavigation.main.findIndex(c=>p>=c.target&&p<c.stop);
+  const chapter=index<0?null:bookNavigation.main[index];
+  if(chapter!==visibleSectionChapter){
+    clearPicker(sectionPicker,'Sections…');
+    if(chapter)for(const [i,s] of chapter.sections.entries())addOption(sectionPicker,String(i),showFolio(s.title,s.folio));
+    visibleSectionChapter=chapter;
+  }
+  sectionPicker.disabled=!chapter?.sections.length;
+  const matched=chapter?.sections.findIndex(s=>s.target===p)??-1;
+  sectionPicker.value=matched>=0?String(matched):'';
+  chapterPicker.value=p===1?'cover':contents.includes(p)?'contents:'+p:inAnswers(p)?'answers':index>=0&&p===chapter.target?'chapter:'+index:'';
+}
 $('prev').onclick=$('edge-prev').onclick=()=>go(current-1);$('next').onclick=$('edge-next').onclick=()=>go(current+1);for(const button of [$('edge-prev'),$('edge-next')])button.addEventListener('keydown',e=>{if(e.code==='Space')e.stopPropagation()});$('number').onclick=returnOrContents;$('contents').onclick=toContents;$('answers').onclick=answerJump;$('back').onclick=()=>nestedReturn?leaveList():go(lastReading);
 $('tocPrev').onclick=()=>go(contents[contents.indexOf(current)-1]);$('tocNext').onclick=()=>go(contents[contents.indexOf(current)+1]);
 $('jump').oninput=()=>$('jump').setCustomValidity('');
