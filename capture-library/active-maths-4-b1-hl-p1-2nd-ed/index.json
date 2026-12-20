@@ -1,0 +1,4962 @@
+{
+  "title": "Active Maths 4 - B1 - HL - P1 - 2nd Ed",
+  "id": "active-maths-4-b1-hl-p1-2nd-ed",
+  "captureCount": 449,
+  "pageOffset": 8,
+  "chapters": [
+    {
+      "code": "1",
+      "title": "Algebra I —",
+      "start": 1,
+      "end": 1,
+      "file": "active-maths-4-b1-hl-p1-2nd-ed-chapter-01-algebra-i.pdf"
+    },
+    {
+      "code": "2",
+      "title": "Expressions",
+      "start": 2,
+      "end": 3,
+      "file": "active-maths-4-b1-hl-p1-2nd-ed-chapter-02-expressions.pdf"
+    },
+    {
+      "code": "3",
+      "title": "Important Products",
+      "start": 4,
+      "end": 14,
+      "file": "active-maths-4-b1-hl-p1-2nd-ed-chapter-03-important-products.pdf"
+    },
+    {
+      "code": "4",
+      "title": "Complex Fractions",
+      "start": 15,
+      "end": 17,
+      "file": "active-maths-4-b1-hl-p1-2nd-ed-chapter-04-complex-fractions.pdf"
+    },
+    {
+      "code": "5",
+      "title": "Terms —",
+      "start": 18,
+      "end": 24,
+      "file": "active-maths-4-b1-hl-p1-2nd-ed-chapter-05-terms.pdf"
+    },
+    {
+      "code": "6",
+      "title": "Algebra 11 —",
+      "start": 25,
+      "end": 25,
+      "file": "active-maths-4-b1-hl-p1-2nd-ed-chapter-06-algebra-11.pdf"
+    },
+    {
+      "code": "7",
+      "title": "Solving Linear Equations",
+      "start": 26,
+      "end": 28,
+      "file": "active-maths-4-b1-hl-p1-2nd-ed-chapter-07-solving-linear-equations.pdf"
+    },
+    {
+      "code": "8",
+      "title": "Equations in Two Variables",
+      "start": 29,
+      "end": 29,
+      "file": "active-maths-4-b1-hl-p1-2nd-ed-chapter-08-equations-in-two-variables.pdf"
+    },
+    {
+      "code": "9",
+      "title": "Using Elimination",
+      "start": 30,
+      "end": 32,
+      "file": "active-maths-4-b1-hl-p1-2nd-ed-chapter-09-using-elimination.pdf"
+    },
+    {
+      "code": "10",
+      "title": "Solving Quadratic Equations —",
+      "start": 33,
+      "end": 33,
+      "file": "active-maths-4-b1-hl-p1-2nd-ed-chapter-10-solving-quadratic-equations.pdf"
+    },
+    {
+      "code": "11",
+      "title": "Using Algebra",
+      "start": 34,
+      "end": 40,
+      "file": "active-maths-4-b1-hl-p1-2nd-ed-chapter-11-using-algebra.pdf"
+    },
+    {
+      "code": "12",
+      "title": "The Factor Theorem",
+      "start": 41,
+      "end": 62,
+      "file": "active-maths-4-b1-hl-p1-2nd-ed-chapter-12-the-factor-theorem.pdf"
+    },
+    {
+      "code": "13",
+      "title": "Algebra Ill —",
+      "start": 63,
+      "end": 65,
+      "file": "active-maths-4-b1-hl-p1-2nd-ed-chapter-13-algebra-ill.pdf"
+    },
+    {
+      "code": "14",
+      "title": "Inequality by a Negative Number",
+      "start": 66,
+      "end": 70,
+      "file": "active-maths-4-b1-hl-p1-2nd-ed-chapter-14-inequality-by-a-negative-number.pdf"
+    },
+    {
+      "code": "15",
+      "title": "Rational Inequalities",
+      "start": 71,
+      "end": 76,
+      "file": "active-maths-4-b1-hl-p1-2nd-ed-chapter-15-rational-inequalities.pdf"
+    },
+    {
+      "code": "16",
+      "title": "Modulus Inequalities",
+      "start": 77,
+      "end": 85,
+      "file": "active-maths-4-b1-hl-p1-2nd-ed-chapter-16-modulus-inequalities.pdf"
+    },
+    {
+      "code": "17",
+      "title": "Length, Area and Volume —",
+      "start": 86,
+      "end": 92,
+      "file": "active-maths-4-b1-hl-p1-2nd-ed-chapter-17-length-area-and-volume.pdf"
+    },
+    {
+      "code": "18",
+      "title": "Rectangular Solids and Prisms",
+      "start": 93,
+      "end": 96,
+      "file": "active-maths-4-b1-hl-p1-2nd-ed-chapter-18-rectangular-solids-and-prisms.pdf"
+    },
+    {
+      "code": "19",
+      "title": "Hemispheres —",
+      "start": 97,
+      "end": 108,
+      "file": "active-maths-4-b1-hl-p1-2nd-ed-chapter-19-hemispheres.pdf"
+    },
+    {
+      "code": "20",
+      "title": "Real Numbers",
+      "start": 109,
+      "end": 110,
+      "file": "active-maths-4-b1-hl-p1-2nd-ed-chapter-20-real-numbers.pdf"
+    },
+    {
+      "code": "21",
+      "title": "Highest Common Factor",
+      "start": 111,
+      "end": 116,
+      "file": "active-maths-4-b1-hl-p1-2nd-ed-chapter-21-highest-common-factor.pdf"
+    },
+    {
+      "code": "22",
+      "title": "Proof by Contradiction —",
+      "start": 117,
+      "end": 120,
+      "file": "active-maths-4-b1-hl-p1-2nd-ed-chapter-22-proof-by-contradiction.pdf"
+    },
+    {
+      "code": "23",
+      "title": "Scientific Notation —",
+      "start": 121,
+      "end": 123,
+      "file": "active-maths-4-b1-hl-p1-2nd-ed-chapter-23-scientific-notation.pdf"
+    },
+    {
+      "code": "24",
+      "title": "Functions",
+      "start": 124,
+      "end": 126,
+      "file": "active-maths-4-b1-hl-p1-2nd-ed-chapter-24-functions.pdf"
+    },
+    {
+      "code": "25",
+      "title": "Points to Note: Inputs and Outputs",
+      "start": 127,
+      "end": 128,
+      "file": "active-maths-4-b1-hl-p1-2nd-ed-chapter-25-points-to-note-inputs-and-outputs.pdf"
+    },
+    {
+      "code": "26",
+      "title": "Composite Functions",
+      "start": 129,
+      "end": 139,
+      "file": "active-maths-4-b1-hl-p1-2nd-ed-chapter-26-composite-functions.pdf"
+    },
+    {
+      "code": "27",
+      "title": "(Vertex Form)",
+      "start": 140,
+      "end": 142,
+      "file": "active-maths-4-b1-hl-p1-2nd-ed-chapter-27-vertex-form.pdf"
+    },
+    {
+      "code": "28",
+      "title": "Cubic Functions",
+      "start": 143,
+      "end": 154,
+      "file": "active-maths-4-b1-hl-p1-2nd-ed-chapter-28-cubic-functions.pdf"
+    },
+    {
+      "code": "29",
+      "title": "('One-to-One' or '1 —1 ' Functions)",
+      "start": 155,
+      "end": 174,
+      "file": "active-maths-4-b1-hl-p1-2nd-ed-chapter-29-one-to-one-or-1-1-functions.pdf"
+    },
+    {
+      "code": "30",
+      "title": "Indices and Logarithms —",
+      "start": 175,
+      "end": 175,
+      "file": "active-maths-4-b1-hl-p1-2nd-ed-chapter-30-indices-and-logarithms.pdf"
+    },
+    {
+      "code": "31",
+      "title": "Indices (Exponents)",
+      "start": 176,
+      "end": 183,
+      "file": "active-maths-4-b1-hl-p1-2nd-ed-chapter-31-indices-exponents.pdf"
+    },
+    {
+      "code": "32",
+      "title": "Graphing a Logarithmic Function",
+      "start": 184,
+      "end": 184,
+      "file": "active-maths-4-b1-hl-p1-2nd-ed-chapter-32-graphing-a-logarithmic-function.pdf"
+    },
+    {
+      "code": "33",
+      "title": "The Laws of Logarithms",
+      "start": 185,
+      "end": 211,
+      "file": "active-maths-4-b1-hl-p1-2nd-ed-chapter-33-the-laws-of-logarithms.pdf"
+    },
+    {
+      "code": "34",
+      "title": "Cubic Sequences —",
+      "start": 212,
+      "end": 228,
+      "file": "active-maths-4-b1-hl-p1-2nd-ed-chapter-34-cubic-sequences.pdf"
+    },
+    {
+      "code": "35",
+      "title": "and Tolerance",
+      "start": 229,
+      "end": 236,
+      "file": "active-maths-4-b1-hl-p1-2nd-ed-chapter-35-and-tolerance.pdf"
+    },
+    {
+      "code": "36",
+      "title": "Income Tax",
+      "start": 237,
+      "end": 243,
+      "file": "active-maths-4-b1-hl-p1-2nd-ed-chapter-36-income-tax.pdf"
+    },
+    {
+      "code": "37",
+      "title": "Chapter 10 Financial Mathematics —",
+      "start": 244,
+      "end": 254,
+      "file": "active-maths-4-b1-hl-p1-2nd-ed-chapter-37-chapter-10-financial-mathematics.pdf"
+    },
+    {
+      "code": "38",
+      "title": "Method)",
+      "start": 255,
+      "end": 260,
+      "file": "active-maths-4-b1-hl-p1-2nd-ed-chapter-38-method.pdf"
+    },
+    {
+      "code": "39",
+      "title": "Formula",
+      "start": 261,
+      "end": 261,
+      "file": "active-maths-4-b1-hl-p1-2nd-ed-chapter-39-formula.pdf"
+    },
+    {
+      "code": "40",
+      "title": "Geometric Sequences and Series",
+      "start": 262,
+      "end": 268,
+      "file": "active-maths-4-b1-hl-p1-2nd-ed-chapter-40-geometric-sequences-and-series.pdf"
+    },
+    {
+      "code": "41",
+      "title": "Proof by Induction",
+      "start": 269,
+      "end": 282,
+      "file": "active-maths-4-b1-hl-p1-2nd-ed-chapter-41-proof-by-induction.pdf"
+    },
+    {
+      "code": "42",
+      "title": "The Argand Diagram",
+      "start": 283,
+      "end": 292,
+      "file": "active-maths-4-b1-hl-p1-2nd-ed-chapter-42-the-argand-diagram.pdf"
+    },
+    {
+      "code": "43",
+      "title": "Conjugate of a Complex Number",
+      "start": 293,
+      "end": 307,
+      "file": "active-maths-4-b1-hl-p1-2nd-ed-chapter-43-conjugate-of-a-complex-number.pdf"
+    },
+    {
+      "code": "44",
+      "title": "Applications — —",
+      "start": 308,
+      "end": 318,
+      "file": "active-maths-4-b1-hl-p1-2nd-ed-chapter-44-applications.pdf"
+    },
+    {
+      "code": "45",
+      "title": "Chapter 13 Differential Calculus I —",
+      "start": 319,
+      "end": 324,
+      "file": "active-maths-4-b1-hl-p1-2nd-ed-chapter-45-chapter-13-differential-calculus-i.pdf"
+    },
+    {
+      "code": "46",
+      "title": "Principles",
+      "start": 325,
+      "end": 326,
+      "file": "active-maths-4-b1-hl-p1-2nd-ed-chapter-46-principles.pdf"
+    },
+    {
+      "code": "47",
+      "title": "The Derivative of xn",
+      "start": 327,
+      "end": 327,
+      "file": "active-maths-4-b1-hl-p1-2nd-ed-chapter-47-the-derivative-of-xn.pdf"
+    },
+    {
+      "code": "48",
+      "title": "Properties of Limits",
+      "start": 328,
+      "end": 334,
+      "file": "active-maths-4-b1-hl-p1-2nd-ed-chapter-48-properties-of-limits.pdf"
+    },
+    {
+      "code": "49",
+      "title": "Quotient Rule",
+      "start": 335,
+      "end": 341,
+      "file": "active-maths-4-b1-hl-p1-2nd-ed-chapter-49-quotient-rule.pdf"
+    },
+    {
+      "code": "50",
+      "title": "Trigonometric Functions",
+      "start": 342,
+      "end": 353,
+      "file": "active-maths-4-b1-hl-p1-2nd-ed-chapter-50-trigonometric-functions.pdf"
+    },
+    {
+      "code": "51",
+      "title": "Chapter 14 Differential Calculus 11",
+      "start": 354,
+      "end": 354,
+      "file": "active-maths-4-b1-hl-p1-2nd-ed-chapter-51-chapter-14-differential-calculus-11.pdf"
+    },
+    {
+      "code": "52",
+      "title": "The Second Derivative",
+      "start": 355,
+      "end": 384,
+      "file": "active-maths-4-b1-hl-p1-2nd-ed-chapter-52-the-second-derivative.pdf"
+    },
+    {
+      "code": "53",
+      "title": "Integral Calculus —",
+      "start": 385,
+      "end": 413,
+      "file": "active-maths-4-b1-hl-p1-2nd-ed-chapter-53-integral-calculus.pdf"
+    }
+  ],
+  "notice": "Captured image edition. Verify page sequence against the original before relying on completeness.",
+  "fullPdf": "active-maths-4-b1-hl-p1-2nd-ed-full.pdf",
+  "pages": [
+    {
+      "file": "000001.webp",
+      "sha256": "2106f9bdd3dc916e2b60532b0f7b00caa858b72294b7cd2ac22d2428048c399d"
+    },
+    {
+      "file": "000002.webp",
+      "sha256": "a6df0d6b40ea5ca2e22e1a7bc6b60daab5d7de550a53a9862681d7b05b5e25fe"
+    },
+    {
+      "file": "000003.webp",
+      "sha256": "3849a18fca5764e46ca33066edb7c5aa3c8a2fdd5ba1cbdd4a14cf0173904434"
+    },
+    {
+      "file": "000004.webp",
+      "sha256": "dcad4538cf59bcb40080ec345a7080e1865161924d44f70db62eebe03a526275"
+    },
+    {
+      "file": "000005.webp",
+      "sha256": "1153cdc0c8cea4929156777445d62e798c160f52ca65617d3b4d28670a85a837"
+    },
+    {
+      "file": "000006.webp",
+      "sha256": "ea4d66aa2eba600929b7428fb92074014ba1b4e09cd8354d935d3dae8e942a04"
+    },
+    {
+      "file": "000007.webp",
+      "sha256": "c95f0b2fa001e3c01aaee896ae0f960078b7143ae6630f6d0ccf3ecf2d5d7aa4"
+    },
+    {
+      "file": "000008.webp",
+      "sha256": "f74bff25a3ead49a78280d25c5fc0730fd42cf309e318dc5f6321592a2be538b"
+    },
+    {
+      "file": "000009.webp",
+      "sha256": "7a81ee3f458c30d9390dca22eeb67e75bbb4b8f3c1dd58f6cff73fffe8e379ab"
+    },
+    {
+      "file": "000010.webp",
+      "sha256": "931c99fe292fbf11baddea4c267cd4cf92f362dbb516a496ef875be89534ff5c"
+    },
+    {
+      "file": "000011.webp",
+      "sha256": "dd79e2c381a4dde4f78bbb563a3dca69762da78addb1d6214efec3a1db9b0c16"
+    },
+    {
+      "file": "000012.webp",
+      "sha256": "0d9d23e146f109cd18053a047c5ec7776fe7c4d2f705344fc2c250e2bc46e770"
+    },
+    {
+      "file": "000013.webp",
+      "sha256": "b5d3ce74c796a4f058923d4c2a1c963dade748f816084b5c0daf18c48e8abdd8"
+    },
+    {
+      "file": "000014.webp",
+      "sha256": "0ff05bad0a044677fd3867f6477e9fd10495feab2fadc0cdb322d719e4dcc6f9"
+    },
+    {
+      "file": "000015.webp",
+      "sha256": "b2fa0a6977eacfdb1358e876211044c51db33d55fb8f0d6efdcf182be4d78d41"
+    },
+    {
+      "file": "000016.webp",
+      "sha256": "85657b53cfb51fedd3f8e9485fee15fb39bf8630f439f10b2f938d5157336f6a"
+    },
+    {
+      "file": "000017.webp",
+      "sha256": "eb9b6905b1eb3af4eebaeb88a04df7f9553488ca62b00f79156a41a43cf2ddd1"
+    },
+    {
+      "file": "000018.webp",
+      "sha256": "286f02724d49acf935a9fb4b6e6964767a6e9f26de84168cc9f1a36abc236d77"
+    },
+    {
+      "file": "000019.webp",
+      "sha256": "769aebb7bba16d8ef47214109ff82531a5f4cd187d47f90e956e6e8a98d0b502"
+    },
+    {
+      "file": "000020.webp",
+      "sha256": "88910343ad7f795c6f4accd356a87da9fb2e124067a1c1f693fde1e8a4ada2b2"
+    },
+    {
+      "file": "000021.webp",
+      "sha256": "b565a8ed4321c41fc21a8d7024cc4727b533451589e25ca57c97aabce48eab53"
+    },
+    {
+      "file": "000022.webp",
+      "sha256": "9d98260ce6891fc42ab24a6ef04e2388e3f9620345c5fce91d5130ffaa1344f1"
+    },
+    {
+      "file": "000023.webp",
+      "sha256": "0a8875ead7d6fffd129bfab12284ccc6692798593a00acfb126e56d93ba18c73"
+    },
+    {
+      "file": "000024.webp",
+      "sha256": "543fb99ae20acc89a2919309f9a099a696b26d68102d30df5693ae1ef6d933c2"
+    },
+    {
+      "file": "000025.webp",
+      "sha256": "899da6f87adada8c73376eb69897c6a2b6f7ad8297b2ded21c6ce197c8adc283"
+    },
+    {
+      "file": "000026.webp",
+      "sha256": "d95dd9811c6308f680d19cff69503c0f5a221e06c181c464f7d6aa5b97226b47"
+    },
+    {
+      "file": "000027.webp",
+      "sha256": "ff8211334203762e8aca1edb05906be6957f5caf00c4f0c8ed61c0285100cd64"
+    },
+    {
+      "file": "000028.webp",
+      "sha256": "1ba628e6d2c1f7a098f08ff6159dde4bce9891d1872a09bfdb5e3e814bbb7835"
+    },
+    {
+      "file": "000029.webp",
+      "sha256": "ad7bbf84409510432cabad60c3d7e86d33734313d8078069f544ba215fc3524c"
+    },
+    {
+      "file": "000030.webp",
+      "sha256": "7f2397503015ffaf354bf0ec2690e04cddccecf322328e9edaa8d9aebf25eb8e"
+    },
+    {
+      "file": "000031.webp",
+      "sha256": "e73e9b325c079c765799416d76a7c1ab42d07223b2457d9871dd05e1e1a7838a"
+    },
+    {
+      "file": "000032.webp",
+      "sha256": "6d9b095a753b217af8c1c4e24ddfa7f6ea333bf66c84ca61abfddcba5df51e18"
+    },
+    {
+      "file": "000033.webp",
+      "sha256": "78341cae68210d70f3141c1d04929994ca825938b9f58bcfeac942b4f4db3186"
+    },
+    {
+      "file": "000034.webp",
+      "sha256": "6312dd74c2ccf12c08f4fb2e1b2604aeb4dbd98797f30eba12661d2756761b8c"
+    },
+    {
+      "file": "000035.webp",
+      "sha256": "0e07167f42f3ae273848de6602c43bc7c3ebf55be3d3557d2073893b5f271148"
+    },
+    {
+      "file": "000036.webp",
+      "sha256": "c1f84ca61c6a347c3ba804a51aefd9a641322317e13c4d7189fed1a3f9eb09b1"
+    },
+    {
+      "file": "000037.webp",
+      "sha256": "1256b6ca9a18f561d33cfde623e6125a951ebbce80146eb2b2a41e5c761ab5da"
+    },
+    {
+      "file": "000038.webp",
+      "sha256": "c6294d4010080050855d8e6e3312438694a97fba32f14dbaaf48b06892c7fff1"
+    },
+    {
+      "file": "000039.webp",
+      "sha256": "7e5c520ebe2cb8cb6a08f5c10a2b82a4f92f518b177ecb985995f8a7ac03149e"
+    },
+    {
+      "file": "000040.webp",
+      "sha256": "baa6550011dce1ebb1269a4df8d1a38b72d91c241b5d5281de48ade3ee9d1e1b"
+    },
+    {
+      "file": "000041.webp",
+      "sha256": "ca45aef5a710d2e98d059dbe1e4d1b6a27e06d9a92177046e443b345136237c0"
+    },
+    {
+      "file": "000042.webp",
+      "sha256": "2b9849feecc810ea3efcd2439aa97e2682846fbd7df0d72c5621be9b7fc83343"
+    },
+    {
+      "file": "000043.webp",
+      "sha256": "0ce58c9259c2827fddd1a09f642cee9ef5d45ca74d7dd339a74cd6191e4d97ef"
+    },
+    {
+      "file": "000044.webp",
+      "sha256": "1eb556f7091a2c614c0d6ff39f4f501e26b04bfcdd5c98104068ba08ed15fe49"
+    },
+    {
+      "file": "000045.webp",
+      "sha256": "95ec811e39386135f00663603c81d5d9da6e3da2e15a532829ce565e46edeed2"
+    },
+    {
+      "file": "000046.webp",
+      "sha256": "c46fde6fb92a5a11534e5f90feaafdab2ce3e50fa8fb7cccf9f1ecd09201d579"
+    },
+    {
+      "file": "000047.webp",
+      "sha256": "e369c676594dce018143da57b1c323b9cb2579753583ff4ddb0851d03b24626b"
+    },
+    {
+      "file": "000048.webp",
+      "sha256": "d9de7e8f9e23f63670dd0f783eb1890b16e75acf000ad4fbac6223fd9581f480"
+    },
+    {
+      "file": "000049.webp",
+      "sha256": "de656b96d57205d70767160314fce90a39a122a4eb4de446ff2f3eeca860f183"
+    },
+    {
+      "file": "000050.webp",
+      "sha256": "50c93bf39724e7b431a1513cae30f6a1bec21fd0ad7adfc37c011fa8b6b3650c"
+    },
+    {
+      "file": "000051.webp",
+      "sha256": "bd7d15367b619846eb9da2523a8cc56faea9fc6086af6ae44c8f1aaf02cbd1f9"
+    },
+    {
+      "file": "000052.webp",
+      "sha256": "ba17db5ca672e9f981754b10921d2b5bb1cb246439b572d8c3fac881a9234901"
+    },
+    {
+      "file": "000053.webp",
+      "sha256": "c1cd44bfe15c713e73ebadeee9d24d4ecc2a5e31cbd6c45b98f3debfeabcad52"
+    },
+    {
+      "file": "000054.webp",
+      "sha256": "054b6ff035839881345ad442b6d210884f95def60bf01c01926448ed4dd3afae"
+    },
+    {
+      "file": "000055.webp",
+      "sha256": "21e08fb2a8de5952a9bef7fa5d75ec8ba53b19a6e2154746edac36eb7dd40609"
+    },
+    {
+      "file": "000056.webp",
+      "sha256": "471065f28e37960c521fd7c8970229c11a476424adbac31875bbea108977eb19"
+    },
+    {
+      "file": "000057.webp",
+      "sha256": "f45125b8bc498e74e6a62db3e32ff745a35b85a60083f4811673113a9b10bd47"
+    },
+    {
+      "file": "000058.webp",
+      "sha256": "c2cbd7df7b6897d8a54c48b156e13d9628c93e6bff282ac8bb34459abc2b60cb"
+    },
+    {
+      "file": "000059.webp",
+      "sha256": "0b982d054d749448f73035e966f4c8c4c07817dae6d2ea81afc3d3005e9caf60"
+    },
+    {
+      "file": "000060.webp",
+      "sha256": "1d77fa4816d5485ee43ccbdc4667b2ae427f987fab9180a80459ca87e25fabab"
+    },
+    {
+      "file": "000061.webp",
+      "sha256": "b14d688355a8e5321c59e8a1a4ab1a987a388e2e14f59c9e2b4a8297049d2ca3"
+    },
+    {
+      "file": "000062.webp",
+      "sha256": "e963a8b010cbc3290831e4f4cc93f2e50f9a85c4b6c42394c83a6faf4717c5ed"
+    },
+    {
+      "file": "000063.webp",
+      "sha256": "66e147120c417c7d9eed5c9381345ff13fd0395ff6b5fe479cb960ef48c97408"
+    },
+    {
+      "file": "000064.webp",
+      "sha256": "a1c1e14123969d18ecbb99cdbb135e96191f3c9f8ab91b0ca8d65e45bdd46f67"
+    },
+    {
+      "file": "000065.webp",
+      "sha256": "60d631559348d0b8bc89ee35ddc165f488562df40246d3ae2213f15b3121d701"
+    },
+    {
+      "file": "000066.webp",
+      "sha256": "152c6203093414bc7e92f25f21d6943b6d3786384fb99ce8504b1b7565b70c6c"
+    },
+    {
+      "file": "000067.webp",
+      "sha256": "ae43b2da1beb95a21b73f3c27d5aed571873c47b84116fcc6c0c8702a936d92d"
+    },
+    {
+      "file": "000068.webp",
+      "sha256": "10d9784c90c5cdd8657a5f7fe074bbd57a6be1ddf785b3d14499e65e6f4f55f0"
+    },
+    {
+      "file": "000069.webp",
+      "sha256": "6e46703276e7323546b40d953482fef5aaaa039de8f76d9c8c96d615a7f039c5"
+    },
+    {
+      "file": "000070.webp",
+      "sha256": "e469c88c6a1d028c03dd5ec948876c95e6854ae2865fe34ec7abb07a945662bf"
+    },
+    {
+      "file": "000071.webp",
+      "sha256": "f66e6a6978e324219ed3b621fce4a15ca53b6a84a621c67e1998f0dfb271b416"
+    },
+    {
+      "file": "000072.webp",
+      "sha256": "3058e3eddf3fbcb27d87115ed5edd732e81e715a7fb6a767c8caca0f85e36e29"
+    },
+    {
+      "file": "000073.webp",
+      "sha256": "e55a860e8b598920f1075f053326a5b4137d7a2aa997f5a6b7ac266717c3f05b"
+    },
+    {
+      "file": "000074.webp",
+      "sha256": "90a5bdeada1a39ebf2fdb42e5b0376da8262e3fd5e2c785154b5e1e430903d55"
+    },
+    {
+      "file": "000075.webp",
+      "sha256": "536244d3b14ae0da8fa3a111fa1dc720774aaa8b96f8cfceb397e5115e7beecc"
+    },
+    {
+      "file": "000076.webp",
+      "sha256": "ce975ed77b5d3e5b5aa2378405c1348e47d4f5b849a4e99d15a56413ad07edbe"
+    },
+    {
+      "file": "000077.webp",
+      "sha256": "d738cd44ed465b9e30a62483fd7f78869cd5dcfc24a936aedccba6e20068c025"
+    },
+    {
+      "file": "000078.webp",
+      "sha256": "e1adc190dadc02c14640f518e122538569b8cec34fee0ba822af6a4a7d57d494"
+    },
+    {
+      "file": "000079.webp",
+      "sha256": "ec74c584a315f72c953722de4c71d95289d119ebb6c27fe63613062d712e223f"
+    },
+    {
+      "file": "000080.webp",
+      "sha256": "3fe9abbf92e353e8a6cd399c801ee90c6996c48d802222fc28c4aed40833c71f"
+    },
+    {
+      "file": "000081.webp",
+      "sha256": "a6487c4936e7cc43cae5bbabe615778fa632bf2a5eb000dfa5ba9ea14d663228"
+    },
+    {
+      "file": "000082.webp",
+      "sha256": "8b5c084b7f814bf6645c0d12e28e9a3af603ffbcffc29437c559076d977e9306"
+    },
+    {
+      "file": "000083.webp",
+      "sha256": "cd356347ad4783ef6e7fb9e336d0a0edfde285c12c1a81b25626ad3195b64e50"
+    },
+    {
+      "file": "000084.webp",
+      "sha256": "1b466be48b7f50b5f3ee3fc7fac5bad1ddd7438cccd8f914549f0c9c5a217b6a"
+    },
+    {
+      "file": "000085.webp",
+      "sha256": "64c459a3789227950ffa52918a623c115785c4f7c6fd5b2c4fd34c1d61f6c53f"
+    },
+    {
+      "file": "000086.webp",
+      "sha256": "25dd589e59291511d06be9f6c665d879be2f4b1ac13e35d5e87c60da80a87a83"
+    },
+    {
+      "file": "000087.webp",
+      "sha256": "1b70b5f9a68d13e954a26615f1a81ad563f7b5b318ed5e0127d540f876a2b0ce"
+    },
+    {
+      "file": "000088.webp",
+      "sha256": "903a61a2f18f0096e9764a483982f3112e06dadcf6987fec39688cc107b6cbff"
+    },
+    {
+      "file": "000089.webp",
+      "sha256": "6054fc6d916e2fe830ff122ee145f96d72b1f0f39e1dcd545e54ab81925b4954"
+    },
+    {
+      "file": "000090.webp",
+      "sha256": "cb5f487751caa115b249ec488b3c32e350335050923948a543d9cc5dc6d9d086"
+    },
+    {
+      "file": "000091.webp",
+      "sha256": "90af204bf5ca157339b5f8b414545291db1b50be62d6bdf4942f4b7f41bad62d"
+    },
+    {
+      "file": "000092.webp",
+      "sha256": "911b3984e4fa352a7f032548d80fe854a630e806a870d495e6674413fc57b269"
+    },
+    {
+      "file": "000093.webp",
+      "sha256": "6d8e0e311a13d65359ea4a78baf64d7edc96cfa5a141eb68a88adecf61300090"
+    },
+    {
+      "file": "000094.webp",
+      "sha256": "19a92eb42629ff4cd972276569e86b265e5c97b288caa1da5e1af5c796497779"
+    },
+    {
+      "file": "000095.webp",
+      "sha256": "1bc04a5d9ac6496d0efe9ca7e554180aca5b0dccb85fd6c8e491895c9c0f1ac3"
+    },
+    {
+      "file": "000096.webp",
+      "sha256": "1aac641ae1cd6885584146680602d7969808aeb517b48d2084f1f01ade3aebed"
+    },
+    {
+      "file": "000097.webp",
+      "sha256": "f98890c657219e38ff1226e4a0428dd7feff2a94da97719cc2e581a3bb45eb82"
+    },
+    {
+      "file": "000098.webp",
+      "sha256": "4855c0e06d63a66cfc8719ccdc8b9d5168f58992e01e0443838131ed7e4bb3fb"
+    },
+    {
+      "file": "000099.webp",
+      "sha256": "bf7014c16b040cfc80d7b211be0112100b5f58fab9c73469b5750c24c466f3f4"
+    },
+    {
+      "file": "000100.webp",
+      "sha256": "d11f4b8ffd86a4d7a342770898f4022391e75332ac1fbdbb2f00dff4ddc2385a"
+    },
+    {
+      "file": "000101.webp",
+      "sha256": "e49826351639a48b354944ca4bd7b62172f1d52451e98aaa0b73a2ce9083f2af"
+    },
+    {
+      "file": "000102.webp",
+      "sha256": "a614831e264c56b0072fc869bb7b39d6bcdff0de42480224fe2ad98d22525e39"
+    },
+    {
+      "file": "000103.webp",
+      "sha256": "2b350ebfb3a6bbeaf9cafee527653fc6a11f6edc62d55d73f7e465772d029a63"
+    },
+    {
+      "file": "000104.webp",
+      "sha256": "cc11fa96f89e31424e607122d0fc897781f263939fcb435bd176fbf0a88b6259"
+    },
+    {
+      "file": "000105.webp",
+      "sha256": "81160526566077321dbad9767e715c5b603d577124d37e34ad07bd4686061ce3"
+    },
+    {
+      "file": "000106.webp",
+      "sha256": "c95fa92f0e4c04c93de6e5734bae3e05f0d2a201e639665dc205303f57c91aa5"
+    },
+    {
+      "file": "000107.webp",
+      "sha256": "815ab3561411ee37fccaf17ec6ea474b7429fc028288f1e15d7705bb2f8fbda6"
+    },
+    {
+      "file": "000108.webp",
+      "sha256": "8efa962d2d87b8b9aadf0b3744a748a88b015d9928478814f328b6714283cc1c"
+    },
+    {
+      "file": "000109.webp",
+      "sha256": "cfeb407a4d339a09aeba65aeea3cc5a4a7a0aaf18167a0a5427155f2654fa5be"
+    },
+    {
+      "file": "000110.webp",
+      "sha256": "e82df858e043c47b11e3888afec3bfc4921a1e2aa4b1fae712c6b1f49d658813"
+    },
+    {
+      "file": "000111.webp",
+      "sha256": "2cd3ceb9fd24642852082c78bbdccd69eefc9c3f087d20fd0631beb231e90be8"
+    },
+    {
+      "file": "000112.webp",
+      "sha256": "4c929dd3a23f613b7d04dfcf20dbbc5005f47252da33db7e5f6ab7947120bd90"
+    },
+    {
+      "file": "000113.webp",
+      "sha256": "2e06b90339416ffff1ecb39645bb544e939f328f71431bc699811779cdeaaa30"
+    },
+    {
+      "file": "000114.webp",
+      "sha256": "75a12af842e8137a2b99a1871edcf4361cdc716afc4ad665b3380256ce5d4c02"
+    },
+    {
+      "file": "000115.webp",
+      "sha256": "9b19163d64d1ab16f5169979a8e6bc4e0e7b199a734c678f2c8d549a87416d80"
+    },
+    {
+      "file": "000116.webp",
+      "sha256": "1aa5fba8a6366ec5318e3eb02647cb50727237096d2116dd2600f301a5e6d268"
+    },
+    {
+      "file": "000117.webp",
+      "sha256": "22b71393d19abf0d349d9cf1c74a01501ce78d2c0377afd55110e3338ff0d541"
+    },
+    {
+      "file": "000118.webp",
+      "sha256": "f786b9375c6600cea77acc0e70cb8a5c279d20537cccb9b3e2437b1267c024b3"
+    },
+    {
+      "file": "000119.webp",
+      "sha256": "1045b0d44f4f5155b9eada1547e9e8780fd33c5516d6a23d18071eaebfbd1d57"
+    },
+    {
+      "file": "000120.webp",
+      "sha256": "435977f92d5b2d11f0da5f92892d460d3cd50c36496fd2a700b87f904048c559"
+    },
+    {
+      "file": "000121.webp",
+      "sha256": "3072bc092a567b3a86ebbf776f2700e7f9a0621fcdc5fe3cfa9a4ea466cd6ff6"
+    },
+    {
+      "file": "000122.webp",
+      "sha256": "860895f6af812b6c1bac0a5ab2f990ea46bce59f00f706f53a6f0026bbfb6767"
+    },
+    {
+      "file": "000123.webp",
+      "sha256": "82e05f961a030c7968d9833952befceac09881e6ce88552426d25a7bc90c6953"
+    },
+    {
+      "file": "000124.webp",
+      "sha256": "70126f0bac91c5359cb361e3dcfa4528140b27b726cc31c5c970a2112b5e19ef"
+    },
+    {
+      "file": "000125.webp",
+      "sha256": "9b0658e35b36f6f0e67679236d62f1f76d351390bee7586bf9bcdd0e32e3c815"
+    },
+    {
+      "file": "000126.webp",
+      "sha256": "c314cfec1bdd02c0cf42d248c1092813f5375c6cf150b953fdf3f79c52e805a8"
+    },
+    {
+      "file": "000127.webp",
+      "sha256": "5681bddeaa81d4f1af3741d1a713fbed52f13761f014e591c49d029bf490c225"
+    },
+    {
+      "file": "000128.webp",
+      "sha256": "449c3948eda85999da6bb2814d9b35bd0ffd5e99f66445def083eb3a80a6bd17"
+    },
+    {
+      "file": "000129.webp",
+      "sha256": "c2b97f92cd5e5065bc7c77ac270c57a92ac01ee3113c6c512b7ba031243a03da"
+    },
+    {
+      "file": "000130.webp",
+      "sha256": "6676afd7b651ead5d83072ea7dd14b222cd16747828f687cac38edf1d1b762f4"
+    },
+    {
+      "file": "000131.webp",
+      "sha256": "a31c8f78e8dc998e57172aeb75d5b09acb5887be3a85ec10faa57234171ccb74"
+    },
+    {
+      "file": "000132.webp",
+      "sha256": "635e024fc8b4104a08a2d90b8fd065af261d53cbc1dabaae72ab3ad7668e273e"
+    },
+    {
+      "file": "000133.webp",
+      "sha256": "b76262753cd0da161bb2cda821aa8b2d06af82cb4c657ce82fd652500362cda0"
+    },
+    {
+      "file": "000134.webp",
+      "sha256": "40fd2c5e62eedeaff70fe55bd73382ee0e428c1ea9a6de88782380ccc7cb7a2e"
+    },
+    {
+      "file": "000135.webp",
+      "sha256": "576adbacda9f36b543706be82db86914ba11367d8b60606727fb9c9ef9ef876c"
+    },
+    {
+      "file": "000136.webp",
+      "sha256": "95e892669104129a7ff583426b8f0b6af449b7dc58572e4e96fb0a45aa088c75"
+    },
+    {
+      "file": "000137.webp",
+      "sha256": "16c8d95efab87f527d806fee72e83517b0fa01cf3d97aafcf679f2249be64f85"
+    },
+    {
+      "file": "000138.webp",
+      "sha256": "2912c0f5eba7d1b55a31239e0ed566c3db13e59ad69d8185f479b1c3052f108b"
+    },
+    {
+      "file": "000139.webp",
+      "sha256": "cf3491d4f842ec6dc0a56d590a7446c98eb5a3ac824df4e59c7c7af8d51eeacd"
+    },
+    {
+      "file": "000140.webp",
+      "sha256": "206a0f400c2144407a390b7b7b1b4a097e3ef484f3c415d0b0a567a2c79753ba"
+    },
+    {
+      "file": "000141.webp",
+      "sha256": "3ffa3b4c41e931854e6ee0992863b037d260858254468e55bb9dceb0fbeafc12"
+    },
+    {
+      "file": "000142.webp",
+      "sha256": "fe108b82dd78dc1aafe619a02f2e3ac7eb3a258884ea86cd6b957af343260370"
+    },
+    {
+      "file": "000143.webp",
+      "sha256": "c9349466f42c8903bce1a08e7657e7d057cdc8dbfffa8e128a4b35310de8cb4e"
+    },
+    {
+      "file": "000144.webp",
+      "sha256": "12a2c6fe4816553a6a531241a19e34f6e09e991c2be95a373d1229bed1cd9d0f"
+    },
+    {
+      "file": "000145.webp",
+      "sha256": "64f839e8ac3d805be225276e515861c46159c1505c7880a0341c4c618451fab4"
+    },
+    {
+      "file": "000146.webp",
+      "sha256": "d8375a07cea8de369311743a2972611779d72d6cd9539f1f3f672ae1c910bed7"
+    },
+    {
+      "file": "000147.webp",
+      "sha256": "651f7188397963076dd3c87a6c1ab7b89e9452e47f1dac52099a8313f43c9c70"
+    },
+    {
+      "file": "000148.webp",
+      "sha256": "513188c6b7fd8b69bacc202c61bf3411eb321e7afdd1b52f01e727fa389691e6"
+    },
+    {
+      "file": "000149.webp",
+      "sha256": "99a71c8d08f3557698f31b746dfc166acd94a470251d837587e379be4ca0e398"
+    },
+    {
+      "file": "000150.webp",
+      "sha256": "8b6cfcf16f863231f375db50e011abb679f71172f3cc20ac8a12e4273f78ea81"
+    },
+    {
+      "file": "000151.webp",
+      "sha256": "7df382decf1aef01e07a947ba7d6a1d8dd529f5353a4c6cd138647817fe0f623"
+    },
+    {
+      "file": "000152.webp",
+      "sha256": "c8c2eade2e61b8a0a6e927dd4f8c38325b32d1dd9c099daea164b8d29973eae9"
+    },
+    {
+      "file": "000153.webp",
+      "sha256": "503b413dd71691bce3d4188d51b46d45fc209dfc0638cb0ac6c7031d21a11619"
+    },
+    {
+      "file": "000154.webp",
+      "sha256": "a8e1bb840cb7453766014f2f321ddfcbc9755512e5a15a1cfa80bb9179394a3b"
+    },
+    {
+      "file": "000155.webp",
+      "sha256": "ff43fda6b376de9c27641c59f439e966460a17dee5d690c4ba99f04799911a20"
+    },
+    {
+      "file": "000156.webp",
+      "sha256": "692ab45981a3f550878072e433bae0471de0982db545a3ad0dcddb3efad865a1"
+    },
+    {
+      "file": "000157.webp",
+      "sha256": "b7d9a6d222c702fd6bd300fafb10a6b91d95e8e52d2a73180310a5078bd2e5ca"
+    },
+    {
+      "file": "000158.webp",
+      "sha256": "570f50f987f2e64ff7564e63ebe1a8dcf0b1eb898e1733b3c072018f5d8d5a73"
+    },
+    {
+      "file": "000159.webp",
+      "sha256": "3f1514d5a78554977725dbe849ed6aea95d95ccad7c6f757e26bf55e05de2f42"
+    },
+    {
+      "file": "000160.webp",
+      "sha256": "e61dc5e0ff798e4d67a432237c289d2c9b04459204122feb198377d2bee75570"
+    },
+    {
+      "file": "000161.webp",
+      "sha256": "119ab2eeab404a724278ec82fe84ca20befb2047adc825a032b5d6dcd4a9c9be"
+    },
+    {
+      "file": "000162.webp",
+      "sha256": "5149ba60d7dbcc3589214f43b2c665cde8d0a2a3248686e2c1ad61c9fdff6f21"
+    },
+    {
+      "file": "000163.webp",
+      "sha256": "f40f44960ef9275396aa883066ca21ba94391bda7094652b2a0b6eedb651cddb"
+    },
+    {
+      "file": "000164.webp",
+      "sha256": "c6c411fdbb79d229b64b2a9158cd9758c44c10ab8cb707237a570ce66c9dfa6a"
+    },
+    {
+      "file": "000165.webp",
+      "sha256": "c8393df244ccfe3ef8e287fb53240f24ad51230fe6f2f3731976eff1df43f2a9"
+    },
+    {
+      "file": "000166.webp",
+      "sha256": "5a72c8f4edd21c2378a40d75eaabe7491f8dd8c566f7cde8d369b2a9658c503b"
+    },
+    {
+      "file": "000167.webp",
+      "sha256": "9ac480c266f46353500ce5e4e736b63ae699eaa8eabab1d28cca016259821004"
+    },
+    {
+      "file": "000168.webp",
+      "sha256": "e345dde27c1eb141e0d0b7f962febc6241c1a946265c93b1e0c5221a2c03d7dd"
+    },
+    {
+      "file": "000169.webp",
+      "sha256": "d2e6887643a9232d9cbaf8c40cdcc210e7b3125cdcccf0011316b220ed43763c"
+    },
+    {
+      "file": "000170.webp",
+      "sha256": "6c0882ea147de18eb010301169847e37a6f215a2aee6755f70f50884d06bc35b"
+    },
+    {
+      "file": "000171.webp",
+      "sha256": "d5325de1bd1dc2d39ec495be5e74a40a27e195f1dbb9d3d11dd31fedbdf5ac19"
+    },
+    {
+      "file": "000172.webp",
+      "sha256": "391dac7933ad37ba285834c58137684441319c7f5fca4952710596b9591e3079"
+    },
+    {
+      "file": "000173.webp",
+      "sha256": "26c486d20b943e49a2ea1dc342546bc363956a559d2a8b65aff169d17909b691"
+    },
+    {
+      "file": "000174.webp",
+      "sha256": "68e9a966686aa5c93c7c0c44c64ddbe189a3c8e23a1bec9301f3bcfd32a199ba"
+    },
+    {
+      "file": "000175.webp",
+      "sha256": "32ad429bcce5254901c822a0dd21870cfbc8c8299393e9ce6b9b4d61d3d18a0c"
+    },
+    {
+      "file": "000176.webp",
+      "sha256": "bb23db433e44631a7bc02b9ca74b570041ed9d1fe24d8ec045184d39aa13c78c"
+    },
+    {
+      "file": "000177.webp",
+      "sha256": "f1bc014be56397997ff3b31c6cfadd9142c6a11268694e1fc5d963efc1ef5940"
+    },
+    {
+      "file": "000178.webp",
+      "sha256": "81a0669c62586a3c68be766db0bff561f02b2e9022c8832725a1649e326a63c3"
+    },
+    {
+      "file": "000179.webp",
+      "sha256": "cdcbf2bff13bd90c0e8d45e316443983b41c0db8ae5816d79a421cbbd97f66f7"
+    },
+    {
+      "file": "000180.webp",
+      "sha256": "b29621a0ce250cf4e880de346dba36af90280785243c7196abfc65cd1e5d8ec9"
+    },
+    {
+      "file": "000181.webp",
+      "sha256": "7953a018aa5932a8e6acd83ecdadb7e5e8fd0a93e8a5525c631afe66a1b25c8f"
+    },
+    {
+      "file": "000182.webp",
+      "sha256": "6eb32938a3371953833cb95f0d03c7af0b6949a0bf4a624c893651020fb3a4e5"
+    },
+    {
+      "file": "000183.webp",
+      "sha256": "fc81ac1a79719e55a40074ef485be631d2b1157a116984a9c196b948409dffe3"
+    },
+    {
+      "file": "000184.webp",
+      "sha256": "7b05c01197bd99ca32c760a7b538b937503d729fde1f2d82044823c37f388411"
+    },
+    {
+      "file": "000185.webp",
+      "sha256": "1b6ec052ff01c54efa164678eb96c6524ee90e99689dcf3ef72f805bfa8171d7"
+    },
+    {
+      "file": "000186.webp",
+      "sha256": "b73e240d1e76f7f3c71361a0e96d6c3e34fbfaadf45c01efdf29dbfc8c779b88"
+    },
+    {
+      "file": "000187.webp",
+      "sha256": "c0e76557a8195fc8b2a4344b02a1d19196fcf49e642ae0993dcc65a7a68fb9b7"
+    },
+    {
+      "file": "000188.webp",
+      "sha256": "ef58d9e9111c04a22b1abc2796ea647c93ff7c81b48c9dd4d21aba0985f1dedc"
+    },
+    {
+      "file": "000189.webp",
+      "sha256": "865b2607504b68d96f0ccea99cd9adf1b6249e4f27191dedd2efd88d9efa7b37"
+    },
+    {
+      "file": "000190.webp",
+      "sha256": "605405fea0dcf25840fa67aa36c7446043b2cc55fdcfabed29a92b66ad711ef8"
+    },
+    {
+      "file": "000191.webp",
+      "sha256": "04b5f843165788db25c9566948f005383224da15d7401cfe98ba7fb565f28d15"
+    },
+    {
+      "file": "000192.webp",
+      "sha256": "2d0895787caa4c8073bfa5a673a1ce6fa027f29d45d29fa39767272c93ab1aca"
+    },
+    {
+      "file": "000193.webp",
+      "sha256": "56ba716943aaebdbbd6c42a231284cdc8fc67ff8bd15cad116f88582bbd24623"
+    },
+    {
+      "file": "000194.webp",
+      "sha256": "91929e713cde07c6ac1202bd58dc868c40b697a18f2401fe44d65e89898cfa5a"
+    },
+    {
+      "file": "000195.webp",
+      "sha256": "69c198424168b691a4716c1c1bab265e262ca0ec73a5afb6f56b11db18b3abcb"
+    },
+    {
+      "file": "000196.webp",
+      "sha256": "bd9530d4bee172d3f470533725c992cf051b177a5e3f6be89844e5c82b5d6eb9"
+    },
+    {
+      "file": "000197.webp",
+      "sha256": "bdeaebfed021b67e7137e55cf44ab04eab1d69c0bf3f269ddfa668efcee7ed0b"
+    },
+    {
+      "file": "000198.webp",
+      "sha256": "9994a25ce4f5256c9ab417c45934a474386eedefc1fd9acd733c10305fa7f0c6"
+    },
+    {
+      "file": "000199.webp",
+      "sha256": "645575364ba6c2c67df0189a3ba3f5c736d44fc5143120ccb5f2f12a2f5f1830"
+    },
+    {
+      "file": "000200.webp",
+      "sha256": "fbc7048eaf345c819cfbaaea88bb319391fc716d3be2e7c6b9180aaa065c58f0"
+    },
+    {
+      "file": "000201.webp",
+      "sha256": "f77898eceabaaab77c62618715da21bb9896a435b9d5b23b95550fa50a5ff83d"
+    },
+    {
+      "file": "000202.webp",
+      "sha256": "f479647be39b3fd57d7cc605f3706588e5f2ce3aa76c187709d5d8415341b101"
+    },
+    {
+      "file": "000203.webp",
+      "sha256": "9e55e3022a5cf50497ec795015b9b71f3391c5da364c88c5f61c41b70cb9e00e"
+    },
+    {
+      "file": "000204.webp",
+      "sha256": "51f8c98b99cc05adf22576debad2d425dd0173494cb5443e2f27721df3859de7"
+    },
+    {
+      "file": "000205.webp",
+      "sha256": "efab0ff1167d16c3bc12948dc2ad1d10a50762e95f495a8c7d433bb5e35f4b2d"
+    },
+    {
+      "file": "000206.webp",
+      "sha256": "7f88a7034dae3e3c3582be0bfa5dc283e639139742966807e3b728d7f5f7e6af"
+    },
+    {
+      "file": "000207.webp",
+      "sha256": "9660c48c760f030e4444f593c4eb520b55fe7c5557214fee63560cb36eb2cbc6"
+    },
+    {
+      "file": "000208.webp",
+      "sha256": "925a6b4e380edeb486336a74ad303d58ae977e3072f998f1d0285a0d1bc93342"
+    },
+    {
+      "file": "000209.webp",
+      "sha256": "253aae60e7cfa5480d44ea84db6231936c6a9359acc29cb69f02f64530a58cfc"
+    },
+    {
+      "file": "000210.webp",
+      "sha256": "b520c9591adc4e26c60314b924d1380c222defa646a584fdf4c3b1907f30c820"
+    },
+    {
+      "file": "000211.webp",
+      "sha256": "0a39dc08da861d7e23a80c91fa28ad4702dc15fe6b4de59ecec26c4fe656abdc"
+    },
+    {
+      "file": "000212.webp",
+      "sha256": "72e020dc0d591a20811679977410b07ab816a823c2a49396ef9cbb0983b4391b"
+    },
+    {
+      "file": "000213.webp",
+      "sha256": "4a8913153566a9aefe44dcb8810123d0caacb55910a6804ea81e46df1bd3dd5e"
+    },
+    {
+      "file": "000214.webp",
+      "sha256": "151d4dc727aca4c1262da15259b4e861df58b3ff899d29af3adaa0296670a875"
+    },
+    {
+      "file": "000215.webp",
+      "sha256": "a9db1e44d0f176257acaf4bd817059d65d5a9cd7ad8f3b3ac8c5c94048fa27fd"
+    },
+    {
+      "file": "000216.webp",
+      "sha256": "919fcb722a40ab0fa3b9d49707c70815474ff50bc457a2eb7f2e8fb85887d0b2"
+    },
+    {
+      "file": "000217.webp",
+      "sha256": "1b5e9cec2f58c9084f51c4fc5d4ef17d0f48ef2a741d502fcfe7844348857c91"
+    },
+    {
+      "file": "000218.webp",
+      "sha256": "7c052ef7af296e736fbcdc58d6d0fa610e3e60f4cc8904fd1d943806eecafa43"
+    },
+    {
+      "file": "000219.webp",
+      "sha256": "6109fb32f58a72f65afc68170e4d7d919f094fbfb03f372d2d245206f9d82cae"
+    },
+    {
+      "file": "000220.webp",
+      "sha256": "c286f34a3fd035e3cf2ab397e1a1f97877a429362c3b1e4d10cb6b7145e81135"
+    },
+    {
+      "file": "000221.webp",
+      "sha256": "4e0ce89fabcf7165da3b159e0cb432523bf2fc5a1730aece771735ee31d2ceaf"
+    },
+    {
+      "file": "000222.webp",
+      "sha256": "7c11cd19f9d4ae37555041ac268641bc97573d9e879675822996c6390c435555"
+    },
+    {
+      "file": "000223.webp",
+      "sha256": "a46fe68ca0b02fd50101e75d2d8c5fb8a1041494082566e2b6e435abcce9fb67"
+    },
+    {
+      "file": "000224.webp",
+      "sha256": "06c19828372c6bad3be92c22745dfcf9cad910accd49e0921dc93fa73a39f9a3"
+    },
+    {
+      "file": "000225.webp",
+      "sha256": "dc158ac955725a343dc1ffa67600452393e3d83d64a9d35b0b4d9654295b7df6"
+    },
+    {
+      "file": "000226.webp",
+      "sha256": "607250f8823dbc536fd64f9812800b3bd7faf8a59923351d2bba0d403712ef6c"
+    },
+    {
+      "file": "000227.webp",
+      "sha256": "4ee3129380230d860e921721fb192419c8ab83315409c4634f41450d91e72ef4"
+    },
+    {
+      "file": "000228.webp",
+      "sha256": "2da95a6d45cdc2ef6af5a14aadc3d4d5e16e44bb93162a7de63853695f172e7d"
+    },
+    {
+      "file": "000229.webp",
+      "sha256": "69ce8e4cb7efb4a06acd0071ad893b385187e96ea863d63b6928002a6a2dca4e"
+    },
+    {
+      "file": "000230.webp",
+      "sha256": "a26fc708b7f8b39c26eb4be8c088634c6cebf8facc3e9db8d4f78f46dc1825c1"
+    },
+    {
+      "file": "000231.webp",
+      "sha256": "8797fd8ea87469194e186f7fe4c8a9d5f0e949df3eefe5818fd13ad6231fd43b"
+    },
+    {
+      "file": "000232.webp",
+      "sha256": "d51aed404a67c67e6eef4c203a1dfded015ee24208c65a066ac73a7cf724edf7"
+    },
+    {
+      "file": "000233.webp",
+      "sha256": "43a20884efe456be1b61ec8eb09d7dfaae577b2ee7145abbb59a85a7fbf1a5a6"
+    },
+    {
+      "file": "000234.webp",
+      "sha256": "52696e0cbe3b1abef5aa9a9e8fd797201e3743379eba148383580428ff4c21ec"
+    },
+    {
+      "file": "000235.webp",
+      "sha256": "ca10776bfbfa65eac932e76d3d9a6ea01bc7dbfaeac4fe625aa871f39aa7766a"
+    },
+    {
+      "file": "000236.webp",
+      "sha256": "f9329805a49ddb287bc43e26253c6792da8ff7826d1a48a994eff597cd813aa4"
+    },
+    {
+      "file": "000237.webp",
+      "sha256": "19e39184e5424f08ffd7fe0b4e56a578ba5a743c8066320497f590c0b3ee699e"
+    },
+    {
+      "file": "000238.webp",
+      "sha256": "1a81b3b7e7b7555eef603e177bb7cbc1a06337ed44a8407418a2111e429073d8"
+    },
+    {
+      "file": "000239.webp",
+      "sha256": "456a7e8045f373db244389610ec6b4b0e50bb8973ab12449a113586de4444ec9"
+    },
+    {
+      "file": "000240.webp",
+      "sha256": "d2ed1794960a2650657a87c9101d373f231ca9c9235e095ca45fc2a37539d159"
+    },
+    {
+      "file": "000241.webp",
+      "sha256": "a4a9e642621358845e82040f6862a3809144bfdcbe0d932e640be90b87f8e932"
+    },
+    {
+      "file": "000242.webp",
+      "sha256": "409a5a1b46ec24bab81c403cd47f87b289db71bc76906a2b0bb1242e1fed5c82"
+    },
+    {
+      "file": "000243.webp",
+      "sha256": "2e52d0573a125a8ee805640fff4a1672492d62924a4d909c4ea5a5e883b9c363"
+    },
+    {
+      "file": "000244.webp",
+      "sha256": "81025f8a18a7fd424e37104a52657eb0a4496a3905644c315afb2f2c08425827"
+    },
+    {
+      "file": "000245.webp",
+      "sha256": "9417c4e8c344e9a689ef2b528cbf7a0d6c0664dbd1a28485db0c9afaa4962258"
+    },
+    {
+      "file": "000246.webp",
+      "sha256": "ca6b9137ef7c5330729a3d78604317fcc549dd1ea797bc800a8006f89e65c308"
+    },
+    {
+      "file": "000247.webp",
+      "sha256": "d4a78b9ec033f218cf6801509c06d9877f5643b84f385f1a2d21ea1723978706"
+    },
+    {
+      "file": "000248.webp",
+      "sha256": "056442db917c204f38c579142108aa7c7d602093f6e983d647c5f622c14cf8b4"
+    },
+    {
+      "file": "000249.webp",
+      "sha256": "a2d385777300dbcb4708c783074207c683cc61b0a14bb73cd681b6b863b341d4"
+    },
+    {
+      "file": "000250.webp",
+      "sha256": "0fb2c24dc3b594d125be32df31ad30a71cec81f53da63d9928f864b3f7ddce6a"
+    },
+    {
+      "file": "000251.webp",
+      "sha256": "ddcc697b460f388fd7c1254e6330d4266024e779c3c99ed08bc88d90ad5f8783"
+    },
+    {
+      "file": "000252.webp",
+      "sha256": "8567d190bff22cb961c79f1f51125874c1439bd2f7dfdd690066446c88d8dfff"
+    },
+    {
+      "file": "000253.webp",
+      "sha256": "de274b414dad83d0ef04f47fa412bf1054d5162627c2ed8198a82f9f9bcb9287"
+    },
+    {
+      "file": "000254.webp",
+      "sha256": "16f5808e5d0353910fd4e2c6955ae1550168e16f863b0709512ad5d16624b11d"
+    },
+    {
+      "file": "000255.webp",
+      "sha256": "8b2dd0f40a0f6c56c954a2c475a0a7ca3459b10af8322279131aa4a202158534"
+    },
+    {
+      "file": "000256.webp",
+      "sha256": "25e1906359e2d606edb2664046c5f5a6fecc7f20cf87e3ec37f698914cf8a00e"
+    },
+    {
+      "file": "000257.webp",
+      "sha256": "176d1965e14c50aaa6746434aa5f9c2100f40672597469a4c8b9df12dcbf74fa"
+    },
+    {
+      "file": "000258.webp",
+      "sha256": "ed2024e39eecf98ab33a14009c03f38151be9876d2646109909b6da1c982ebed"
+    },
+    {
+      "file": "000259.webp",
+      "sha256": "6dfd159e20f3cc40f6addac08b9a505d762fe0e90a1fe0796c42a0504a73b782"
+    },
+    {
+      "file": "000260.webp",
+      "sha256": "1665f9ad8e4c4481183177c63e78dbfc7e420bb33a9aa0751c51b4bb6a19f85e"
+    },
+    {
+      "file": "000261.webp",
+      "sha256": "4ba85610347b97014c30e045175e42eec132c912fe95e6c8023672273a0bc2d1"
+    },
+    {
+      "file": "000262.webp",
+      "sha256": "c02f6a17086545d9d20700e6cc4f372a513c68d07601e264dc5e0b1860743364"
+    },
+    {
+      "file": "000263.webp",
+      "sha256": "60bb271f07732eb5c57dfadcdb9632c811f8297ab4d7547d4862c2859204e4ea"
+    },
+    {
+      "file": "000264.webp",
+      "sha256": "9ebcfe1767b7e8dbcbe31cd8d28eae912ff0f5a6264e6103e53993bcd22f4501"
+    },
+    {
+      "file": "000265.webp",
+      "sha256": "5a6b7da150093464884f4b281602221d6064e23be8e57eb026d98547505d59c0"
+    },
+    {
+      "file": "000266.webp",
+      "sha256": "8218ad6017963e96009405574792cf104b64638a2c94df1f83b8d15cde30f261"
+    },
+    {
+      "file": "000267.webp",
+      "sha256": "4009334d5e6ecd0b2e3f89250d963fc0b6bbd31027886fff1ee9bf1ff81278fe"
+    },
+    {
+      "file": "000268.webp",
+      "sha256": "b349edc40daae39efdbc3c350db4df259294121dd258805a985797ffc8daf4d3"
+    },
+    {
+      "file": "000269.webp",
+      "sha256": "d75f5217729a81ca830737df55ea3faf8eaefd0e157fe25b3c350d3fdcd3f383"
+    },
+    {
+      "file": "000270.webp",
+      "sha256": "f662ccbe75696241c6e26113a82621a49f9c357df51eeccf40d3f366755b5278"
+    },
+    {
+      "file": "000271.webp",
+      "sha256": "7b9bbaaec58cf3390a6b74dffab0fef0e9b62cd0652f61fb6045dda37cbfa459"
+    },
+    {
+      "file": "000272.webp",
+      "sha256": "925fb20b7c801f5c2dd29baaeb4de73ddacc610a5a3d9f2ac6dc089a44c1c3e2"
+    },
+    {
+      "file": "000273.webp",
+      "sha256": "c680fc1288b48589d4db274a7cbaeb714e599b5ff4b6812ffc952508396f31d1"
+    },
+    {
+      "file": "000274.webp",
+      "sha256": "b7e826265d2ab90fc11c59d9b5af75faffa9d2de81c3783e067720395027c127"
+    },
+    {
+      "file": "000275.webp",
+      "sha256": "c0a21cf471c8c21cc2648c52aa3b8c74663e0ac48f4ee8140b4623c55911f5f8"
+    },
+    {
+      "file": "000276.webp",
+      "sha256": "92a888dc5d98e80e5ef45ccc397ab316c28f5ca3098f704c7ea4be7cda069624"
+    },
+    {
+      "file": "000277.webp",
+      "sha256": "736fd10a78453c437286e4fe0d563074a1c7757f0d41ddac234320b1c99276c6"
+    },
+    {
+      "file": "000278.webp",
+      "sha256": "a5d40245ec873e06e1a2c006d3ce02c4316b263bfc2794b777b82c5b435dd3d7"
+    },
+    {
+      "file": "000279.webp",
+      "sha256": "5e1f6290892cfa56120e44bd23d292918f56d8200f96f735e841ae4e3d68b1b5"
+    },
+    {
+      "file": "000280.webp",
+      "sha256": "12b8a7cffd2a54256ce374cf0eb36984ad2d046356e3b15a8610700868912d31"
+    },
+    {
+      "file": "000281.webp",
+      "sha256": "de5143229dd7381ee5648f57526271d724f1afc66f591ebad757c24e4aa09a06"
+    },
+    {
+      "file": "000282.webp",
+      "sha256": "a2cd8e12440151e4e45bff8b599a1f2ea487818c1ac8ed45274580aeb94db467"
+    },
+    {
+      "file": "000283.webp",
+      "sha256": "28bd992aa620a4e7c70b0794eb449d50823b29f80b09ba73bd0a3f8aa9c26ef3"
+    },
+    {
+      "file": "000284.webp",
+      "sha256": "a693bfec88d4ea1ef85bbb526508e37b49ea4a36bbc9c5931c58bb9e7140e53f"
+    },
+    {
+      "file": "000285.webp",
+      "sha256": "0d402e56c55ea07360cb02a310741abe371faa56364731056c1b7b42d8c0657a"
+    },
+    {
+      "file": "000286.webp",
+      "sha256": "9796dd99f153b17a24ac73443312a7cd5e7ead22aa9bb6c68eff9c55e6ce0eb7"
+    },
+    {
+      "file": "000287.webp",
+      "sha256": "214ff90aeb5a6c2b2446e1f328d5541241dc9f976f507ffbfab657f55b56c5e1"
+    },
+    {
+      "file": "000288.webp",
+      "sha256": "ac1a3148aba4b8ac9c798221aa7d02d91dd1b70ed381a40f0fb1e0e6e2c0cd41"
+    },
+    {
+      "file": "000289.webp",
+      "sha256": "1e81c3642a16a08d4c2f3b3b8219f871dc0ee403b24fb286b1bcf2398b2d82a5"
+    },
+    {
+      "file": "000290.webp",
+      "sha256": "aa5ed1d1210ed9661d88bb3a9ece84edef226a8afb71aaf95818368e75e07527"
+    },
+    {
+      "file": "000291.webp",
+      "sha256": "78f14a036612256cd6aa3f9970311885dfcb8d29cc6de5f04a92f4c2c36c069b"
+    },
+    {
+      "file": "000292.webp",
+      "sha256": "6cd0c2f053474ea2699ed1991650f257e4de9db6b551de6eeb0479fc826895ee"
+    },
+    {
+      "file": "000293.webp",
+      "sha256": "d531faaef8acf333e865d307b0326d38e6ba2060dd7b41d4ce57a497818567c6"
+    },
+    {
+      "file": "000294.webp",
+      "sha256": "31f9a8a01fb0651c0305655b1e0079f6ebdaecdeec6318c11640daae63b86680"
+    },
+    {
+      "file": "000295.webp",
+      "sha256": "2b68f01ae9cdc7883c121b85d125a7feee99f740a470dd948a67acfe712b5213"
+    },
+    {
+      "file": "000296.webp",
+      "sha256": "a0077ffdc85dde28e31689d73c429d9d6813d44e9b41b25efd393ff8f9bb42ea"
+    },
+    {
+      "file": "000297.webp",
+      "sha256": "9adc284fc2f9e78fb9c4b4037c4215cf7c89cb701fc9341160002e8b4392f1ca"
+    },
+    {
+      "file": "000298.webp",
+      "sha256": "8991a708aa72b84254ed7331e84f38c86bb99f53c48c4cd42d95074d652e01c7"
+    },
+    {
+      "file": "000299.webp",
+      "sha256": "1aef0a9fd7ea1372d2d2aa2d8f39b5bf283ea30be1f166863b46f9a0383dbd36"
+    },
+    {
+      "file": "000300.webp",
+      "sha256": "4b5f733061fbc0bcbaabdac29b84a9fd9873bd0803538559cd5eeaedf3641949"
+    },
+    {
+      "file": "000301.webp",
+      "sha256": "171d0c951e08d7cfbd191dddbe7b3681ca96bff7b0ff9cb11dd1b6bf83305dd6"
+    },
+    {
+      "file": "000302.webp",
+      "sha256": "250175b3078694c146b1e50db38f50184a8c731f6e8f88cf4721be3c2c4aa17d"
+    },
+    {
+      "file": "000303.webp",
+      "sha256": "c7ea991d9d124711f9198c117d754f6fb5e487919094a477d95a35f5e9121dce"
+    },
+    {
+      "file": "000304.webp",
+      "sha256": "0583b0c5e61c1830ab3dd5bc767d26138aa314313d7dbfe8c3828bc16ef25ed6"
+    },
+    {
+      "file": "000305.webp",
+      "sha256": "5ac44662c4cd4ed1392f01a7370ca62b75b00449afb093e2138e09ea58498490"
+    },
+    {
+      "file": "000306.webp",
+      "sha256": "f15274a173b24e28d34df2dfe1cf874b1b79b3055befadc20965968246912639"
+    },
+    {
+      "file": "000307.webp",
+      "sha256": "b16ca8bbd62777b8a1e3facacf397d4f720b7c2e89a8c60cb8a3b0589f0a2227"
+    },
+    {
+      "file": "000308.webp",
+      "sha256": "ab4f60008e212571b39592208ab76ddf2d9acea33c8cb08ebbdab4f27cd33a69"
+    },
+    {
+      "file": "000309.webp",
+      "sha256": "7921701b206bf53c3d65f6ed610e5f14bcfa7a3a049c8b61f88b96aa98434336"
+    },
+    {
+      "file": "000310.webp",
+      "sha256": "2614821b6ee682495cc63c6ccbb51d9772f1626bf534b8671169eef8bbde3be3"
+    },
+    {
+      "file": "000311.webp",
+      "sha256": "3065097318000b413e1859f2a3e9c51b37ab82278153d982dcd71b4fcb558710"
+    },
+    {
+      "file": "000312.webp",
+      "sha256": "d8a697a8768a90cd05b04af47a413699f57e7e556277417889a32249ecd6d536"
+    },
+    {
+      "file": "000313.webp",
+      "sha256": "7baa9f15f3e09e0a83890030f7af78baceb4b6844164a1a15fd87fca596f133f"
+    },
+    {
+      "file": "000314.webp",
+      "sha256": "9a7b784ea26cf046fd4e1851c73d633f9ae8196da0e4817212440e9f8bc58829"
+    },
+    {
+      "file": "000315.webp",
+      "sha256": "ca70a3c8f152aa260256b1f3bb2773c5ccb63b79a92fd735f405087cc526d7d0"
+    },
+    {
+      "file": "000316.webp",
+      "sha256": "c1830572c874ca08ca156ddb6c79a8beac28a365a7efdbf1ce3e3ec98c3edae4"
+    },
+    {
+      "file": "000317.webp",
+      "sha256": "6fd8a58eeeb03e73e42c60e298761617b630f4d5635db4af09f8243ee07e1032"
+    },
+    {
+      "file": "000318.webp",
+      "sha256": "53ee1a2bbd38e567d311658db75424b223f31933241a094edef5cb4466d2cb0d"
+    },
+    {
+      "file": "000319.webp",
+      "sha256": "865da813e6cd8ab66316283306b4d6b2d4efc41b0e0d3239b864142e20a8ea8a"
+    },
+    {
+      "file": "000320.webp",
+      "sha256": "b1e1c08cdb4fb837de977f429c68dcfc41695109110c7f55c21667d806dc4fdd"
+    },
+    {
+      "file": "000321.webp",
+      "sha256": "be4b21aece2f00762dd761b84dd18298ac6f682ad5e24ea51cf3005877d395ef"
+    },
+    {
+      "file": "000322.webp",
+      "sha256": "2f45708baa98902093e7ae830b89de2b1e935949be9457177e3d066df5f8a1f1"
+    },
+    {
+      "file": "000323.webp",
+      "sha256": "9fa301154e25553cc82792f78f595e7aa57683ebecbe975b27197f33bb65b529"
+    },
+    {
+      "file": "000324.webp",
+      "sha256": "b2aa8d9c8acced36a10264fc78e7aed744ae4c4de49189bbbeddb853856a8794"
+    },
+    {
+      "file": "000325.webp",
+      "sha256": "eb943fc8fe3d2caa1ebd9a0b9e5a7978ed2de6892aa6237e894bcb0d84d06912"
+    },
+    {
+      "file": "000326.webp",
+      "sha256": "4b1f6259fd25c03ad42c780e7e039ed66fd0e924226a66afb4afb721948611a8"
+    },
+    {
+      "file": "000327.webp",
+      "sha256": "2714063cfd84d234c7a4ce81d6843711ac71529c5589f495eca6c9fbcd306d58"
+    },
+    {
+      "file": "000328.webp",
+      "sha256": "1425697ac656f1ba4199a8f89fbcdf7aa3633b0b01e7f2d2d8254f31a1ccdb43"
+    },
+    {
+      "file": "000329.webp",
+      "sha256": "25ed102bacf96ef799644c85418bfa572c1e9b138c6fc8e76ff4ccfedc13894c"
+    },
+    {
+      "file": "000330.webp",
+      "sha256": "068faa0ff4bedc6874c3a41399cf3ea883fbb2dab5e19195ae3527d731c4486d"
+    },
+    {
+      "file": "000331.webp",
+      "sha256": "52744203ffdde938d5179894bb1c96fa0f7ff85005d566f0e261f1452e7a24f7"
+    },
+    {
+      "file": "000332.webp",
+      "sha256": "9dd8eddf4dc60e781066161aea86ba6c8fc6ab93992e8cc41eb10320cd9b5846"
+    },
+    {
+      "file": "000333.webp",
+      "sha256": "108f2fb740bd7e84132e467818bfa90743cb21f11e250e69d234d11acf5dc4c8"
+    },
+    {
+      "file": "000334.webp",
+      "sha256": "5ad5dfd82a1b3d75a5ae28f5ca87c72e88ba4a48481aad148c553ff60c610e0d"
+    },
+    {
+      "file": "000335.webp",
+      "sha256": "7d871c5ef097f8ace9e2e6f6221a41171cb2f8cf13819caead51273e59d38439"
+    },
+    {
+      "file": "000336.webp",
+      "sha256": "46f5f889e255db28fe11edf86d18d3f35a25c4acfbba2db618a545df3b116e75"
+    },
+    {
+      "file": "000337.webp",
+      "sha256": "7a90e31722372d99a3e10a56a83ce4238edbabcd72d9ec8dc19da1b66f88808b"
+    },
+    {
+      "file": "000338.webp",
+      "sha256": "73fc12a8d51c46f82439c2af20931cf9f3a8bfb60ef3d5a30647b1212828d406"
+    },
+    {
+      "file": "000339.webp",
+      "sha256": "f966675daf5bde9e92400b4b239d7702fcf703a40400f7d4f0267432d82d1f64"
+    },
+    {
+      "file": "000340.webp",
+      "sha256": "0f2347527acffd078824e160fec72530f75465aa4f3487a8456825b9d579ba34"
+    },
+    {
+      "file": "000341.webp",
+      "sha256": "98c60bd79393d16bfcf43b4ce5218317f1693de7daa0aaabe65fff0cdff8f6d4"
+    },
+    {
+      "file": "000342.webp",
+      "sha256": "e1952034c0f8918484d9b82237fd16d35146e6cd0105333db1a75eb291ddbc5d"
+    },
+    {
+      "file": "000343.webp",
+      "sha256": "d7ab843cf0036b6b244cf7eef16a46a3e9737b2eb53ab40e6cf8f93ca15df17c"
+    },
+    {
+      "file": "000344.webp",
+      "sha256": "103e44fa5e9a9c69b0e43381ab9877abdaff731038efca73d518d8586748a539"
+    },
+    {
+      "file": "000345.webp",
+      "sha256": "1d86fc2ed95fee9782e571d0c90dbfb37ad56f00720e7922e2f0e5d2adf18304"
+    },
+    {
+      "file": "000346.webp",
+      "sha256": "6351d4d7c1c16769e00e20893641ddd8691e3b16da7d543492296974dbda89ef"
+    },
+    {
+      "file": "000347.webp",
+      "sha256": "f1e3d5be0cbd44c523f8acd5a3daaaaf925f318cca55f38aff88a15fe17946cd"
+    },
+    {
+      "file": "000348.webp",
+      "sha256": "925f89b39df32ebc8d3526e2c5bb553ee29668762e65152b2be3e0b5ab177db2"
+    },
+    {
+      "file": "000349.webp",
+      "sha256": "72a931f85bc15475f99d77c06a22be2f034014f1a75e430ab6bc3e7c627cb527"
+    },
+    {
+      "file": "000350.webp",
+      "sha256": "9ac7bc36f0ebfb2de9e51d7a72eb63e2d106647d9e26dbbbf7213d7267b9fb06"
+    },
+    {
+      "file": "000351.webp",
+      "sha256": "ff948cad880cb4897e58739c638c60aa3bfed909a86bab474316e5319224f5ca"
+    },
+    {
+      "file": "000352.webp",
+      "sha256": "610a6f1a11417774d77de5516e6143473e8c9515db5d2f66370e9754fa7260a9"
+    },
+    {
+      "file": "000353.webp",
+      "sha256": "5629373727a19f47bee735d542154a8723914aa7c3ad36c415f5f833b4b21ccc"
+    },
+    {
+      "file": "000354.webp",
+      "sha256": "a128e63beaa62e9b84d0a2cc968f4e1e167d207399b8c99be87767067dd5d149"
+    },
+    {
+      "file": "000355.webp",
+      "sha256": "c7afbfcec378b1ce9beeb8098fb76085106837b12a69a2297bf76a298f74edbe"
+    },
+    {
+      "file": "000356.webp",
+      "sha256": "b6ed5888f47f17d53a71f217189fcdac4bfe81c703cf3adb908ffeaa7e116866"
+    },
+    {
+      "file": "000357.webp",
+      "sha256": "121907c071b0f7970a8ec1c91b1b7030eee90f8057fc06c51d36fd07b8dcbd80"
+    },
+    {
+      "file": "000358.webp",
+      "sha256": "e9475f8acaac76f1c0aec952090bcacebdd3f92667e4c02922814c11ffb39833"
+    },
+    {
+      "file": "000359.webp",
+      "sha256": "961faca8c7e085d7fe78a1646ef8386ec9f7663a5f460aac2452eab98cc162bf"
+    },
+    {
+      "file": "000360.webp",
+      "sha256": "f7c084ec6ea9e716af6de83ca26348abcde7c6b8b43e206d9bb78cc80ea45548"
+    },
+    {
+      "file": "000361.webp",
+      "sha256": "5979e03015a74e0aa4510638c8652050717eda395aa19fe2cd3e760582eb7f6a"
+    },
+    {
+      "file": "000362.webp",
+      "sha256": "f6998d75f75dbdfdcb1f61f92b8e692bf8e42384b7d6f0e4909af9054fea9cea"
+    },
+    {
+      "file": "000363.webp",
+      "sha256": "ce8b97d6fe068acea4d7f2e3c920ac52137e15b89da9278bbdae97017e68ce57"
+    },
+    {
+      "file": "000364.webp",
+      "sha256": "c26ba74c4830abb6e5bd821fef829c38f5f30ce13df9e8e2d38bdca63cba324b"
+    },
+    {
+      "file": "000365.webp",
+      "sha256": "d1e336869d58e8874c51edda10ef6101c854f64f79876d36ea6d1a03632d7146"
+    },
+    {
+      "file": "000366.webp",
+      "sha256": "95bd368e4e537c9f3d7717335b9f53e4ecc5a9fe6327e13b18da080171c6f420"
+    },
+    {
+      "file": "000367.webp",
+      "sha256": "0f6a16d3872b1d707be3c810f817ef6c118a2435a46d40ef62e2c816272743c3"
+    },
+    {
+      "file": "000368.webp",
+      "sha256": "1f871c715ea20f255f7c7dcd244246a1708e1b033fa6f22f01ab34a084becde5"
+    },
+    {
+      "file": "000369.webp",
+      "sha256": "f15d388c1acb8dd279f0f1f82e9d6544b57f5b6915e5e389936007bd8c78fad9"
+    },
+    {
+      "file": "000370.webp",
+      "sha256": "ab3e79c8ba3c23105106fc57e52b3f70dbaf04d36bac48ba1e475eadf2cbc509"
+    },
+    {
+      "file": "000371.webp",
+      "sha256": "43051c98df16ca8f17c6b34af46f4e4a81d3f356810a8e2c680412c8bebbe9a3"
+    },
+    {
+      "file": "000372.webp",
+      "sha256": "1e3e6b7f1f1dc19f9759014895782f976e8db1990073b2ccf5e177e1c1717b87"
+    },
+    {
+      "file": "000373.webp",
+      "sha256": "e56383a0ed466a0e04b418c250519569ac9cf5bba518ff603175708efef6df81"
+    },
+    {
+      "file": "000374.webp",
+      "sha256": "7991e434f5b83d709d24aa3cb88087fa4c6b2a0d408d60502109094c3c336047"
+    },
+    {
+      "file": "000375.webp",
+      "sha256": "15f100600a98da81a743c9b1dcbbd023eddd648407ceb1d7ae152410d4336b89"
+    },
+    {
+      "file": "000376.webp",
+      "sha256": "afbc051c37127f74ec75ebac4bff06b9373ea5c75c0c11272bbe28de08f9f47b"
+    },
+    {
+      "file": "000377.webp",
+      "sha256": "81937f91e4630dc9cf8fb72b76953913cfd339375106dcb26d6c29a790b0dbb6"
+    },
+    {
+      "file": "000378.webp",
+      "sha256": "d5199106b4f477633f8018f424128a4f4701fae4a502d3a15628cff3bffd130b"
+    },
+    {
+      "file": "000379.webp",
+      "sha256": "ba20e43b75d830e3e33bd4f3f65f2cd7492b0e13cf5c0f68bbcac9eeff8d36a0"
+    },
+    {
+      "file": "000380.webp",
+      "sha256": "9774a0dd005e2d159b6b0a78881646a0584f9a22c2e0fd022ba1b30a940f731c"
+    },
+    {
+      "file": "000381.webp",
+      "sha256": "8aca36b85940b987fe3735d0348636e354ed3866c54c0dfa8e77789352d97d69"
+    },
+    {
+      "file": "000382.webp",
+      "sha256": "e9fae5cd42dffa12ba62c8533f4f99c858c6a904940b43a7b9e87358684b5d78"
+    },
+    {
+      "file": "000383.webp",
+      "sha256": "32a02eba6dea2970f80e9c221bf4bf5a784299daa19795820bf4c164f2be3567"
+    },
+    {
+      "file": "000384.webp",
+      "sha256": "4fd3024b9ba2607b13841e59e2b77b559e51e9b334eaa9e794dd4974a2e70c43"
+    },
+    {
+      "file": "000385.webp",
+      "sha256": "d87db48192d7c457a3c9d14a5932c1c0650bbe787b181075e6e136c6a258f1ef"
+    },
+    {
+      "file": "000386.webp",
+      "sha256": "8036eccadabef9d6b0a9857fa03bf0c0cf7dac4775adb9342a7698c313676813"
+    },
+    {
+      "file": "000387.webp",
+      "sha256": "ee883dd123b8bd197317abf00f5ca2696a44cee1bdb3ac05c5c8081658292f9d"
+    },
+    {
+      "file": "000388.webp",
+      "sha256": "66b18dd06d42c9058a46cdff3fb3c1e71c441f34ea7c430c3f321087a4e23411"
+    },
+    {
+      "file": "000389.webp",
+      "sha256": "15ef16c3b6a6b45cb78adb7a4364af373f1b068828e8b76da10574cc4d5d1dd8"
+    },
+    {
+      "file": "000390.webp",
+      "sha256": "b7d853e57e62bbf83bd20516bfa82d0e49c57ae971a4cca03d86f2c5efcd16c0"
+    },
+    {
+      "file": "000391.webp",
+      "sha256": "32f5383449ad7b0ea741aea5d96bb6b45e583d4429ab369656ca82b23145282b"
+    },
+    {
+      "file": "000392.webp",
+      "sha256": "b8aa5974ccacf0c1cd76353283150c6580a66fe49fd512a10892d8170fe685ee"
+    },
+    {
+      "file": "000393.webp",
+      "sha256": "ea3307303b31717216526c830a4c51c06e837ffb1f30cb7d8167173f01327fb8"
+    },
+    {
+      "file": "000394.webp",
+      "sha256": "0bb52aa3de5d9a3a18b211ca3281c34b020a626b407375b0cf250cfd8f01aabd"
+    },
+    {
+      "file": "000395.webp",
+      "sha256": "6245ab8e6e9b3b15ac9e9351d2e0ede1f223c4a95ce703d14ec8fb5d7dbeef77"
+    },
+    {
+      "file": "000396.webp",
+      "sha256": "b76a18adde573c8a023959268a157ae3572738158d9271dba1c72b77fb72eeab"
+    },
+    {
+      "file": "000397.webp",
+      "sha256": "2a1b1706db6ebd06ee08258b454aec172397d4c492fe8911f4633962c05f4d08"
+    },
+    {
+      "file": "000398.webp",
+      "sha256": "b1ba7d2a11fe31abfeab44ee20417d0e1a8d23b5a27757b13223ee316058db19"
+    },
+    {
+      "file": "000399.webp",
+      "sha256": "e651c9fcfebd38832e975d72966d280fe7f8fc23fac80bc206a958cd036c645a"
+    },
+    {
+      "file": "000400.webp",
+      "sha256": "fc8f11ee181fea43d81f182c19b1a7f4c951cbc834bd0a501fc3ee8c183bd466"
+    },
+    {
+      "file": "000401.webp",
+      "sha256": "aa7a4a6aebaa70068fba309fd6539ee154e1bf7a969255ead7604b1cbdb047db"
+    },
+    {
+      "file": "000402.webp",
+      "sha256": "2a1fbf1e09edaa9f671d3e9fa31f63c3152dee7ab5bfbe76ac690aa3855153a3"
+    },
+    {
+      "file": "000403.webp",
+      "sha256": "5f073aaf257decf0217a99605ac726d691e07bbb735d6bf580e75c1bd754cc64"
+    },
+    {
+      "file": "000404.webp",
+      "sha256": "6e5204c88415dc0b67122371a23ae485101b7274e9512e238008596597d85040"
+    },
+    {
+      "file": "000405.webp",
+      "sha256": "183dbf2dfa6b5433c11297d1eeb71f3b78050f3fd573b711405f6465238f98a3"
+    },
+    {
+      "file": "000406.webp",
+      "sha256": "dfe9793f9a0cd21bc6a420691c8e0a5da0a6a39230396eb56bc5f2bbb807475c"
+    },
+    {
+      "file": "000407.webp",
+      "sha256": "815341fb4435f7ddd7f082934de43102f49377ae82f88af9347244f4444e5e10"
+    },
+    {
+      "file": "000408.webp",
+      "sha256": "05140e52c44b4d8f1814fa5856291b93502353ea84777871cbca91a492861120"
+    },
+    {
+      "file": "000409.webp",
+      "sha256": "badfda42c3995c7e27a2dcdb5d5945afdac2b3a712f0176f41769d1a5d5234ba"
+    },
+    {
+      "file": "000410.webp",
+      "sha256": "921b5eae71643fb6f785078b32e4c4e0fc1eb5e42835e25acd0c62413b13b74e"
+    },
+    {
+      "file": "000411.webp",
+      "sha256": "c0b67211ab481a2a78bc2e4d1a751826acbd15f6893213200841de87739c403b"
+    },
+    {
+      "file": "000412.webp",
+      "sha256": "1b65caf5da627e7d6707054008494618c01003ad4cc38a79d0afacaf307d268e"
+    },
+    {
+      "file": "000413.webp",
+      "sha256": "ab72e9c070cb4cf9fe63c3a9761764356762c7afbb77110f9613c92c8ff38c65"
+    },
+    {
+      "file": "000414.webp",
+      "sha256": "ab0a23275f27d2f8851d4b90ea0f254c25515c71d6d5afeb8fad726cad0889c2"
+    },
+    {
+      "file": "000415.webp",
+      "sha256": "38206d1e8674dc3c17fce14c670b5a1e898bd6151126823e9d3057849cbc05bd"
+    },
+    {
+      "file": "000416.webp",
+      "sha256": "89f6fdf1d5738d605a34eb6b0f5c631a239a879a75b0af061f7ca5c31bd83a26"
+    },
+    {
+      "file": "000417.webp",
+      "sha256": "e0203663aef7ff5e349c99f663d21174386e2bde7045c4640a1a14a507246595"
+    },
+    {
+      "file": "000418.webp",
+      "sha256": "46469e85b197f94801e564a78d4a8b1d9cb7cd3f775c4bb6df864f537b225c30"
+    },
+    {
+      "file": "000419.webp",
+      "sha256": "1424ac2a032b8938d74989def11656f8ab8b8e9e959b11865ecffc61888f0a47"
+    },
+    {
+      "file": "000420.webp",
+      "sha256": "d6af3cd755defdd0f51081439587a785d312fbf867e68bfc2a08c114e24f873a"
+    },
+    {
+      "file": "000421.webp",
+      "sha256": "22cffe0a6555148af4d8ac2b530f4425d576e5381c78c1544953c6832f2ba6c6"
+    },
+    {
+      "file": "000422.webp",
+      "sha256": "5791bdada5066c6878b2d44e2f4ae278823ed9e6bda3426fcdb76b1273094b74"
+    },
+    {
+      "file": "000423.webp",
+      "sha256": "241e3d2d25fcb6d034be4545a7fabd4bfce6f5e962bbd15660fbe77845d29e54"
+    },
+    {
+      "file": "000424.webp",
+      "sha256": "c7ca19fd6a54ff376bf3e64ca4f69f7b250f9d4538e9f50f847be7e92485818f"
+    },
+    {
+      "file": "000425.webp",
+      "sha256": "b7ed0d0b4286919361d1456d00dbcd78449389def87264e954ab8391b0ff2e67"
+    },
+    {
+      "file": "000426.webp",
+      "sha256": "c1a03aa1684db76cfb2e311c59909520b5a0145c658ef174092f7b3583f58c4a"
+    },
+    {
+      "file": "000427.webp",
+      "sha256": "7dcb0f7c77260702226e376e39b5e5656b011ddecf502a8aa65524f30cbe365f"
+    },
+    {
+      "file": "000428.webp",
+      "sha256": "2e81d99499989ce33c796895ed1c824b2a80e930ab2377e0f4dc2472e39bc94b"
+    },
+    {
+      "file": "000429.webp",
+      "sha256": "9e97cd8b45cbdccc433591a44520f931b440f8e263ebb65c9b1a7f6f920c8d6d"
+    },
+    {
+      "file": "000430.webp",
+      "sha256": "2961eb6a602334ab0202d8dc9362c2f8d9639cbdd5b02b5464f3b1552d88c5fe"
+    },
+    {
+      "file": "000431.webp",
+      "sha256": "da8ce9b1729da5e0dc3658ee3743d404b4a8b5d7daf5b000f11dd6705007e366"
+    },
+    {
+      "file": "000432.webp",
+      "sha256": "7ec2d5e943923228c2da4c4d0f52de33c1291cd18cc96d4d87dd316c72ed8154"
+    },
+    {
+      "file": "000433.webp",
+      "sha256": "0a2aa8d609dbaa33e80364a3ce14ebfa1450afa91193b0e0f4674d4f3a7ef3a2"
+    },
+    {
+      "file": "000434.webp",
+      "sha256": "713973dabcd165e86e42d0a7f85a47a25810ef49686f4fcc5a020f6894a21345"
+    },
+    {
+      "file": "000435.webp",
+      "sha256": "5f7e9e0992b5994c3cec65846e32925ef15c3331b8401c606353254700c912e9"
+    },
+    {
+      "file": "000436.webp",
+      "sha256": "16e40068e3f5bf18b4977bd73121f0ed6a4f2daa947830c551f8c20d186fb5b1"
+    },
+    {
+      "file": "000437.webp",
+      "sha256": "0aa58ee0f476880ba59a2b1cbabc21d4fc8464a04a08f998efbb54db65a69b0d"
+    },
+    {
+      "file": "000438.webp",
+      "sha256": "abe4dec551bbb0b517d4eeeac4394d7e7ebe435e64e272551cc8e9ee201c7d71"
+    },
+    {
+      "file": "000439.webp",
+      "sha256": "b395e7ef79874011ed41ce5e9f3ce5db996919900d7a69eec543a57e7c50737b"
+    },
+    {
+      "file": "000440.webp",
+      "sha256": "00a2f4dfa5a2ff3312e449355334cb35cc6351cd44e5995ed98ed98686204f2b"
+    },
+    {
+      "file": "000441.webp",
+      "sha256": "54fc326eec3bf046284d398034c5604fab92bd6ea0051572c7a4a0c564b4320e"
+    },
+    {
+      "file": "000442.webp",
+      "sha256": "5ec8c64ba53dfbe8e23a7924d86aaea086916946fb2bb65c0d4436f177918e69"
+    },
+    {
+      "file": "000443.webp",
+      "sha256": "05a3ca42e7da45cc9cfeb60865d1e6e7f7a11a8d22424911fa058207ee184044"
+    },
+    {
+      "file": "000444.webp",
+      "sha256": "1beffc265d0faa2b576ff479b90738a9b8d54265781ace7e3d01d3dd6fc31b5c"
+    },
+    {
+      "file": "000445.webp",
+      "sha256": "08b110577ee0d8ed0b2b95247ab4fa7943a5a22e979a101dd32750e6eb47a761"
+    },
+    {
+      "file": "000446.webp",
+      "sha256": "0b28cfc34f6e21712add53cc670668b69b142de572b7ded99dada814d93ab744"
+    },
+    {
+      "file": "000447.webp",
+      "sha256": "11eed8ddab7743ac2ff526381aeee18666c72f2bc821c8c7620d38fa1feb45f0"
+    },
+    {
+      "file": "000448.webp",
+      "sha256": "9bd407243dff9f0e364e53d9a536a9d735de3b309f1b4656c62332f0ee038c17"
+    },
+    {
+      "file": "000449.webp",
+      "sha256": "1936f8783b33d72ceb6d58dae3f25e707ec6918e10686c6dc4cc642b963c04ad"
+    }
+  ],
+  "galleryGroup": "class-resources",
+  "bookCaptureVersion": 16,
+  "navigation": {
+    "contents": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+    ],
+    "entries": [
+      {
+        "title": "MATHS",
+        "start": 4,
+        "contentsPage": 1,
+        "rect": [
+          0.025,
+          0.11969312169312168,
+          0.95,
+          0.08706878306878307
+        ],
+        "target": 12
+      },
+      {
+        "title": "BOOK",
+        "start": 1,
+        "contentsPage": 1,
+        "rect": [
+          0.025,
+          0.030275132275132274,
+          0.95,
+          0.01934391534391534
+        ],
+        "target": 9
+      },
+      {
+        "title": "PAPER",
+        "start": 1,
+        "contentsPage": 1,
+        "rect": [
+          0.025,
+          0.2472063492063492,
+          0.95,
+          0.016169312169312163
+        ],
+        "target": 9
+      },
+      {
+        "title": "Hibernian Industrial Estate, Greenhills Road, Tallaght, Dublin",
+        "start": 24,
+        "contentsPage": 2,
+        "rect": [
+          0.025,
+          0.13715343915343914,
+          0.95,
+          0.015640211640211645
+        ],
+        "target": 32
+      },
+      {
+        "title": "O Michael Keating, Jim McElroy, Derek Mulvany, James O'Loughlin and Colin Townsend 201",
+        "start": 6,
+        "contentsPage": 2,
+        "rect": [
+          0.025,
+          0.18688888888888888,
+          0.95,
+          0.015640211640211645
+        ],
+        "target": 14
+      },
+      {
+        "title": "by the Irish Copyright Licensing Agency, 25 Denzille Lane, Dublin",
+        "start": 2,
+        "contentsPage": 2,
+        "rect": [
+          0.025,
+          0.3895343915343915,
+          0.95,
+          0.015640211640211673
+        ],
+        "target": 10
+      },
+      {
+        "title": "Introduction",
+        "start": 41,
+        "contentsPage": 3,
+        "rect": [
+          0.025,
+          0.18847619047619046,
+          0.95,
+          0.012994708994709
+        ],
+        "target": 49
+      },
+      {
+        "title": "Algebra I —",
+        "start": 1,
+        "contentsPage": 3,
+        "rect": [
+          0.025,
+          0.22128042328042327,
+          0.95,
+          0.015640211640211645
+        ],
+        "target": 9
+      },
+      {
+        "title": "Expressions",
+        "start": 2,
+        "contentsPage": 3,
+        "rect": [
+          0.025,
+          0.24244444444444443,
+          0.95,
+          0.015640211640211645
+        ],
+        "target": 10
+      },
+      {
+        "title": "Notation in Algebra",
+        "start": 47,
+        "contentsPage": 3,
+        "rect": [
+          0.025,
+          0.26096296296296295,
+          0.95,
+          0.015640211640211673
+        ],
+        "target": 55
+      },
+      {
+        "title": "Substitution —",
+        "start": 2,
+        "contentsPage": 3,
+        "rect": [
+          0.025,
+          0.2778941798941799,
+          0.95,
+          0.012994708994708944
+        ],
+        "target": 10
+      },
+      {
+        "title": "Addition/Subtraction",
+        "start": 51,
+        "contentsPage": 3,
+        "rect": [
+          0.025,
+          0.2964126984126984,
+          0.95,
+          0.013523809523809546
+        ],
+        "target": 59
+      },
+      {
+        "title": "Important Products",
+        "start": 4,
+        "contentsPage": 3,
+        "rect": [
+          0.025,
+          0.33186243386243386,
+          0.95,
+          0.015640211640211617
+        ],
+        "target": 12
+      },
+      {
+        "title": "Multiplication and Division —",
+        "start": 14,
+        "contentsPage": 3,
+        "rect": [
+          0.025,
+          0.4583174603174603,
+          0.95,
+          0.015640211640211673
+        ],
+        "target": 22
+      },
+      {
+        "title": "Complex Fractions",
+        "start": 15,
+        "contentsPage": 3,
+        "rect": [
+          0.025,
+          0.4763068783068783,
+          0.95,
+          0.015640211640211673
+        ],
+        "target": 23
+      },
+      {
+        "title": "Binomial Expansions",
+        "start": 16,
+        "contentsPage": 3,
+        "rect": [
+          0.025,
+          0.49482539682539683,
+          0.95,
+          0.015640211640211673
+        ],
+        "target": 24
+      },
+      {
+        "title": "Terms —",
+        "start": 18,
+        "contentsPage": 3,
+        "rect": [
+          0.025,
+          0.5128148148148148,
+          0.95,
+          0.012465608465608399
+        ],
+        "target": 26
+      },
+      {
+        "title": "Long Division in Algebra",
+        "start": 20,
+        "contentsPage": 3,
+        "rect": [
+          0.025,
+          0.5302751322751322,
+          0.95,
+          0.015640211640211673
+        ],
+        "target": 28
+      },
+      {
+        "title": "Algebra 11 —",
+        "start": 25,
+        "contentsPage": 3,
+        "rect": [
+          0.025,
+          0.5593756613756614,
+          0.95,
+          0.015640211640211562
+        ],
+        "target": 33
+      },
+      {
+        "title": "Solving Linear Equations",
+        "start": 26,
+        "contentsPage": 3,
+        "rect": [
+          0.025,
+          0.5815978835978836,
+          0.95,
+          0.015640211640211673
+        ],
+        "target": 34
+      },
+      {
+        "title": "Using Trial and Error",
+        "start": 26,
+        "contentsPage": 3,
+        "rect": [
+          0.025,
+          0.5990582010582011,
+          0.95,
+          0.015640211640211673
+        ],
+        "target": 34
+      },
+      {
+        "title": "Using Algebra",
+        "start": 27,
+        "contentsPage": 3,
+        "rect": [
+          0.025,
+          0.6355661375661376,
+          0.95,
+          0.015640211640211673
+        ],
+        "target": 35
+      },
+      {
+        "title": "Equations in Two Variables",
+        "start": 29,
+        "contentsPage": 3,
+        "rect": [
+          0.025,
+          0.6710158730158731,
+          0.95,
+          0.015640211640211562
+        ],
+        "target": 37
+      },
+      {
+        "title": "Using Trial and Error",
+        "start": 29,
+        "contentsPage": 3,
+        "rect": [
+          0.025,
+          0.6895343915343916,
+          0.95,
+          0.015640211640211673
+        ],
+        "target": 37
+      },
+      {
+        "title": "Using Elimination",
+        "start": 30,
+        "contentsPage": 3,
+        "rect": [
+          0.025,
+          0.724984126984127,
+          0.95,
+          0.015640211640211673
+        ],
+        "target": 38
+      },
+      {
+        "title": "Alternative Methods",
+        "start": 30,
+        "contentsPage": 3,
+        "rect": [
+          0.025,
+          0.7435026455026456,
+          0.95,
+          0.012994708994708889
+        ],
+        "target": 38
+      },
+      {
+        "title": "Solving Simultaneous Equations in",
+        "start": 93,
+        "contentsPage": 3,
+        "rect": [
+          0.025,
+          0.762021164021164,
+          0.95,
+          0.015640211640211562
+        ],
+        "target": 101
+      },
+      {
+        "title": "Three Variables",
+        "start": 31,
+        "contentsPage": 3,
+        "rect": [
+          0.025,
+          0.778952380952381,
+          0.95,
+          0.012994708994709
+        ],
+        "target": 39
+      },
+      {
+        "title": "Solving Quadratic Equations —",
+        "start": 33,
+        "contentsPage": 3,
+        "rect": [
+          0.025,
+          0.7974708994708994,
+          0.95,
+          0.015640211640211673
+        ],
+        "target": 41
+      },
+      {
+        "title": "Using Algebra",
+        "start": 34,
+        "contentsPage": 3,
+        "rect": [
+          0.025,
+          0.832920634920635,
+          0.95,
+          0.015640211640211562
+        ],
+        "target": 42
+      },
+      {
+        "title": "Solving by Using the Quadratic Formula",
+        "start": 35,
+        "contentsPage": 3,
+        "rect": [
+          0.025,
+          0.8514391534391534,
+          0.95,
+          0.015640211640211673
+        ],
+        "target": 43
+      },
+      {
+        "title": "Roots of Quadratic Equations",
+        "start": 36,
+        "contentsPage": 3,
+        "rect": [
+          0.025,
+          0.8699576719576719,
+          0.95,
+          0.015640211640211673
+        ],
+        "target": 44
+      },
+      {
+        "title": "One Linear and One Non-Linear",
+        "start": 38,
+        "contentsPage": 3,
+        "rect": [
+          0.025,
+          0.9054074074074074,
+          0.95,
+          0.012994708994709
+        ],
+        "target": 46
+      },
+      {
+        "title": "vii",
+        "start": 41,
+        "contentsPage": 3,
+        "rect": [
+          0.025,
+          0.18847619047619046,
+          0.95,
+          0.012994708994709
+        ],
+        "target": 49
+      },
+      {
+        "title": "The Factor Theorem",
+        "start": 41,
+        "contentsPage": 3,
+        "rect": [
+          0.025,
+          0.18847619047619046,
+          0.95,
+          0.012994708994709
+        ],
+        "target": 49
+      },
+      {
+        "title": "Polynomial „",
+        "start": 42,
+        "contentsPage": 3,
+        "rect": [
+          0.025,
+          0.22392592592592592,
+          0.95,
+          0.015640211640211645
+        ],
+        "target": 50
+      },
+      {
+        "title": "Polynomials with the Same Roots",
+        "start": 44,
+        "contentsPage": 3,
+        "rect": [
+          0.025,
+          0.24244444444444443,
+          0.95,
+          0.015640211640211645
+        ],
+        "target": 52
+      },
+      {
+        "title": "Manipulation of Formulae",
+        "start": 47,
+        "contentsPage": 3,
+        "rect": [
+          0.025,
+          0.26096296296296295,
+          0.95,
+          0.015640211640211673
+        ],
+        "target": 55
+      },
+      {
+        "title": "Problem Solving Using Algebra",
+        "start": 51,
+        "contentsPage": 3,
+        "rect": [
+          0.025,
+          0.2964126984126984,
+          0.95,
+          0.015640211640211673
+        ],
+        "target": 59
+      },
+      {
+        "title": "Algebra Ill —",
+        "start": 63,
+        "contentsPage": 3,
+        "rect": [
+          0.025,
+          0.32551322751322753,
+          0.95,
+          0.015640211640211617
+        ],
+        "target": 71
+      },
+      {
+        "title": "Inequality by a Negative Number",
+        "start": 66,
+        "contentsPage": 3,
+        "rect": [
+          0.025,
+          0.4556719576719577,
+          0.95,
+          0.015640211640211617
+        ],
+        "target": 74
+      },
+      {
+        "title": "Quadratic and Rational Inequalities",
+        "start": 69,
+        "contentsPage": 3,
+        "rect": [
+          0.025,
+          0.4726031746031746,
+          0.95,
+          0.015640211640211673
+        ],
+        "target": 77
+      },
+      {
+        "title": "Rational Inequalities",
+        "start": 71,
+        "contentsPage": 3,
+        "rect": [
+          0.025,
+          0.4911216931216931,
+          0.95,
+          0.015640211640211617
+        ],
+        "target": 79
+      },
+      {
+        "title": "Absolute Value (Modulus)",
+        "start": 18,
+        "contentsPage": 3,
+        "rect": [
+          0.025,
+          0.5091111111111111,
+          0.95,
+          0.016169312169312163
+        ],
+        "target": 26
+      },
+      {
+        "title": "Graphing a Function of",
+        "start": 20,
+        "contentsPage": 3,
+        "rect": [
+          0.025,
+          0.5281587301587302,
+          0.95,
+          0.015640211640211673
+        ],
+        "target": 28
+      },
+      {
+        "title": "the Form lx- al",
+        "start": 74,
+        "contentsPage": 3,
+        "rect": [
+          0.025,
+          0.5450899470899471,
+          0.95,
+          0.014582010582010582
+        ],
+        "target": 82
+      },
+      {
+        "title": "Modulus Inequalities",
+        "start": 77,
+        "contentsPage": 3,
+        "rect": [
+          0.025,
+          0.5630793650793651,
+          0.95,
+          0.015640211640211673
+        ],
+        "target": 85
+      },
+      {
+        "title": "Length, Area and Volume —",
+        "start": 86,
+        "contentsPage": 3,
+        "rect": [
+          0.025,
+          0.6292169312169312,
+          0.95,
+          0.015640211640211673
+        ],
+        "target": 94
+      },
+      {
+        "title": "Area and Perimeter",
+        "start": 29,
+        "contentsPage": 3,
+        "rect": [
+          0.025,
+          0.6683703703703704,
+          0.95,
+          0.012994708994709
+        ],
+        "target": 37
+      },
+      {
+        "title": "Area and Circumference of a Circle",
+        "start": 88,
+        "contentsPage": 3,
+        "rect": [
+          0.025,
+          0.7223386243386244,
+          0.95,
+          0.012994708994708889
+        ],
+        "target": 96
+      },
+      {
+        "title": "Sector of a Circle",
+        "start": 30,
+        "contentsPage": 3,
+        "rect": [
+          0.025,
+          0.7397989417989418,
+          0.95,
+          0.012994708994709
+        ],
+        "target": 38
+      },
+      {
+        "title": "Rectangular Solids and Prisms",
+        "start": 93,
+        "contentsPage": 3,
+        "rect": [
+          0.025,
+          0.7577883597883598,
+          0.95,
+          0.015640211640211673
+        ],
+        "target": 101
+      },
+      {
+        "title": "Cylinders, Cones, Spheres and",
+        "start": 34,
+        "contentsPage": 3,
+        "rect": [
+          0.025,
+          0.8302751322751323,
+          0.95,
+          0.015640211640211673
+        ],
+        "target": 42
+      },
+      {
+        "title": "Hemispheres —",
+        "start": 97,
+        "contentsPage": 3,
+        "rect": [
+          0.025,
+          0.8487936507936508,
+          0.95,
+          0.015640211640211673
+        ],
+        "target": 105
+      },
+      {
+        "title": "Volume of a Cylinder",
+        "start": 97,
+        "contentsPage": 3,
+        "rect": [
+          0.025,
+          0.8657248677248677,
+          0.95,
+          0.015640211640211673
+        ],
+        "target": 105
+      },
+      {
+        "title": "Surface Area of a Cylinder",
+        "start": 97,
+        "contentsPage": 3,
+        "rect": [
+          0.025,
+          0.8842433862433863,
+          0.95,
+          0.015640211640211562
+        ],
+        "target": 105
+      },
+      {
+        "title": "ACTIVE MATHS 4 BOOK",
+        "start": 1,
+        "contentsPage": 3,
+        "rect": [
+          0.025,
+          0.9662539682539683,
+          0.95,
+          0.010878306878306928
+        ],
+        "target": 9
+      },
+      {
+        "title": "Arithmetic Series",
+        "start": 205,
+        "contentsPage": 4,
+        "rect": [
+          0.025,
+          0.8223386243386244,
+          0.95,
+          0.012994708994709
+        ],
+        "target": 213
+      },
+      {
+        "title": "Surface Area of a Hemisphere",
+        "start": 140,
+        "contentsPage": 4,
+        "rect": [
+          0.025,
+          0.1292169312169312,
+          0.95,
+          0.015640211640211645
+        ],
+        "target": 148
+      },
+      {
+        "title": "Trapezoidal Rule",
+        "start": 143,
+        "contentsPage": 4,
+        "rect": [
+          0.025,
+          0.14773544973544972,
+          0.95,
+          0.015640211640211645
+        ],
+        "target": 151
+      },
+      {
+        "title": "Real Numbers",
+        "start": 109,
+        "contentsPage": 4,
+        "rect": [
+          0.025,
+          0.17683597883597885,
+          0.95,
+          0.012994708994708972
+        ],
+        "target": 117
+      },
+      {
+        "title": "Introduction",
+        "start": 152,
+        "contentsPage": 4,
+        "rect": [
+          0.025,
+          0.19747089947089946,
+          0.95,
+          0.012994708994709
+        ],
+        "target": 160
+      },
+      {
+        "title": "Factors, Multiples and Prime Factors",
+        "start": 110,
+        "contentsPage": 4,
+        "rect": [
+          0.025,
+          0.21598941798941798,
+          0.95,
+          0.015640211640211645
+        ],
+        "target": 118
+      },
+      {
+        "title": "Factors",
+        "start": 154,
+        "contentsPage": 4,
+        "rect": [
+          0.025,
+          0.25196825396825395,
+          0.95,
+          0.012465608465608454
+        ],
+        "target": 162
+      },
+      {
+        "title": "Prime Numbers",
+        "start": 155,
+        "contentsPage": 4,
+        "rect": [
+          0.025,
+          0.2884761904761905,
+          0.95,
+          0.012994708994708944
+        ],
+        "target": 163
+      },
+      {
+        "title": "Highest Common Factor",
+        "start": 111,
+        "contentsPage": 4,
+        "rect": [
+          0.025,
+          0.34244444444444444,
+          0.95,
+          0.015640211640211617
+        ],
+        "target": 119
+      },
+      {
+        "title": "Lowest Common Multiple",
+        "start": 111,
+        "contentsPage": 4,
+        "rect": [
+          0.025,
+          0.35937566137566135,
+          0.95,
+          0.015640211640211673
+        ],
+        "target": 119
+      },
+      {
+        "title": "Irrational Numbers",
+        "start": 116,
+        "contentsPage": 4,
+        "rect": [
+          0.025,
+          0.43186243386243384,
+          0.95,
+          0.012994708994709
+        ],
+        "target": 124
+      },
+      {
+        "title": "Proof by Contradiction —",
+        "start": 117,
+        "contentsPage": 4,
+        "rect": [
+          0.025,
+          0.4503809523809524,
+          0.95,
+          0.015640211640211617
+        ],
+        "target": 125
+      },
+      {
+        "title": "Proof that Vlis Irrational",
+        "start": 176,
+        "contentsPage": 4,
+        "rect": [
+          0.025,
+          0.4651957671957672,
+          0.95,
+          0.016169312169312163
+        ],
+        "target": 184
+      },
+      {
+        "title": "Rounding and Significant Figures",
+        "start": 119,
+        "contentsPage": 4,
+        "rect": [
+          0.025,
+          0.5397989417989418,
+          0.95,
+          0.015640211640211562
+        ],
+        "target": 127
+      },
+      {
+        "title": "Rounding to Decimal Places —",
+        "start": 119,
+        "contentsPage": 4,
+        "rect": [
+          0.025,
+          0.5583174603174603,
+          0.95,
+          0.015640211640211673
+        ],
+        "target": 127
+      },
+      {
+        "title": "Significant Figures —",
+        "start": 120,
+        "contentsPage": 4,
+        "rect": [
+          0.025,
+          0.5763068783068783,
+          0.95,
+          0.015640211640211673
+        ],
+        "target": 128
+      },
+      {
+        "title": "Orders of Magnitude and",
+        "start": 182,
+        "contentsPage": 4,
+        "rect": [
+          0.025,
+          0.5937671957671957,
+          0.95,
+          0.015640211640211673
+        ],
+        "target": 190
+      },
+      {
+        "title": "Scientific Notation —",
+        "start": 121,
+        "contentsPage": 4,
+        "rect": [
+          0.025,
+          0.6122857142857143,
+          0.95,
+          0.012994708994709
+        ],
+        "target": 129
+      },
+      {
+        "title": "Functions",
+        "start": 124,
+        "contentsPage": 4,
+        "rect": [
+          0.025,
+          0.6408571428571429,
+          0.95,
+          0.012994708994709
+        ],
+        "target": 132
+      },
+      {
+        "title": "Functions in Everyday Life",
+        "start": 125,
+        "contentsPage": 4,
+        "rect": [
+          0.025,
+          0.699058201058201,
+          0.95,
+          0.015640211640211673
+        ],
+        "target": 133
+      },
+      {
+        "title": "Examples of Functions",
+        "start": 126,
+        "contentsPage": 4,
+        "rect": [
+          0.025,
+          0.7355661375661375,
+          0.95,
+          0.015640211640211673
+        ],
+        "target": 134
+      },
+      {
+        "title": "Points to Note: Inputs and Outputs",
+        "start": 127,
+        "contentsPage": 4,
+        "rect": [
+          0.025,
+          0.7524973544973544,
+          0.95,
+          0.015640211640211673
+        ],
+        "target": 135
+      },
+      {
+        "title": "Functions as Mappings from",
+        "start": 198,
+        "contentsPage": 4,
+        "rect": [
+          0.025,
+          0.771015873015873,
+          0.95,
+          0.015640211640211562
+        ],
+        "target": 206
+      },
+      {
+        "title": "One Set to Another",
+        "start": 127,
+        "contentsPage": 4,
+        "rect": [
+          0.025,
+          0.7895343915343915,
+          0.95,
+          0.012994708994709
+        ],
+        "target": 135
+      },
+      {
+        "title": "Notation — — —",
+        "start": 127,
+        "contentsPage": 4,
+        "rect": [
+          0.025,
+          0.806994708994709,
+          0.95,
+          0.012994708994709
+        ],
+        "target": 135
+      },
+      {
+        "title": "Intervals",
+        "start": 127,
+        "contentsPage": 4,
+        "rect": [
+          0.025,
+          0.8249841269841269,
+          0.95,
+          0.012994708994709
+        ],
+        "target": 135
+      },
+      {
+        "title": "Composite Functions",
+        "start": 129,
+        "contentsPage": 4,
+        "rect": [
+          0.025,
+          0.8435026455026455,
+          0.95,
+          0.015640211640211562
+        ],
+        "target": 137
+      },
+      {
+        "title": "Linear and Quadratic Functions",
+        "start": 133,
+        "contentsPage": 4,
+        "rect": [
+          0.025,
+          0.8604338624338624,
+          0.95,
+          0.014052910052910091
+        ],
+        "target": 141
+      },
+      {
+        "title": "(Vertex Form)",
+        "start": 140,
+        "contentsPage": 4,
+        "rect": [
+          0.025,
+          0.12868783068783068,
+          0.95,
+          0.016169312169312163
+        ],
+        "target": 148
+      },
+      {
+        "title": "Cubic Functions",
+        "start": 143,
+        "contentsPage": 4,
+        "rect": [
+          0.025,
+          0.14773544973544972,
+          0.95,
+          0.012994708994709
+        ],
+        "target": 151
+      },
+      {
+        "title": "Graphs of Exponential Functions —",
+        "start": 147,
+        "contentsPage": 4,
+        "rect": [
+          0.025,
+          0.18318518518518517,
+          0.95,
+          0.015640211640211645
+        ],
+        "target": 155
+      },
+      {
+        "title": "Graphing Logarithmic Functions",
+        "start": 152,
+        "contentsPage": 4,
+        "rect": [
+          0.025,
+          0.2017037037037037,
+          0.95,
+          0.015640211640211645
+        ],
+        "target": 160
+      },
+      {
+        "title": "The Vertical Line Test",
+        "start": 154,
+        "contentsPage": 4,
+        "rect": [
+          0.025,
+          0.25567195767195766,
+          0.95,
+          0.012994708994709
+        ],
+        "target": 162
+      },
+      {
+        "title": "('One-to-One' or '1 —1 ' Functions)",
+        "start": 155,
+        "contentsPage": 4,
+        "rect": [
+          0.025,
+          0.29059259259259257,
+          0.95,
+          0.01616931216931222
+        ],
+        "target": 163
+      },
+      {
+        "title": "Horizontal Line Test for Injectivity . 1",
+        "start": 55,
+        "contentsPage": 4,
+        "rect": [
+          0.025,
+          0.30964021164021166,
+          0.95,
+          0.015640211640211617
+        ],
+        "target": 63
+      },
+      {
+        "title": "('Onto' Functions)",
+        "start": 156,
+        "contentsPage": 4,
+        "rect": [
+          0.025,
+          0.34456084656084657,
+          0.95,
+          0.016169312169312163
+        ],
+        "target": 164
+      },
+      {
+        "title": "Bijective Functions",
+        "start": 111,
+        "contentsPage": 4,
+        "rect": [
+          0.025,
+          0.3636084656084656,
+          0.95,
+          0.015640211640211617
+        ],
+        "target": 119
+      },
+      {
+        "title": "Indices and Logarithms —",
+        "start": 175,
+        "contentsPage": 4,
+        "rect": [
+          0.025,
+          0.4461481481481481,
+          0.95,
+          0.015640211640211673
+        ],
+        "target": 183
+      },
+      {
+        "title": "Indices (Exponents)",
+        "start": 176,
+        "contentsPage": 4,
+        "rect": [
+          0.025,
+          0.46784126984126984,
+          0.95,
+          0.016169312169312163
+        ],
+        "target": 184
+      },
+      {
+        "title": "Equations with x as an Index",
+        "start": 179,
+        "contentsPage": 4,
+        "rect": [
+          0.025,
+          0.5397989417989418,
+          0.95,
+          0.015640211640211562
+        ],
+        "target": 187
+      },
+      {
+        "title": "Reducing Surds",
+        "start": 181,
+        "contentsPage": 4,
+        "rect": [
+          0.025,
+          0.5763068783068783,
+          0.95,
+          0.015640211640211673
+        ],
+        "target": 189
+      },
+      {
+        "title": "Rationalising the Denominator",
+        "start": 182,
+        "contentsPage": 4,
+        "rect": [
+          0.025,
+          0.5937671957671957,
+          0.95,
+          0.015640211640211673
+        ],
+        "target": 190
+      },
+      {
+        "title": "Logarithms",
+        "start": 183,
+        "contentsPage": 4,
+        "rect": [
+          0.025,
+          0.6122857142857143,
+          0.95,
+          0.015640211640211562
+        ],
+        "target": 191
+      },
+      {
+        "title": "Graphing a Logarithmic Function",
+        "start": 184,
+        "contentsPage": 4,
+        "rect": [
+          0.025,
+          0.6302751322751323,
+          0.95,
+          0.015640211640211562
+        ],
+        "target": 192
+      },
+      {
+        "title": "The Laws of Logarithms",
+        "start": 185,
+        "contentsPage": 4,
+        "rect": [
+          0.025,
+          0.6487936507936508,
+          0.95,
+          0.015640211640211673
+        ],
+        "target": 193
+      },
+      {
+        "title": "Patterns",
+        "start": 127,
+        "contentsPage": 4,
+        "rect": [
+          0.025,
+          0.7509100529100529,
+          0.95,
+          0.01246560846560851
+        ],
+        "target": 135
+      },
+      {
+        "title": "Arithmetic Sequences",
+        "start": 198,
+        "contentsPage": 4,
+        "rect": [
+          0.025,
+          0.7683703703703704,
+          0.95,
+          0.015640211640211673
+        ],
+        "target": 206
+      },
+      {
+        "title": "The General Term of an Arithmetic",
+        "start": 127,
+        "contentsPage": 4,
+        "rect": [
+          0.025,
+          0.7868888888888889,
+          0.95,
+          0.012994708994709
+        ],
+        "target": 135
+      },
+      {
+        "title": "Sequence „",
+        "start": 127,
+        "contentsPage": 4,
+        "rect": [
+          0.025,
+          0.8048783068783069,
+          0.95,
+          0.015111111111111183
+        ],
+        "target": 135
+      },
+      {
+        "title": "Gauss's Method",
+        "start": 129,
+        "contentsPage": 4,
+        "rect": [
+          0.025,
+          0.8408571428571429,
+          0.95,
+          0.012994708994709
+        ],
+        "target": 137
+      },
+      {
+        "title": "Some Non-Linear Sequences —",
+        "start": 133,
+        "contentsPage": 4,
+        "rect": [
+          0.025,
+          0.8593756613756613,
+          0.95,
+          0.015640211640211673
+        ],
+        "target": 141
+      },
+      {
+        "title": "ACTIVE MATHS 4 BOOK",
+        "start": 1,
+        "contentsPage": 4,
+        "rect": [
+          0.025,
+          0.9662539682539683,
+          0.95,
+          0.010878306878306928
+        ],
+        "target": 9
+      },
+      {
+        "title": "Cubic Sequences —",
+        "start": 212,
+        "contentsPage": 5,
+        "rect": [
+          0.025,
+          0.05673015873015873,
+          0.95,
+          0.015640211640211645
+        ],
+        "target": 220
+      },
+      {
+        "title": "Geometric Sequences and Series",
+        "start": 262,
+        "contentsPage": 5,
+        "rect": [
+          0.025,
+          0.07524867724867725,
+          0.95,
+          0.015640211640211645
+        ],
+        "target": 270
+      },
+      {
+        "title": "Arithmetic",
+        "start": 11,
+        "contentsPage": 5,
+        "rect": [
+          0.025,
+          0.2308042328042328,
+          0.95,
+          0.012994708994709
+        ],
+        "target": 19
+      },
+      {
+        "title": "and Tolerance",
+        "start": 229,
+        "contentsPage": 5,
+        "rect": [
+          0.025,
+          0.26995767195767195,
+          0.95,
+          0.012994708994709
+        ],
+        "target": 237
+      },
+      {
+        "title": "Calculating Percentage Error",
+        "start": 283,
+        "contentsPage": 5,
+        "rect": [
+          0.025,
+          0.34244444444444444,
+          0.95,
+          0.015640211640211617
+        ],
+        "target": 291
+      },
+      {
+        "title": "Accumulated Error",
+        "start": 230,
+        "contentsPage": 5,
+        "rect": [
+          0.025,
+          0.3778941798941799,
+          0.95,
+          0.012994708994709
+        ],
+        "target": 238
+      },
+      {
+        "title": "and Wastage",
+        "start": 285,
+        "contentsPage": 5,
+        "rect": [
+          0.025,
+          0.41334391534391535,
+          0.95,
+          0.015640211640211617
+        ],
+        "target": 293
+      },
+      {
+        "title": "Income Tax",
+        "start": 237,
+        "contentsPage": 5,
+        "rect": [
+          0.025,
+          0.4509100529100529,
+          0.95,
+          0.012465608465608454
+        ],
+        "target": 245
+      },
+      {
+        "title": "Income and Deductions",
+        "start": 237,
+        "contentsPage": 5,
+        "rect": [
+          0.025,
+          0.4683703703703704,
+          0.95,
+          0.012994708994709
+        ],
+        "target": 245
+      },
+      {
+        "title": "Calculating Income Tax and",
+        "start": 290,
+        "contentsPage": 5,
+        "rect": [
+          0.025,
+          0.5583174603174603,
+          0.95,
+          0.015640211640211673
+        ],
+        "target": 298
+      },
+      {
+        "title": "Regular Payments at Intervals",
+        "start": 212,
+        "contentsPage": 5,
+        "rect": [
+          0.025,
+          0.05673015873015873,
+          0.95,
+          0.015640211640211645
+        ],
+        "target": 220
+      },
+      {
+        "title": "Other than Annually",
+        "start": 262,
+        "contentsPage": 5,
+        "rect": [
+          0.025,
+          0.07524867724867725,
+          0.95,
+          0.015640211640211645
+        ],
+        "target": 270
+      },
+      {
+        "title": "Proof by Induction",
+        "start": 269,
+        "contentsPage": 5,
+        "rect": [
+          0.025,
+          0.10434920634920634,
+          0.95,
+          0.015640211640211645
+        ],
+        "target": 277
+      },
+      {
+        "title": "Inequalities",
+        "start": 11,
+        "contentsPage": 5,
+        "rect": [
+          0.025,
+          0.23344973544973543,
+          0.95,
+          0.015640211640211645
+        ],
+        "target": 19
+      },
+      {
+        "title": "Chapter 10 Financial Mathematics —",
+        "start": 244,
+        "contentsPage": 5,
+        "rect": [
+          0.025,
+          0.6408571428571429,
+          0.95,
+          0.015640211640211562
+        ],
+        "target": 252
+      },
+      {
+        "title": "The Argand Diagram",
+        "start": 283,
+        "contentsPage": 5,
+        "rect": [
+          0.025,
+          0.33874074074074073,
+          0.95,
+          0.015640211640211673
+        ],
+        "target": 291
+      },
+      {
+        "title": "The Modulus of a Complex Number",
+        "start": 283,
+        "contentsPage": 5,
+        "rect": [
+          0.025,
+          0.35673015873015873,
+          0.95,
+          0.015640211640211617
+        ],
+        "target": 291
+      },
+      {
+        "title": "by a Real Number",
+        "start": 285,
+        "contentsPage": 5,
+        "rect": [
+          0.025,
+          0.4106984126984127,
+          0.95,
+          0.015640211640211673
+        ],
+        "target": 293
+      },
+      {
+        "title": "Multiplying a Complex Number by",
+        "start": 237,
+        "contentsPage": 5,
+        "rect": [
+          0.025,
+          0.4646666666666667,
+          0.95,
+          0.015640211640211617
+        ],
+        "target": 245
+      },
+      {
+        "title": "Transformations 11",
+        "start": 290,
+        "contentsPage": 5,
+        "rect": [
+          0.025,
+          0.5556719576719577,
+          0.95,
+          0.012994708994709
+        ],
+        "target": 298
+      },
+      {
+        "title": "Conjugate of a Complex Number",
+        "start": 293,
+        "contentsPage": 5,
+        "rect": [
+          0.025,
+          0.5911216931216932,
+          0.95,
+          0.015640211640211562
+        ],
+        "target": 301
+      },
+      {
+        "title": "Complex Roots",
+        "start": 296,
+        "contentsPage": 5,
+        "rect": [
+          0.025,
+          0.645089947089947,
+          0.95,
+          0.015640211640211673
+        ],
+        "target": 304
+      },
+      {
+        "title": "Polar Form of a Complex Number",
+        "start": 302,
+        "contentsPage": 5,
+        "rect": [
+          0.025,
+          0.699058201058201,
+          0.95,
+          0.015640211640211673
+        ],
+        "target": 310
+      },
+      {
+        "title": "Investments",
+        "start": 249,
+        "contentsPage": 5,
+        "rect": [
+          0.025,
+          0.6995873015873015,
+          0.95,
+          0.01246560846560851
+        ],
+        "target": 257
+      },
+      {
+        "title": "Compounding Made Easy",
+        "start": 251,
+        "contentsPage": 5,
+        "rect": [
+          0.025,
+          0.7524973544973544,
+          0.95,
+          0.015640211640211673
+        ],
+        "target": 259
+      },
+      {
+        "title": "Method)",
+        "start": 255,
+        "contentsPage": 5,
+        "rect": [
+          0.025,
+          0.789005291005291,
+          0.95,
+          0.016169312169312163
+        ],
+        "target": 263
+      },
+      {
+        "title": "Causes of Depreciation",
+        "start": 255,
+        "contentsPage": 5,
+        "rect": [
+          0.025,
+          0.806994708994709,
+          0.95,
+          0.015640211640211562
+        ],
+        "target": 263
+      },
+      {
+        "title": "Amortisation: Mortgages and Loans",
+        "start": 320,
+        "contentsPage": 5,
+        "rect": [
+          0.025,
+          0.8789523809523809,
+          0.95,
+          0.015640211640211673
+        ],
+        "target": 328
+      },
+      {
+        "title": "Formula",
+        "start": 261,
+        "contentsPage": 5,
+        "rect": [
+          0.025,
+          0.915989417989418,
+          0.95,
+          0.012994708994709
+        ],
+        "target": 269
+      },
+      {
+        "title": "De Moivre's Theorem and",
+        "start": 251,
+        "contentsPage": 5,
+        "rect": [
+          0.025,
+          0.7524973544973544,
+          0.95,
+          0.012994708994709
+        ],
+        "target": 259
+      },
+      {
+        "title": "Applications — —",
+        "start": 308,
+        "contentsPage": 5,
+        "rect": [
+          0.025,
+          0.771015873015873,
+          0.95,
+          0.015640211640211562
+        ],
+        "target": 316
+      },
+      {
+        "title": "De Moivre's Theorem for n e N",
+        "start": 255,
+        "contentsPage": 5,
+        "rect": [
+          0.025,
+          0.7895343915343915,
+          0.95,
+          0.012994708994709
+        ],
+        "target": 263
+      },
+      {
+        "title": "De Moivre's Theorem for ne Q",
+        "start": 255,
+        "contentsPage": 5,
+        "rect": [
+          0.025,
+          0.806994708994709,
+          0.95,
+          0.01405291005290998
+        ],
+        "target": 263
+      },
+      {
+        "title": "Chapter 13 Differential Calculus I —",
+        "start": 319,
+        "contentsPage": 5,
+        "rect": [
+          0.025,
+          0.8371534391534392,
+          0.95,
+          0.015640211640211562
+        ],
+        "target": 327
+      },
+      {
+        "title": "Limits and Continuity",
+        "start": 320,
+        "contentsPage": 5,
+        "rect": [
+          0.025,
+          0.8763068783068783,
+          0.95,
+          0.015640211640211673
+        ],
+        "target": 328
+      },
+      {
+        "title": "Differentiation from First",
+        "start": 261,
+        "contentsPage": 5,
+        "rect": [
+          0.025,
+          0.9117566137566138,
+          0.95,
+          0.012994708994709
+        ],
+        "target": 269
+      },
+      {
+        "title": "Principles",
+        "start": 325,
+        "contentsPage": 5,
+        "rect": [
+          0.025,
+          0.9302751322751323,
+          0.95,
+          0.015640211640211673
+        ],
+        "target": 333
+      },
+      {
+        "title": "ACTIVE MATHS 4 BOOK",
+        "start": 1,
+        "contentsPage": 5,
+        "rect": [
+          0.025,
+          0.9662539682539683,
+          0.95,
+          0.010878306878306928
+        ],
+        "target": 9
+      },
+      {
+        "title": "The Derivative of xn",
+        "start": 327,
+        "contentsPage": 6,
+        "rect": [
+          0.025,
+          0.09217989417989418,
+          0.95,
+          0.012994708994708986
+        ],
+        "target": 335
+      },
+      {
+        "title": "Properties of Limits",
+        "start": 328,
+        "contentsPage": 6,
+        "rect": [
+          0.025,
+          0.1106984126984127,
+          0.95,
+          0.01564021164021163
+        ],
+        "target": 336
+      },
+      {
+        "title": "Rational Powers —",
+        "start": 328,
+        "contentsPage": 6,
+        "rect": [
+          0.025,
+          0.14773544973544972,
+          0.95,
+          0.012994708994709
+        ],
+        "target": 336
+      },
+      {
+        "title": "The Chain Rule",
+        "start": 331,
+        "contentsPage": 6,
+        "rect": [
+          0.025,
+          0.16466666666666666,
+          0.95,
+          0.012994708994709
+        ],
+        "target": 339
+      },
+      {
+        "title": "Quotient Rule",
+        "start": 335,
+        "contentsPage": 6,
+        "rect": [
+          0.025,
+          0.2017037037037037,
+          0.95,
+          0.014052910052910064
+        ],
+        "target": 343
+      },
+      {
+        "title": "13.7 Trigonometric Functions",
+        "start": 386,
+        "contentsPage": 6,
+        "rect": [
+          0.025,
+          0.21863492063492063,
+          0.95,
+          0.015640211640211645
+        ],
+        "target": 394
+      },
+      {
+        "title": "Trigonometric Functions",
+        "start": 342,
+        "contentsPage": 6,
+        "rect": [
+          0.025,
+          0.25567195767195766,
+          0.95,
+          0.015640211640211673
+        ],
+        "target": 350
+      },
+      {
+        "title": "the Natural Logarithm Function",
+        "start": 345,
+        "contentsPage": 6,
+        "rect": [
+          0.025,
+          0.2911216931216931,
+          0.95,
+          0.015640211640211673
+        ],
+        "target": 353
+      },
+      {
+        "title": "The Exponential Function —",
+        "start": 345,
+        "contentsPage": 6,
+        "rect": [
+          0.025,
+          0.30964021164021166,
+          0.95,
+          0.015640211640211617
+        ],
+        "target": 353
+      },
+      {
+        "title": "The Natural Logarithm Function —",
+        "start": 345,
+        "contentsPage": 6,
+        "rect": [
+          0.025,
+          0.32815873015873015,
+          0.95,
+          0.015640211640211673
+        ],
+        "target": 353
+      },
+      {
+        "title": "Chapter 14 Differential Calculus 11",
+        "start": 354,
+        "contentsPage": 6,
+        "rect": [
+          0.025,
+          0.37366137566137564,
+          0.95,
+          0.015640211640211673
+        ],
+        "target": 362
+      },
+      {
+        "title": "The Second Derivative",
+        "start": 355,
+        "contentsPage": 6,
+        "rect": [
+          0.025,
+          0.3964126984126984,
+          0.95,
+          0.012994708994709
+        ],
+        "target": 363
+      },
+      {
+        "title": "Differential Equations",
+        "start": 355,
+        "contentsPage": 6,
+        "rect": [
+          0.025,
+          0.41334391534391535,
+          0.95,
+          0.015640211640211617
+        ],
+        "target": 363
+      },
+      {
+        "title": "Turning Points and Points of",
+        "start": 414,
+        "contentsPage": 6,
+        "rect": [
+          0.025,
+          0.48583068783068784,
+          0.95,
+          0.015640211640211617
+        ],
+        "target": 422
+      },
+      {
+        "title": "Points of Inflection —",
+        "start": 327,
+        "contentsPage": 6,
+        "rect": [
+          0.025,
+          0.09217989417989418,
+          0.95,
+          0.012994708994708986
+        ],
+        "target": 335
+      },
+      {
+        "title": "Maximum and Minimum",
+        "start": 328,
+        "contentsPage": 6,
+        "rect": [
+          0.025,
+          0.1106984126984127,
+          0.95,
+          0.012994708994708986
+        ],
+        "target": 336
+      },
+      {
+        "title": "Integral Calculus —",
+        "start": 385,
+        "contentsPage": 6,
+        "rect": [
+          0.025,
+          0.17683597883597885,
+          0.95,
+          0.015640211640211617
+        ],
+        "target": 393
+      },
+      {
+        "title": "Antiderivatives and the",
+        "start": 335,
+        "contentsPage": 6,
+        "rect": [
+          0.025,
+          0.19747089947089946,
+          0.95,
+          0.012994708994709
+        ],
+        "target": 343
+      },
+      {
+        "title": "Indefinite Integral „",
+        "start": 386,
+        "contentsPage": 6,
+        "rect": [
+          0.025,
+          0.21598941798941798,
+          0.95,
+          0.015640211640211645
+        ],
+        "target": 394
+      },
+      {
+        "title": "Integrating Sums, Differences and",
+        "start": 342,
+        "contentsPage": 6,
+        "rect": [
+          0.025,
+          0.25143915343915346,
+          0.95,
+          0.015640211640211617
+        ],
+        "target": 350
+      },
+      {
+        "title": "Functions —",
+        "start": 395,
+        "contentsPage": 6,
+        "rect": [
+          0.025,
+          0.3778941798941799,
+          0.95,
+          0.012994708994709
+        ],
+        "target": 403
+      },
+      {
+        "title": "Definite Integrals „",
+        "start": 355,
+        "contentsPage": 6,
+        "rect": [
+          0.025,
+          0.3964126984126984,
+          0.95,
+          0.015640211640211673
+        ],
+        "target": 363
+      },
+      {
+        "title": "Area Under a Graph",
+        "start": 355,
+        "contentsPage": 6,
+        "rect": [
+          0.025,
+          0.41334391534391535,
+          0.95,
+          0.015640211640211617
+        ],
+        "target": 363
+      },
+      {
+        "title": "Average Value of a Function —",
+        "start": 414,
+        "contentsPage": 6,
+        "rect": [
+          0.025,
+          0.48583068783068784,
+          0.95,
+          0.015640211640211617
+        ],
+        "target": 422
+      },
+      {
+        "title": "Answers",
+        "start": 423,
+        "contentsPage": 6,
+        "rect": [
+          0.025,
+          0.5165185185185185,
+          0.95,
+          0.01246560846560851
+        ],
+        "target": 431
+      },
+      {
+        "title": "ACTIVE MATHS 4 BOOK",
+        "start": 1,
+        "contentsPage": 6,
+        "rect": [
+          0.025,
+          0.9662539682539683,
+          0.95,
+          0.010878306878306928
+        ],
+        "target": 9
+      },
+      {
+        "title": "Strands 1 (Statistics and Probability) and",
+        "start": 2,
+        "contentsPage": 7,
+        "rect": [
+          0.025,
+          0.29747089947089944,
+          0.95,
+          0.01669841269841271
+        ],
+        "target": 10
+      },
+      {
+        "title": "MATHS",
+        "start": 4,
+        "contentsPage": 7,
+        "rect": [
+          0.025,
+          0.4106984126984127,
+          0.95,
+          0.015111111111111127
+        ],
+        "target": 12
+      },
+      {
+        "title": "ACTIVE MATHS 4 BOOK",
+        "start": 1,
+        "contentsPage": 7,
+        "rect": [
+          0.025,
+          0.9662539682539683,
+          0.95,
+          0.010878306878306928
+        ],
+        "target": 9
+      }
+    ],
+    "chapters": [
+      {
+        "title": "Algebra I —",
+        "start": 1,
+        "contentsPage": 3,
+        "rect": [
+          0.025,
+          0.22128042328042327,
+          0.95,
+          0.015640211640211645
+        ],
+        "target": 9
+      },
+      {
+        "title": "Expressions",
+        "start": 2,
+        "contentsPage": 3,
+        "rect": [
+          0.025,
+          0.24244444444444443,
+          0.95,
+          0.015640211640211645
+        ],
+        "target": 10
+      },
+      {
+        "title": "Important Products",
+        "start": 4,
+        "contentsPage": 3,
+        "rect": [
+          0.025,
+          0.33186243386243386,
+          0.95,
+          0.015640211640211617
+        ],
+        "target": 12
+      },
+      {
+        "title": "Complex Fractions",
+        "start": 15,
+        "contentsPage": 3,
+        "rect": [
+          0.025,
+          0.4763068783068783,
+          0.95,
+          0.015640211640211673
+        ],
+        "target": 23
+      },
+      {
+        "title": "Terms —",
+        "start": 18,
+        "contentsPage": 3,
+        "rect": [
+          0.025,
+          0.5128148148148148,
+          0.95,
+          0.012465608465608399
+        ],
+        "target": 26
+      },
+      {
+        "title": "Algebra 11 —",
+        "start": 25,
+        "contentsPage": 3,
+        "rect": [
+          0.025,
+          0.5593756613756614,
+          0.95,
+          0.015640211640211562
+        ],
+        "target": 33
+      },
+      {
+        "title": "Solving Linear Equations",
+        "start": 26,
+        "contentsPage": 3,
+        "rect": [
+          0.025,
+          0.5815978835978836,
+          0.95,
+          0.015640211640211673
+        ],
+        "target": 34
+      },
+      {
+        "title": "Equations in Two Variables",
+        "start": 29,
+        "contentsPage": 3,
+        "rect": [
+          0.025,
+          0.6710158730158731,
+          0.95,
+          0.015640211640211562
+        ],
+        "target": 37
+      },
+      {
+        "title": "Using Elimination",
+        "start": 30,
+        "contentsPage": 3,
+        "rect": [
+          0.025,
+          0.724984126984127,
+          0.95,
+          0.015640211640211673
+        ],
+        "target": 38
+      },
+      {
+        "title": "Solving Quadratic Equations —",
+        "start": 33,
+        "contentsPage": 3,
+        "rect": [
+          0.025,
+          0.7974708994708994,
+          0.95,
+          0.015640211640211673
+        ],
+        "target": 41
+      },
+      {
+        "title": "Using Algebra",
+        "start": 34,
+        "contentsPage": 3,
+        "rect": [
+          0.025,
+          0.832920634920635,
+          0.95,
+          0.015640211640211562
+        ],
+        "target": 42
+      },
+      {
+        "title": "The Factor Theorem",
+        "start": 41,
+        "contentsPage": 3,
+        "rect": [
+          0.025,
+          0.18847619047619046,
+          0.95,
+          0.012994708994709
+        ],
+        "target": 49
+      },
+      {
+        "title": "Algebra Ill —",
+        "start": 63,
+        "contentsPage": 3,
+        "rect": [
+          0.025,
+          0.32551322751322753,
+          0.95,
+          0.015640211640211617
+        ],
+        "target": 71
+      },
+      {
+        "title": "Inequality by a Negative Number",
+        "start": 66,
+        "contentsPage": 3,
+        "rect": [
+          0.025,
+          0.4556719576719577,
+          0.95,
+          0.015640211640211617
+        ],
+        "target": 74
+      },
+      {
+        "title": "Rational Inequalities",
+        "start": 71,
+        "contentsPage": 3,
+        "rect": [
+          0.025,
+          0.4911216931216931,
+          0.95,
+          0.015640211640211617
+        ],
+        "target": 79
+      },
+      {
+        "title": "Modulus Inequalities",
+        "start": 77,
+        "contentsPage": 3,
+        "rect": [
+          0.025,
+          0.5630793650793651,
+          0.95,
+          0.015640211640211673
+        ],
+        "target": 85
+      },
+      {
+        "title": "Length, Area and Volume —",
+        "start": 86,
+        "contentsPage": 3,
+        "rect": [
+          0.025,
+          0.6292169312169312,
+          0.95,
+          0.015640211640211673
+        ],
+        "target": 94
+      },
+      {
+        "title": "Rectangular Solids and Prisms",
+        "start": 93,
+        "contentsPage": 3,
+        "rect": [
+          0.025,
+          0.7577883597883598,
+          0.95,
+          0.015640211640211673
+        ],
+        "target": 101
+      },
+      {
+        "title": "Hemispheres —",
+        "start": 97,
+        "contentsPage": 3,
+        "rect": [
+          0.025,
+          0.8487936507936508,
+          0.95,
+          0.015640211640211673
+        ],
+        "target": 105
+      },
+      {
+        "title": "Real Numbers",
+        "start": 109,
+        "contentsPage": 4,
+        "rect": [
+          0.025,
+          0.17683597883597885,
+          0.95,
+          0.012994708994708972
+        ],
+        "target": 117
+      },
+      {
+        "title": "Highest Common Factor",
+        "start": 111,
+        "contentsPage": 4,
+        "rect": [
+          0.025,
+          0.34244444444444444,
+          0.95,
+          0.015640211640211617
+        ],
+        "target": 119
+      },
+      {
+        "title": "Proof by Contradiction —",
+        "start": 117,
+        "contentsPage": 4,
+        "rect": [
+          0.025,
+          0.4503809523809524,
+          0.95,
+          0.015640211640211617
+        ],
+        "target": 125
+      },
+      {
+        "title": "Scientific Notation —",
+        "start": 121,
+        "contentsPage": 4,
+        "rect": [
+          0.025,
+          0.6122857142857143,
+          0.95,
+          0.012994708994709
+        ],
+        "target": 129
+      },
+      {
+        "title": "Functions",
+        "start": 124,
+        "contentsPage": 4,
+        "rect": [
+          0.025,
+          0.6408571428571429,
+          0.95,
+          0.012994708994709
+        ],
+        "target": 132
+      },
+      {
+        "title": "Points to Note: Inputs and Outputs",
+        "start": 127,
+        "contentsPage": 4,
+        "rect": [
+          0.025,
+          0.7524973544973544,
+          0.95,
+          0.015640211640211673
+        ],
+        "target": 135
+      },
+      {
+        "title": "Composite Functions",
+        "start": 129,
+        "contentsPage": 4,
+        "rect": [
+          0.025,
+          0.8435026455026455,
+          0.95,
+          0.015640211640211562
+        ],
+        "target": 137
+      },
+      {
+        "title": "(Vertex Form)",
+        "start": 140,
+        "contentsPage": 4,
+        "rect": [
+          0.025,
+          0.12868783068783068,
+          0.95,
+          0.016169312169312163
+        ],
+        "target": 148
+      },
+      {
+        "title": "Cubic Functions",
+        "start": 143,
+        "contentsPage": 4,
+        "rect": [
+          0.025,
+          0.14773544973544972,
+          0.95,
+          0.012994708994709
+        ],
+        "target": 151
+      },
+      {
+        "title": "('One-to-One' or '1 —1 ' Functions)",
+        "start": 155,
+        "contentsPage": 4,
+        "rect": [
+          0.025,
+          0.29059259259259257,
+          0.95,
+          0.01616931216931222
+        ],
+        "target": 163
+      },
+      {
+        "title": "Indices and Logarithms —",
+        "start": 175,
+        "contentsPage": 4,
+        "rect": [
+          0.025,
+          0.4461481481481481,
+          0.95,
+          0.015640211640211673
+        ],
+        "target": 183
+      },
+      {
+        "title": "Indices (Exponents)",
+        "start": 176,
+        "contentsPage": 4,
+        "rect": [
+          0.025,
+          0.46784126984126984,
+          0.95,
+          0.016169312169312163
+        ],
+        "target": 184
+      },
+      {
+        "title": "Graphing a Logarithmic Function",
+        "start": 184,
+        "contentsPage": 4,
+        "rect": [
+          0.025,
+          0.6302751322751323,
+          0.95,
+          0.015640211640211562
+        ],
+        "target": 192
+      },
+      {
+        "title": "The Laws of Logarithms",
+        "start": 185,
+        "contentsPage": 4,
+        "rect": [
+          0.025,
+          0.6487936507936508,
+          0.95,
+          0.015640211640211673
+        ],
+        "target": 193
+      },
+      {
+        "title": "Cubic Sequences —",
+        "start": 212,
+        "contentsPage": 5,
+        "rect": [
+          0.025,
+          0.05673015873015873,
+          0.95,
+          0.015640211640211645
+        ],
+        "target": 220
+      },
+      {
+        "title": "and Tolerance",
+        "start": 229,
+        "contentsPage": 5,
+        "rect": [
+          0.025,
+          0.26995767195767195,
+          0.95,
+          0.012994708994709
+        ],
+        "target": 237
+      },
+      {
+        "title": "Income Tax",
+        "start": 237,
+        "contentsPage": 5,
+        "rect": [
+          0.025,
+          0.4509100529100529,
+          0.95,
+          0.012465608465608454
+        ],
+        "target": 245
+      },
+      {
+        "title": "Chapter 10 Financial Mathematics —",
+        "start": 244,
+        "contentsPage": 5,
+        "rect": [
+          0.025,
+          0.6408571428571429,
+          0.95,
+          0.015640211640211562
+        ],
+        "target": 252
+      },
+      {
+        "title": "Method)",
+        "start": 255,
+        "contentsPage": 5,
+        "rect": [
+          0.025,
+          0.789005291005291,
+          0.95,
+          0.016169312169312163
+        ],
+        "target": 263
+      },
+      {
+        "title": "Formula",
+        "start": 261,
+        "contentsPage": 5,
+        "rect": [
+          0.025,
+          0.915989417989418,
+          0.95,
+          0.012994708994709
+        ],
+        "target": 269
+      },
+      {
+        "title": "Geometric Sequences and Series",
+        "start": 262,
+        "contentsPage": 5,
+        "rect": [
+          0.025,
+          0.07524867724867725,
+          0.95,
+          0.015640211640211645
+        ],
+        "target": 270
+      },
+      {
+        "title": "Proof by Induction",
+        "start": 269,
+        "contentsPage": 5,
+        "rect": [
+          0.025,
+          0.10434920634920634,
+          0.95,
+          0.015640211640211645
+        ],
+        "target": 277
+      },
+      {
+        "title": "The Argand Diagram",
+        "start": 283,
+        "contentsPage": 5,
+        "rect": [
+          0.025,
+          0.33874074074074073,
+          0.95,
+          0.015640211640211673
+        ],
+        "target": 291
+      },
+      {
+        "title": "Conjugate of a Complex Number",
+        "start": 293,
+        "contentsPage": 5,
+        "rect": [
+          0.025,
+          0.5911216931216932,
+          0.95,
+          0.015640211640211562
+        ],
+        "target": 301
+      },
+      {
+        "title": "Applications — —",
+        "start": 308,
+        "contentsPage": 5,
+        "rect": [
+          0.025,
+          0.771015873015873,
+          0.95,
+          0.015640211640211562
+        ],
+        "target": 316
+      },
+      {
+        "title": "Chapter 13 Differential Calculus I —",
+        "start": 319,
+        "contentsPage": 5,
+        "rect": [
+          0.025,
+          0.8371534391534392,
+          0.95,
+          0.015640211640211562
+        ],
+        "target": 327
+      },
+      {
+        "title": "Principles",
+        "start": 325,
+        "contentsPage": 5,
+        "rect": [
+          0.025,
+          0.9302751322751323,
+          0.95,
+          0.015640211640211673
+        ],
+        "target": 333
+      },
+      {
+        "title": "The Derivative of xn",
+        "start": 327,
+        "contentsPage": 6,
+        "rect": [
+          0.025,
+          0.09217989417989418,
+          0.95,
+          0.012994708994708986
+        ],
+        "target": 335
+      },
+      {
+        "title": "Properties of Limits",
+        "start": 328,
+        "contentsPage": 6,
+        "rect": [
+          0.025,
+          0.1106984126984127,
+          0.95,
+          0.01564021164021163
+        ],
+        "target": 336
+      },
+      {
+        "title": "Quotient Rule",
+        "start": 335,
+        "contentsPage": 6,
+        "rect": [
+          0.025,
+          0.2017037037037037,
+          0.95,
+          0.014052910052910064
+        ],
+        "target": 343
+      },
+      {
+        "title": "Trigonometric Functions",
+        "start": 342,
+        "contentsPage": 6,
+        "rect": [
+          0.025,
+          0.25567195767195766,
+          0.95,
+          0.015640211640211673
+        ],
+        "target": 350
+      },
+      {
+        "title": "Chapter 14 Differential Calculus 11",
+        "start": 354,
+        "contentsPage": 6,
+        "rect": [
+          0.025,
+          0.37366137566137564,
+          0.95,
+          0.015640211640211673
+        ],
+        "target": 362
+      },
+      {
+        "title": "The Second Derivative",
+        "start": 355,
+        "contentsPage": 6,
+        "rect": [
+          0.025,
+          0.3964126984126984,
+          0.95,
+          0.012994708994709
+        ],
+        "target": 363
+      },
+      {
+        "title": "Integral Calculus —",
+        "start": 385,
+        "contentsPage": 6,
+        "rect": [
+          0.025,
+          0.17683597883597885,
+          0.95,
+          0.015640211640211617
+        ],
+        "target": 393
+      },
+      {
+        "title": "Average Value of a Function —",
+        "start": 414,
+        "contentsPage": 6,
+        "rect": [
+          0.025,
+          0.48583068783068784,
+          0.95,
+          0.015640211640211617
+        ],
+        "target": 422
+      }
+    ],
+    "pageOffset": 8,
+    "footerZone": true,
+    "footerCorners": false
+  },
+  "imageBase": "https://raw.githubusercontent.com/ronandownes/gallery/capture-active-maths-4-b1-hl-p1-2nd-ed-0097c4a38c/webp/",
+  "downloadBase": "https://github.com/ronandownes/gallery/releases/download/capture-active-maths-4-b1-hl-p1-2nd-ed-0097c4a38c-pdfs/",
+  "publishedAt": "2026-12-20T12:39:23.220671+00:00"
+}
