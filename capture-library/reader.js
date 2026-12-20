@@ -144,7 +144,7 @@ function buildBookNavigation({chapters,entries,contents,answerStart,n,id,printed
   const primary=ordered.filter(isChapter);
   const folio=c=>c.start??(c.target<=lastPage&&printed(c.target)>0?printed(c.target):'');
   const chapterNum=(c,i)=>{
-    const explicit=c.title.match(/^(\d+)(?:\s*[·:–—-]\s*|\.\s+|\s+(?!\d))/);
+    const explicit=c.title.match(/^(?:Chapter\s+)?(\d+)(?:\s*[·:–—-]\s*|\.\s+|\s+(?!\d))/i);
     return explicit?Number(explicit[1]):i+1;
   };
   const main=primary.map((c,i)=>{
@@ -155,7 +155,7 @@ function buildBookNavigation({chapters,entries,contents,answerStart,n,id,printed
       if(!Number.isInteger(s.target)||s.target<1||s.target>n||!s.title||seen.has(key))return false;
       seen.add(key);return true;
     }).map(s=>({...s,folio:folio(s)}));
-    const label=(/^\d+(?:\s*[·:–—-]\s*|\.\s+|\s+(?!\d))/.test(c.title)?c.title:num+' · '+c.title);
+    const label=(/^(?:Chapter\s+)?\d+(?:\s*[·:–—-]\s*|\.\s+|\s+(?!\d))/i.test(c.title)?c.title:num+' · '+c.title);
     return {...c,num,stop,label,folio:folio(c),sections};
   });
   const scans=contents.map((target,i)=>{
@@ -167,7 +167,7 @@ function buildBookNavigation({chapters,entries,contents,answerStart,n,id,printed
   });
   return {main,scans};
 }
-const bookNavigation=buildBookNavigation({chapters,entries,contents,answerStart,n,id,printed,lastPage});
+const bookNavigation=buildBookNavigation({chapters:mapped.length?mapped:chapters,entries,contents,answerStart,n,id,printed,lastPage});
 const chapterPicker=$('chapters');
 chapterPicker.setAttribute('aria-label','Cover, contents and chapters');
 const sectionPicker=document.createElement('select');
