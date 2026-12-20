@@ -320,7 +320,18 @@ main .book-grid .book-actions a{min-height:40px;padding:4px}
       card.dataset.captureId || new URL(card.querySelector('a').href).searchParams.get('book') || 'infer', card
     ]));
     const slots = [];
-    for (const [label,anchor,ids] of groups) {
+    // Feature the newest automatic capture once. Earlier arrivals join their subject.
+    const newest = [...books].find(([,card])=>card.dataset.autoGroup);
+    if (newest) {
+      const [id,card]=newest;
+      const slot=el('div','book-slot');
+      const subject=groups.find(g=>g[1]===card.dataset.autoGroup)?.[0];
+      slot.append(el('h2','',subject && subject!=='Other Maths'?'New · '+subject:'New book'),card);
+      slots.push(slot);
+      books.delete(id);
+    }
+    for (const [label,anchor,known] of groups) {
+      const ids = anchor==='more-books' ? [] : [...books].filter(([,card])=>card.dataset.autoGroup===anchor).map(([id])=>id).concat(known);
       let first = true;
       for (const id of ids.length ? ids : books.keys()) {
         const card = books.get(id);
@@ -354,6 +365,7 @@ main .book-grid .book-actions a{min-height:40px;padding:4px}
       if (!res.ok) return;
       const m = await res.json();
       const card = el('article','card'); card.dataset.captureId = id;
+      if (m.bookCaptureVersion>=15) card.dataset.autoGroup=m.galleryGroup||'more-books';
       const link = el('a','capture-main'); link.href = 'capture-library/reader.html?book=' + encodeURIComponent(id);
       const cover = safeURL(m.imageBase,m.pages?.[0]?.file,'https://raw.githubusercontent.com/ronandownes/gallery/capture-');
       if (cover) { const image = el('img','card-thumb'); image.src = cover; image.alt = ''; image.loading = 'lazy'; image.decoding='async'; link.append(image); }
@@ -366,7 +378,7 @@ main .book-grid .book-actions a{min-height:40px;padding:4px}
     const ordered=results.filter(r=>r.status==='fulfilled'&&r.value).map(r=>r.value).sort((a,b)=>b.order-a.order||ids.indexOf(a.id)-ids.indexOf(b.id));
     const physics=document.getElementById('physics-book-grid');
     for (const {id} of ordered) document.querySelector('[data-capture-id="'+id+'"]')?.remove();
-    const isPhysics=r=>r.id.includes('physics');
+    const isPhysics=r=>r.id.includes('physics')||r.card.dataset.autoGroup==='physics';
     grid.prepend(...ordered.filter(r=>!isPhysics(r)).map(r=>r.card));
     arrange();
     physics.append(...ordered.filter(isPhysics).map(r=>r.card));
