@@ -218,9 +218,9 @@ const group=(label)=>{
 };
 const showFolio=(title,number)=>number!==''&&number!=null?title+' — '+number:title;
 clearPicker(chapterPicker,'Go to…');
-if(!bookNavigation.main.length){const front=group('Book');
+{const front=group('Book');
 addOption(front,'cover','Cover');
-for(const c of bookNavigation.scans)addOption(front,'contents:'+c.target,c.label);
+for(const c of bookNavigation.scans)addOption(front,'contents:'+c.target,'Printed '+c.label.toLowerCase());
 }
 if(bookNavigation.main.length){
   const heading=group('Chapters');
@@ -303,6 +303,7 @@ function refreshBookNavigation(p){
   const sections=chapter?.sections||[];
   const matched=sections.includes(chosenSection)?sections.indexOf(chosenSection):sections.findLastIndex(s=>s.target<=p);
   sectionPicker.value=matched>=0?String(matched):'';
+  sectionPicker.disabled=!sections.length;
   sectionPicker.hidden=previousSection.hidden=nextSection.hidden=!sections.length;
   previousSection.disabled=matched<1;
   nextSection.disabled=matched+1>=sections.length;
