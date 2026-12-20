@@ -223,6 +223,47 @@ chapterPicker.onchange=()=>{
   }
   if(kind==='answers')go(answerStart);
 };
+
+let activePdfJob=null;
+const pdfPicker=document.createElement('button');
+pdfPicker.type='button';pdfPicker.textContent='PDF';pdfPicker.title='Download a chapter or Answers as a PDF';
+pdfPicker.setAttribute('aria-haspopup','dialog');
+$('pdf').after(pdfPicker);
+const chapterPDFs=bookNavigation.main.map(c=>({name:c.label,first:c.target,last:Math.min(c.stop-1,lastPage)}));
+if(answerStart)chapterPDFs.push({name:'Answers',first:answerStart,last:Math.min(answerEnd,lastPage)});
+const availablePDFs=chapterPDFs.filter(c=>c.last>=c.first&&c.first>0);
+pdfPicker.hidden=!availablePDFs.length;
+directory.addEventListener('close',()=>activePdfJob?.abort());
+pdfPicker.onclick=()=>{
+  const list=$('topics'),note=$('directory-note');
+  list.replaceChildren();
+  $('directory-title').textContent='PDF';
+  note.textContent='Choose a chapter or Answers. The PDF uses the available scans.';
+  note.setAttribute('role','status');
+  for(const entry of availablePDFs){
+    const button=document.createElement('button');
+    button.type='button';button.className='heading';button.textContent=entry.name;
+    const count=document.createElement('span');count.textContent=String(entry.last-entry.first+1)+' pages';button.append(count);
+    button.onclick=async()=>{
+      if(activePdfJob)return;
+      const job=new AbortController();activePdfJob=job;
+      for(const row of list.querySelectorAll('button'))row.disabled=true;
+      note.textContent='Preparing '+entry.name+'…';
+      try{
+        const {saveChapterPDF}=await import('./chapter-pdf.js?v=1');
+        const urls=m.pages.slice(entry.first-1,entry.last).map(p=>new URL(p.file,m.imageBase).href);
+        const filename=(title+' - '+entry.name).replace(/[<>:"/\\|?*]+/g,'').trim()+'.pdf';
+        await saveChapterPDF(urls,filename,(done,total)=>{note.textContent='Preparing PDF: '+done+' of '+total+' pages';},job.signal);
+        if(!job.signal.aborted)note.textContent='Download started.';
+      }catch(e){if(!job.signal.aborted)note.textContent=e.message||'PDF could not be created.';}
+      finally{if(activePdfJob===job)activePdfJob=null;for(const row of list.querySelectorAll('button'))row.disabled=false;}
+    };
+    list.append(button);
+  }
+  directory.showModal();
+  list.scrollTop=0;
+};
+
 function refreshBookNavigation(p){
   const index=bookNavigation.main.findIndex(c=>p>=c.target&&p<c.stop);
   const chapter=index<0?null:bookNavigation.main[index];
@@ -493,8 +534,9 @@ $('sheet').addEventListener('touchend',e=>{
 $('page').onerror=()=>{$('status').hidden=false;$('status').textContent='Page could not load. Use the arrows to try another page.'};
 function pdf(name,label){if(!name||!/^[a-zA-Z0-9._-]+$/.test(name)||!m.downloadBase)return;const a=document.createElement('a');a.href=new URL(name,m.downloadBase);a.textContent=label;const li=document.createElement('li');li.append(a);$('pdflist').append(li);$('downloads').hidden=false;return a.href}
 if(m.classicUrl){const a=document.createElement('a');a.textContent='Previous viewer / specialist tools';a.href=m.classicUrl;const li=document.createElement('li');li.append(a);$('pdflist').append(li);$('downloads').hidden=false;}
-if(m.downloadsPage){const a=$('pdf');a.href=m.downloadsPage;a.textContent='PDF downloads';a.hidden=false;}
-const full=id==='tt1'&&m.fullPdf&&/^[a-zA-Z0-9._-]+$/.test(m.fullPdf)&&m.downloadBase?new URL(m.fullPdf,m.downloadBase).href:pdf(m.fullPdf,'Full book PDF');if(full){$('pdf').href=full;$('pdf').hidden=false}for(const c of m.chapters||[])pdf(c.file,c.title);
+// Keep existing chapter files and classic tools, without linking whole-book PDFs.
+for(const c of m.chapters||[])pdf(c.file,c.title);
+
 const directContents=location.hash==='#contents';
 const initialParams=new URLSearchParams(location.hash.slice(1));
 const initial=directContents?contents[0]:Number(initialParams.get('page'));
