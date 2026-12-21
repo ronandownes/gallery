@@ -305,9 +305,9 @@
       ],
       "sections": [
         {
-          "title": "Part 1 · Elementary probability",
-          "start": 41,
-          "target": 49,
+          "title": "Part 1 · Elementary probability (41 missing)",
+          "start": 42,
+          "target": 50,
           "contentsPage": 5,
           "rect": [
             0.143811,
@@ -1189,9 +1189,9 @@
       ]
     },
     {
-      "title": "Part 1 · Elementary probability",
-      "start": 41,
-      "target": 49,
+      "title": "Part 1 · Elementary probability (41 missing)",
+      "start": 42,
+      "target": 50,
       "contentsPage": 5,
       "rect": [
         0.143811,
@@ -1819,5 +1819,9 @@
       "to": 148,
       "target": 162
     }
-  ]
+  ],
+  "pageNotes": {
+    "49": "Printed page 41 is missing. Continue to page 42 for the first available probability check-up.",
+    "50": "Part 1 starts on missing page 41. This is the first available page."
+  }
 }

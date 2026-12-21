@@ -15,6 +15,38 @@
         0.1973076923076923,
         0.82,
         0.02846153846153846
+      ],
+      "sections": [
+        {
+          "title": "Exercises 1.1",
+          "start": 3,
+          "target": 11,
+          "contentsPage": 7
+        },
+        {
+          "title": "Exercises 1.2",
+          "start": 5,
+          "target": 13,
+          "contentsPage": 7
+        },
+        {
+          "title": "Exercises 1.3",
+          "start": 8,
+          "target": 16,
+          "contentsPage": 7
+        },
+        {
+          "title": "Exercises 1.4",
+          "start": 12,
+          "target": 20,
+          "contentsPage": 7
+        },
+        {
+          "title": "Revision exercises 1",
+          "start": 13,
+          "target": 21,
+          "contentsPage": 7
+        }
       ]
     },
     {
@@ -27,6 +59,56 @@
         0.23252307692307692,
         0.82,
         0.02846153846153846
+      ],
+      "sections": [
+        {
+          "title": "Exercises 2.1",
+          "start": 17,
+          "target": 25,
+          "contentsPage": 7
+        },
+        {
+          "title": "Exercises 2.2",
+          "start": 20,
+          "target": 28,
+          "contentsPage": 7
+        },
+        {
+          "title": "Exercises 2.3",
+          "start": 23,
+          "target": 31,
+          "contentsPage": 7
+        },
+        {
+          "title": "Exercises 2.4",
+          "start": 26,
+          "target": 34,
+          "contentsPage": 7
+        },
+        {
+          "title": "Exercises 2.5",
+          "start": 29,
+          "target": 37,
+          "contentsPage": 7
+        },
+        {
+          "title": "Exercises 2.6",
+          "start": 31,
+          "target": 39,
+          "contentsPage": 7
+        },
+        {
+          "title": "Exercises 2.7",
+          "start": 34,
+          "target": 42,
+          "contentsPage": 7
+        },
+        {
+          "title": "Revision exercises 2",
+          "start": 36,
+          "target": 44,
+          "contentsPage": 7
+        }
       ]
     },
     {
@@ -39,6 +121,38 @@
         0.26773846153846154,
         0.82,
         0.02846153846153846
+      ],
+      "sections": [
+        {
+          "title": "Exercises 3.1",
+          "start": 42,
+          "target": 50,
+          "contentsPage": 7
+        },
+        {
+          "title": "Exercises 3.2",
+          "start": 45,
+          "target": 53,
+          "contentsPage": 7
+        },
+        {
+          "title": "Exercises 3.3",
+          "start": 50,
+          "target": 58,
+          "contentsPage": 7
+        },
+        {
+          "title": "Exercises 3.4",
+          "start": 55,
+          "target": 63,
+          "contentsPage": 7
+        },
+        {
+          "title": "Revision exercises 3",
+          "start": 56,
+          "target": 64,
+          "contentsPage": 7
+        }
       ]
     },
     {
@@ -51,6 +165,32 @@
         0.3029538461538462,
         0.82,
         0.02846153846153846
+      ],
+      "sections": [
+        {
+          "title": "Exercises 4.1",
+          "start": 65,
+          "target": 73,
+          "contentsPage": 7
+        },
+        {
+          "title": "Exercises 4.2",
+          "start": 69,
+          "target": 77,
+          "contentsPage": 7
+        },
+        {
+          "title": "Exercises 4.3",
+          "start": 71,
+          "target": 79,
+          "contentsPage": 7
+        },
+        {
+          "title": "Revision exercises 4",
+          "start": 72,
+          "target": 80,
+          "contentsPage": 7
+        }
       ]
     },
     {
@@ -63,6 +203,56 @@
         0.3381692307692308,
         0.82,
         0.02846153846153846
+      ],
+      "sections": [
+        {
+          "title": "Exercises 5.1",
+          "start": 76,
+          "target": 84,
+          "contentsPage": 7
+        },
+        {
+          "title": "Exercises 5.2",
+          "start": 80,
+          "target": 88,
+          "contentsPage": 7
+        },
+        {
+          "title": "Exercises 5.3",
+          "start": 84,
+          "target": 92,
+          "contentsPage": 7
+        },
+        {
+          "title": "Exercises 5.4",
+          "start": 89,
+          "target": 97,
+          "contentsPage": 7
+        },
+        {
+          "title": "Exercises 5.5",
+          "start": 92,
+          "target": 100,
+          "contentsPage": 7
+        },
+        {
+          "title": "Exercises 5.6",
+          "start": 94,
+          "target": 102,
+          "contentsPage": 7
+        },
+        {
+          "title": "Exercises 5.7",
+          "start": 96,
+          "target": 104,
+          "contentsPage": 7
+        },
+        {
+          "title": "Revision exercises 5",
+          "start": 96,
+          "target": 104,
+          "contentsPage": 7
+        }
       ]
     },
     {
@@ -75,6 +265,50 @@
         0.37338461538461537,
         0.82,
         0.02846153846153846
+      ],
+      "sections": [
+        {
+          "title": "Exercises 6.1",
+          "start": 100,
+          "target": 108,
+          "contentsPage": 7
+        },
+        {
+          "title": "Exercises 6.2",
+          "start": 102,
+          "target": 110,
+          "contentsPage": 7
+        },
+        {
+          "title": "Exercises 6.3",
+          "start": 104,
+          "target": 112,
+          "contentsPage": 7
+        },
+        {
+          "title": "Exercises 6.4",
+          "start": 107,
+          "target": 115,
+          "contentsPage": 7
+        },
+        {
+          "title": "Exercises 6.5",
+          "start": 111,
+          "target": 119,
+          "contentsPage": 7
+        },
+        {
+          "title": "Exercises 6.6",
+          "start": 116,
+          "target": 124,
+          "contentsPage": 7
+        },
+        {
+          "title": "Revision exercises 6",
+          "start": 118,
+          "target": 126,
+          "contentsPage": 7
+        }
       ]
     },
     {
@@ -87,6 +321,50 @@
         0.4086000000000001,
         0.82,
         0.02846153846153846
+      ],
+      "sections": [
+        {
+          "title": "Exercises 7.1",
+          "start": 122,
+          "target": 130,
+          "contentsPage": 7
+        },
+        {
+          "title": "Exercises 7.2",
+          "start": 126,
+          "target": 134,
+          "contentsPage": 7
+        },
+        {
+          "title": "Exercises 7.3",
+          "start": 128,
+          "target": 136,
+          "contentsPage": 7
+        },
+        {
+          "title": "Exercises 7.4",
+          "start": 131,
+          "target": 139,
+          "contentsPage": 7
+        },
+        {
+          "title": "Exercises 7.5",
+          "start": 133,
+          "target": 141,
+          "contentsPage": 7
+        },
+        {
+          "title": "Exercises 7.6",
+          "start": 135,
+          "target": 143,
+          "contentsPage": 7
+        },
+        {
+          "title": "Revision exercises 7",
+          "start": 136,
+          "target": 144,
+          "contentsPage": 7
+        }
       ]
     },
     {
@@ -99,10 +377,66 @@
         0.44381538461538467,
         0.82,
         0.02846153846153846
+      ],
+      "sections": [
+        {
+          "title": "Exercises 8.1",
+          "start": 141,
+          "target": 149,
+          "contentsPage": 7
+        },
+        {
+          "title": "Exercises 8.2",
+          "start": 143,
+          "target": 151,
+          "contentsPage": 7
+        },
+        {
+          "title": "Exercises 8.3",
+          "start": 146,
+          "target": 154,
+          "contentsPage": 7
+        },
+        {
+          "title": "Exercises 8.4",
+          "start": 148,
+          "target": 156,
+          "contentsPage": 7
+        },
+        {
+          "title": "Exercises 8.5",
+          "start": 151,
+          "target": 159,
+          "contentsPage": 7
+        },
+        {
+          "title": "Exercises 8.6",
+          "start": 157,
+          "target": 165,
+          "contentsPage": 7
+        },
+        {
+          "title": "Exercises 8.7",
+          "start": 161,
+          "target": 169,
+          "contentsPage": 7
+        },
+        {
+          "title": "Exercises 8.8",
+          "start": 164,
+          "target": 172,
+          "contentsPage": 7
+        },
+        {
+          "title": "Revision exercises 8",
+          "start": 165,
+          "target": 173,
+          "contentsPage": 7
+        }
       ]
     },
     {
-      "title": "Introduction to Geometry",
+      "title": "9. Introduction to Geometry",
       "start": 167,
       "target": 175,
       "contentsPage": 7,
@@ -111,6 +445,44 @@
         0.47903076923076926,
         0.82,
         0.02846153846153846
+      ],
+      "sections": [
+        {
+          "title": "Exercises 9.1",
+          "start": 169,
+          "target": 177,
+          "contentsPage": 7
+        },
+        {
+          "title": "Exercises 9.2",
+          "start": 173,
+          "target": 181,
+          "contentsPage": 7
+        },
+        {
+          "title": "Exercises 9.3",
+          "start": 176,
+          "target": 184,
+          "contentsPage": 7
+        },
+        {
+          "title": "Exercises 9.4",
+          "start": 180,
+          "target": 188,
+          "contentsPage": 7
+        },
+        {
+          "title": "Exercises 9.5",
+          "start": 184,
+          "target": 192,
+          "contentsPage": 7
+        },
+        {
+          "title": "Revision exercises 9",
+          "start": 185,
+          "target": 193,
+          "contentsPage": 7
+        }
       ]
     },
     {
@@ -123,6 +495,38 @@
         0.5142461538461538,
         0.82,
         0.02846153846153846
+      ],
+      "sections": [
+        {
+          "title": "Exercises 10.1",
+          "start": 192,
+          "target": 200,
+          "contentsPage": 7
+        },
+        {
+          "title": "Exercises 10.2",
+          "start": 198,
+          "target": 206,
+          "contentsPage": 7
+        },
+        {
+          "title": "Exercises 10.3",
+          "start": 200,
+          "target": 208,
+          "contentsPage": 7
+        },
+        {
+          "title": "Exercises 10.4",
+          "start": 204,
+          "target": 212,
+          "contentsPage": 7
+        },
+        {
+          "title": "Revision exercises 10",
+          "start": 206,
+          "target": 214,
+          "contentsPage": 7
+        }
       ]
     },
     {
@@ -135,6 +539,32 @@
         0.5494615384615384,
         0.82,
         0.02846153846153846
+      ],
+      "sections": [
+        {
+          "title": "Exercises 11.1",
+          "start": 213,
+          "target": 221,
+          "contentsPage": 7
+        },
+        {
+          "title": "Exercises 11.2",
+          "start": 217,
+          "target": 225,
+          "contentsPage": 7
+        },
+        {
+          "title": "Exercises 11.3",
+          "start": 221,
+          "target": 229,
+          "contentsPage": 7
+        },
+        {
+          "title": "Revision exercises 11",
+          "start": 222,
+          "target": 230,
+          "contentsPage": 7
+        }
       ]
     },
     {
@@ -147,6 +577,20 @@
         0.5846769230769231,
         0.82,
         0.02846153846153846
+      ],
+      "sections": [
+        {
+          "title": "Exercises 12.1",
+          "start": 234,
+          "target": 242,
+          "contentsPage": 7
+        },
+        {
+          "title": "Exercises 12.2",
+          "start": 239,
+          "target": 247,
+          "contentsPage": 7
+        }
       ]
     },
     {
@@ -159,6 +603,26 @@
         0.6198923076923077,
         0.82,
         0.02846153846153846
+      ],
+      "sections": [
+        {
+          "title": "Exercises 13.1",
+          "start": 247,
+          "target": 255,
+          "contentsPage": 7
+        },
+        {
+          "title": "Exercises 13.2",
+          "start": 251,
+          "target": 259,
+          "contentsPage": 7
+        },
+        {
+          "title": "Revision exercises 13",
+          "start": 254,
+          "target": 262,
+          "contentsPage": 7
+        }
       ]
     },
     {
@@ -171,6 +635,32 @@
         0.6551076923076923,
         0.82,
         0.02846153846153846
+      ],
+      "sections": [
+        {
+          "title": "Exercises 14.1",
+          "start": 259,
+          "target": 267,
+          "contentsPage": 7
+        },
+        {
+          "title": "Exercises 14.2",
+          "start": 263,
+          "target": 271,
+          "contentsPage": 7
+        },
+        {
+          "title": "Exercises 14.3",
+          "start": 270,
+          "target": 278,
+          "contentsPage": 7
+        },
+        {
+          "title": "Revision exercises 14",
+          "start": 270,
+          "target": 278,
+          "contentsPage": 7
+        }
       ]
     },
     {
@@ -183,6 +673,32 @@
         0.6903230769230769,
         0.82,
         0.02846153846153846
+      ],
+      "sections": [
+        {
+          "title": "Exercises 15.1",
+          "start": 276,
+          "target": 284,
+          "contentsPage": 7
+        },
+        {
+          "title": "Exercises 15.2",
+          "start": 282,
+          "target": 290,
+          "contentsPage": 7
+        },
+        {
+          "title": "Exercises 15.3",
+          "start": 287,
+          "target": 295,
+          "contentsPage": 7
+        },
+        {
+          "title": "Revision exercises 15",
+          "start": 287,
+          "target": 295,
+          "contentsPage": 7
+        }
       ]
     },
     {
@@ -195,6 +711,50 @@
         0.7255384615384616,
         0.82,
         0.02846153846153846
+      ],
+      "sections": [
+        {
+          "title": "Exercises 16.1",
+          "start": 292,
+          "target": 300,
+          "contentsPage": 7
+        },
+        {
+          "title": "Exercises 16.2",
+          "start": 295,
+          "target": 303,
+          "contentsPage": 7
+        },
+        {
+          "title": "Exercises 16.3",
+          "start": 298,
+          "target": 306,
+          "contentsPage": 7
+        },
+        {
+          "title": "Exercises 16.4",
+          "start": 301,
+          "target": 309,
+          "contentsPage": 7
+        },
+        {
+          "title": "Exercises 16.5",
+          "start": 304,
+          "target": 312,
+          "contentsPage": 7
+        },
+        {
+          "title": "Exercises 16.6",
+          "start": 308,
+          "target": 316,
+          "contentsPage": 7
+        },
+        {
+          "title": "Revision exercises 16",
+          "start": 309,
+          "target": 317,
+          "contentsPage": 7
+        }
       ]
     },
     {
@@ -207,6 +767,44 @@
         0.7607538461538461,
         0.82,
         0.02846153846153846
+      ],
+      "sections": [
+        {
+          "title": "Exercises 17.2",
+          "start": 316,
+          "target": 324,
+          "contentsPage": 7
+        },
+        {
+          "title": "Exercises 17.3",
+          "start": 319,
+          "target": 327,
+          "contentsPage": 7
+        },
+        {
+          "title": "Exercises 17.4",
+          "start": 321,
+          "target": 329,
+          "contentsPage": 7
+        },
+        {
+          "title": "Exercises 17.5",
+          "start": 324,
+          "target": 332,
+          "contentsPage": 7
+        },
+        {
+          "title": "Exercises 17.6",
+          "start": 327,
+          "target": 335,
+          "contentsPage": 7
+        },
+        {
+          "title": "Revision exercises 17",
+          "start": 329,
+          "target": 337,
+          "contentsPage": 7
+        }
       ]
     },
     {
@@ -219,6 +817,44 @@
         0.7959692307692308,
         0.82,
         0.02846153846153846
+      ],
+      "sections": [
+        {
+          "title": "Exercises 18.1",
+          "start": 333,
+          "target": 341,
+          "contentsPage": 7
+        },
+        {
+          "title": "Exercises 18.2",
+          "start": 335,
+          "target": 343,
+          "contentsPage": 7
+        },
+        {
+          "title": "Exercises 18.3",
+          "start": 339,
+          "target": 347,
+          "contentsPage": 7
+        },
+        {
+          "title": "Exercises 18.4",
+          "start": 345,
+          "target": 353,
+          "contentsPage": 7
+        },
+        {
+          "title": "Exercises 18.5",
+          "start": 350,
+          "target": 358,
+          "contentsPage": 7
+        },
+        {
+          "title": "Revision exercises 18",
+          "start": 351,
+          "target": 359,
+          "contentsPage": 7
+        }
       ]
     },
     {
@@ -231,6 +867,56 @@
         0.8311846153846154,
         0.82,
         0.02846153846153846
+      ],
+      "sections": [
+        {
+          "title": "Exercises 19.1",
+          "start": 354,
+          "target": 362,
+          "contentsPage": 7
+        },
+        {
+          "title": "Exercises 19.2",
+          "start": 357,
+          "target": 365,
+          "contentsPage": 7
+        },
+        {
+          "title": "Exercises 19.3",
+          "start": 360,
+          "target": 368,
+          "contentsPage": 7
+        },
+        {
+          "title": "Exercises 19.4",
+          "start": 364,
+          "target": 372,
+          "contentsPage": 7
+        },
+        {
+          "title": "Exercises 19.5",
+          "start": 367,
+          "target": 375,
+          "contentsPage": 7
+        },
+        {
+          "title": "Exercises 19.6",
+          "start": 370,
+          "target": 378,
+          "contentsPage": 7
+        },
+        {
+          "title": "Exercises 19.7",
+          "start": 373,
+          "target": 381,
+          "contentsPage": 7
+        },
+        {
+          "title": "Revision exercises 19",
+          "start": 374,
+          "target": 382,
+          "contentsPage": 7
+        }
       ]
     },
     {
@@ -243,6 +929,56 @@
         0.8664000000000002,
         0.82,
         0.02846153846153846
+      ],
+      "sections": [
+        {
+          "title": "Exercises 20.1",
+          "start": 379,
+          "target": 387,
+          "contentsPage": 7
+        },
+        {
+          "title": "Exercises 20.2",
+          "start": 382,
+          "target": 390,
+          "contentsPage": 7
+        },
+        {
+          "title": "Exercises 20.3",
+          "start": 386,
+          "target": 394,
+          "contentsPage": 7
+        },
+        {
+          "title": "Exercises 20.4",
+          "start": 388,
+          "target": 396,
+          "contentsPage": 7
+        },
+        {
+          "title": "Exercises 20.5",
+          "start": 392,
+          "target": 400,
+          "contentsPage": 7
+        },
+        {
+          "title": "Exercises 20.6",
+          "start": 393,
+          "target": 401,
+          "contentsPage": 7
+        },
+        {
+          "title": "Exercises 20.7",
+          "start": 397,
+          "target": 405,
+          "contentsPage": 7
+        },
+        {
+          "title": "Revision exercises 20",
+          "start": 398,
+          "target": 406,
+          "contentsPage": 7
+        }
       ]
     },
     {
@@ -272,5 +1008,52 @@
       0.073,
       0.061
     ]
-  }
+  },
+  "answers": [
+    {
+      "from": 9,
+      "to": 38,
+      "target": 409
+    },
+    {
+      "from": 39,
+      "to": 78,
+      "target": 410
+    },
+    {
+      "from": 79,
+      "to": 109,
+      "target": 411
+    },
+    {
+      "from": 110,
+      "to": 153,
+      "target": 412
+    },
+    {
+      "from": 154,
+      "to": 217,
+      "target": 413
+    },
+    {
+      "from": 218,
+      "to": 294,
+      "target": 414
+    },
+    {
+      "from": 295,
+      "to": 336,
+      "target": 415
+    },
+    {
+      "from": 337,
+      "to": 383,
+      "target": 416
+    },
+    {
+      "from": 384,
+      "to": 408,
+      "target": 417
+    }
+  ]
 }

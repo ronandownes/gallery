@@ -31,7 +31,8 @@ const chapters=menu.length?menu:mapped.length?mapped:(m.legacyToc||m.chapters||[
 let current=1,lastReading=0,returnContents=0,returnAssociation=0,answerReturn=null;
 const answerChapters=mapped.length?mapped:chapters;
 const answerStart=answerChapters.find(c=>/^answers(?:\s|$)/i.test(c.title))?.target||0;
-const answerEnd=answerStart?(answerChapters.find(c=>c.target>answerStart)?.target||n+1)-1:0;
+const answerEnd=answerStart?Math.min(lastPage,(answerChapters.find(c=>c.target>answerStart)?.target||n+1)-1):0;
+const unavailable=p=>same(nav?.missingAnswersFrom,1,answerStart-1)&&p>=nav.missingAnswersFrom&&p<answerStart;
 const inAnswers=p=>Boolean(answerStart&&p>=answerStart&&p<=answerEnd);
 const answerLinks=(nav?.answers||[]).filter?.(a=>same(a.from,1,n)&&same(a.target,answerStart,answerEnd))||[];
 const pairSpotValid=s=>same(s?.page,1,n)&&Array.isArray(s.rect)&&s.rect.length===4&&s.rect.every(v=>Number.isFinite(v)&&v>=0&&v<=1)&&s.rect[2]>0&&s.rect[3]>0&&s.rect[0]+s.rect[2]<=1&&s.rect[1]+s.rect[3]<=1;
@@ -43,7 +44,7 @@ function followQuestionPair(pair, side){
   go(pair[next].page,true,returnContents,pair.id,next);
 }
 const answerFor=p=>[...answerLinks].sort((a,b)=>b.from-a.from).find(a=>a.from<=p&&(!a.to||p<=a.to));
-function answerJump(){if(!answerStart)return;if(inAnswers(current)&&answerReturn){const back=answerReturn;answerReturn=null;go(back.page,true,back.contents,back.pair,back.pair?'question':null);return;}if(inAnswers(current))return;answerReturn={page:current,contents:returnContents};const link=answerFor(current);go(link?.target||answerStart);}
+function answerJump(){if(!answerStart||unavailable(current))return;if(inAnswers(current)&&answerReturn){const back=answerReturn;answerReturn=null;chosenSection=back.section??null;go(back.page,true,back.contents,back.pair,back.pair?'question':null);return;}if(inAnswers(current))return;answerReturn={page:current,contents:returnContents,section:chosenSection};const link=answerFor(current);go(link?.target||answerStart);}
 function addspot(rect,label,action,isToc=false){const e=document.createElement('button');e.type='button';e.className='spot'+(isToc?' toc':'');e.style.left=rect[0]*100+'%';e.style.top=rect[1]*100+'%';e.style.width=rect[2]*100+'%';e.style.height=rect[3]*100+'%';e.title=label;e.setAttribute('aria-label',label);e.onclick=action;$('spots').append(e);return e}
 const returnEntries=nav?.returnByEntry?[...entries].sort((a,b)=>a.target-b.target||a.contentsPage-b.contentsPage):mapped;
 function relevant(p){return [...returnEntries].reverse().find(c=>c.target<=p)?.contentsPage||contents[0]}
@@ -117,6 +118,11 @@ $('jump').title=offset!==null?'Enter printed page number':'Enter capture number'
 $('jump').setCustomValidity('');
 $('prev').disabled=$('edge-prev').disabled=p===1;$('next').disabled=$('edge-next').disabled=p===n;$('contents').disabled=false;$('tocPrev').hidden=!isContents||ci===0;$('tocNext').hidden=!isContents||ci===contents.length-1;$('back').hidden=!isContents||!(lastReading||nestedReturn);
 refreshBookNavigation(p);$('spots').replaceChildren();$('answers').hidden=!answerStart;$('answers').textContent=inAnswers(p)&&answerReturn?'Back to question':!inAnswers(p)&&!answerFor(p)?'Answers section':'Answers';$('answers').disabled=inAnswers(p)&&!answerReturn;$('answers').title=inAnswers(p)?'Return to the exact question page':answerFor(p)?'Answers · '+label(answerFor(p).target)+' (Shift+A)':'Open the answers section; use Back to question to return';
+if(unavailable(p)){
+  $('answers').textContent='Answers missing';
+  $('answers').title='The captured answers end during Exercise 12.2 on printed page 547.';
+  $('answers').disabled=true;
+}
 for(const c of entries.filter(c=>c.contentsPage===p))addspot(c.rect,'Jump to '+c.title+' — page '+c.start,()=>{lastReading=0;go(c.target,true,c.contentsPage)},true);
 addPageReturn(p);
 let selectedSpot=null;
@@ -151,6 +157,9 @@ function buildBookNavigation({chapters,entries,contents,answerStart,n,id,printed
   const isChapter=c=>typeof c.title==='string'&&c.target!==answerStart&&!extra.test(c.title.trim());
   const ordered=[...chapters].sort((a,b)=>a.target-b.target);
   const primary=ordered.filter(isChapter);
+  // Where the book explicitly labels chapters, keep supporting material
+  // accessible through More and the PDF picker without numbering it.
+  const explicitChapters=primary.some(c=>/^Chapter +[0-9]+/i.test(c.title));
   const folio=c=>c.start??(c.target<=lastPage&&printed(c.target)>0?printed(c.target):'');
   const chapterNum=(c,i)=>{
     const explicit=c.title.match(/^(?:Chapter\s+)?(\d+)(?:\s*[·:–—-]\s*|\.\s+|\s+(?!\d))/i);
@@ -165,10 +174,11 @@ function buildBookNavigation({chapters,entries,contents,answerStart,n,id,printed
       seen.add(key);return true;
     }).sort((a,b)=>a.target-b.target).map(s=>({...s,folio:folio(s)}));
     const label=(/^(?:Chapter\s+)?\d+(?:\s*[·:–—-]\s*|\.\s+|\s+(?!\d))/i.test(c.title)?c.title:num+' · '+c.title);
-    return {...c,num,stop,label,folio:folio(c),sections};
+    const supplement=explicitChapters&&!/^Chapter +[0-9]+/i.test(c.title);
+    return {...c,num,stop,label:supplement?c.title:label,supplement,folio:folio(c),sections};
   });
   const scans=contents.map((target,i)=>{
-    const nums=main.filter(c=>c.contentsPage===target).map(c=>c.num);
+    const nums=main.filter(c=>!c.supplement&&c.contentsPage===target).map(c=>c.num);
     const endsInAnswers=answerStart&&ordered.some(c=>c.target===answerStart&&c.contentsPage===target);
     const first=nums[0],last=nums.at(-1);
     const range=first!=null?(endsInAnswers?first+'–Answers':first===last?String(first):first+'–'+last):endsInAnswers?'Answers':'page '+(i+1);
@@ -178,7 +188,7 @@ function buildBookNavigation({chapters,entries,contents,answerStart,n,id,printed
 }
 const bookNavigation=buildBookNavigation({chapters:mapped.length?mapped:chapters,entries,contents,answerStart,n,id,printed,lastPage});
 const chapterPicker=$('chapters');
-chapterPicker.setAttribute('aria-label','Cover, contents and chapters');
+chapterPicker.setAttribute('aria-label','Chapters');
 const sectionPicker=document.createElement('select');
 sectionPicker.id='sections';
 sectionPicker.setAttribute('aria-label','Sections in this chapter');
@@ -218,15 +228,29 @@ const group=(label)=>{
 };
 const showFolio=(title,number)=>number!==''&&number!=null?title+' — '+number:title;
 clearPicker(chapterPicker,'Go to…');
-{const front=group('Book');
-addOption(front,'cover','Cover');
-for(const c of bookNavigation.scans)addOption(front,'contents:'+c.target,'Printed '+c.label.toLowerCase());
-}
+const otherPages=document.createElement('select');
+otherPages.setAttribute('aria-label','Printed contents and supplementary pages');
+otherPages.style.maxWidth='min(100%,22rem)';
+clearPicker(otherPages,'Other pages…');
+for(const c of bookNavigation.scans)addOption(otherPages,String(c.target),'Printed '+c.label.toLowerCase());
 if(bookNavigation.main.length){
   const heading=group('Chapters');
-  for(const [i,c] of bookNavigation.main.entries())addOption(heading,'chapter:'+i,showFolio(c.label,c.folio));
+  for(const [i,c] of bookNavigation.main.entries()){
+    if(c.supplement)addOption(otherPages,String(c.target),showFolio(c.title,c.folio));
+    else addOption(heading,'chapter:'+i,showFolio(c.label,c.folio));
+  }
 }
-if(!bookNavigation.main.length&&answerStart)addOption(group('Answers'),'answers',showFolio('Answers',label(answerStart).replace(/^(Page|Capture) /,'')));
+if(answerStart)addOption(otherPages,String(answerStart),'Answers');
+otherPages.hidden=otherPages.options.length<=1;
+$('scans').after(otherPages);
+otherPages.onchange=()=>{
+  const p=Number(otherPages.value);
+  otherPages.value='';
+  if(!same(p,1,n))return;
+  if(contents.includes(p)&&!contents.includes(current))lastReading=current;
+  expanded(false);
+  go(p,true,contents.includes(p)?null:relevant(p));
+};
 chapterPicker.hidden=true;
 $('contents').hidden=false;
 let visibleSectionChapter=null;
@@ -238,18 +262,11 @@ sectionPicker.onchange=()=>{
 };
 chapterPicker.onchange=()=>{
   const [kind,choice]=chapterPicker.value.split(':');
-  if(kind==='cover')go(1);
-  if(kind==='contents'){
-    const p=Number(choice);
-    if(!contents.includes(p))return;
-    if(!contents.includes(current))lastReading=current;
-    go(p);
-  }
   if(kind==='chapter'){
     const c=bookNavigation.main[Number(choice)];
     if(c)go(c.target,true,c.contentsPage??relevant(c.target));
   }
-  if(kind==='answers')go(answerStart);
+
 };
 
 let activePdfJob=null;
