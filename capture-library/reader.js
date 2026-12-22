@@ -37,14 +37,42 @@ const inAnswers=p=>Boolean(answerStart&&p>=answerStart&&p<=answerEnd);
 const answerLinks=(nav?.answers||[]).filter?.(a=>same(a.from,1,n)&&same(a.target,answerStart,answerEnd))||[];
 const pairSpotValid=s=>same(s?.page,1,n)&&Array.isArray(s.rect)&&s.rect.length===4&&s.rect.every(v=>Number.isFinite(v)&&v>=0&&v<=1)&&s.rect[2]>0&&s.rect[3]>0&&s.rect[0]+s.rect[2]<=1&&s.rect[1]+s.rect[3]<=1;
 const questionPairs=(nav?.questionPairs||[]).filter(pair=>typeof pair.id==='string'&&/^[a-z0-9-]+$/.test(pair.id)&&typeof pair.label==='string'&&pairSpotValid(pair.question)&&pairSpotValid(pair.answer));
+// An exercise may repeat its heading on several question pages, but has
+// just one answer heading. Remember which occurrence opened the answer.
+const questionAt=(pair,p)=>pair.question.page===p?pair.question:
+  pair.continuations?.find(item=>pairSpotValid(item)&&item.page===p);
 function followQuestionPair(pair, side){
-  const next=side==='question'?'answer':'question';
-  if(next==='answer')answerReturn={page:pair.question.page,contents:returnContents,pair:pair.id};
-  else answerReturn=null;
-  go(pair[next].page,true,returnContents,pair.id,next);
+  if(side==='question'){
+    answerReturn={page:current,contents:returnContents,section:chosenSection,pair:pair.id};
+    go(pair.answer.page,true,returnContents,pair.id,'answer');
+    return;
+  }
+  const back=answerReturn?.pair===pair.id?answerReturn:null;
+  answerReturn=null;
+  chosenSection=back?.section??null;
+  const page=back?.page??pair.question.page;
+  go(page,true,back?.contents??relevant(page),pair.id,'question');
 }
 const answerFor=p=>[...answerLinks].sort((a,b)=>b.from-a.from).find(a=>a.from<=p&&(!a.to||p<=a.to));
-function answerJump(){if(!answerStart||unavailable(current))return;if(inAnswers(current)&&answerReturn){const back=answerReturn;answerReturn=null;chosenSection=back.section??null;go(back.page,true,back.contents,back.pair,back.pair?'question':null);return;}if(inAnswers(current))return;answerReturn={page:current,contents:returnContents,section:chosenSection};const link=answerFor(current);go(link?.target||answerStart);}
+function answerJump(){
+  if(!answerStart||unavailable(current))return;
+  if(inAnswers(current)){
+    if(!answerReturn)return;
+    const back=answerReturn;
+    answerReturn=null;
+    chosenSection=back.section??null;
+    go(back.page,true,back.contents,back.pair,back.pair?'question':null);
+    return;
+  }
+  const link=answerFor(current);
+  const matches=questionPairs.filter(pair=>questionAt(pair,current));
+  if(matches.length===1&&matches[0].answer.page===link?.target){
+    followQuestionPair(matches[0],'question');
+    return;
+  }
+  answerReturn={page:current,contents:returnContents,section:chosenSection};
+  go(link?.target||answerStart);
+}
 function addspot(rect,label,action,isToc=false){const e=document.createElement('button');e.type='button';e.className='spot'+(isToc?' toc':'');e.style.left=rect[0]*100+'%';e.style.top=rect[1]*100+'%';e.style.width=rect[2]*100+'%';e.style.height=rect[3]*100+'%';e.title=label;e.setAttribute('aria-label',label);e.onclick=action;$('spots').append(e);return e}
 const returnEntries=nav?.returnByEntry?[...entries].sort((a,b)=>a.target-b.target||a.contentsPage-b.contentsPage):mapped;
 function relevant(p){return [...returnEntries].reverse().find(c=>c.target<=p)?.contentsPage||contents[0]}
@@ -127,8 +155,8 @@ for(const c of entries.filter(c=>c.contentsPage===p))addspot(c.rect,'Jump to '+c
 addPageReturn(p);
 let selectedSpot=null;
 for(const pair of questionPairs)for(const side of ['question','answer']){
-  const item=pair[side];
-  if(item.page!==p)continue;
+  const item=side==='question'?questionAt(pair,p):pair.answer;
+  if(item?.page!==p)continue;
   const action=side==='question'?'Go to answer: ':'Back to question: ';
   const spot=addspot(item.rect,action+pair.label,()=>followQuestionPair(pair,side));
   spot.classList.add('question-spot');
